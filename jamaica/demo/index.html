@@ -268,6 +268,21 @@ sup{font-size:.45em;vertical-align:.9em;line-height:0;font-weight:400}
   #f-text{font-size:clamp(18px,1.9vw,22px)}
 }
 .ph.flow .bd{bottom:6cqw}
+/* The re-plan demo on a phone: a shorter, wider phone and larger type, so it reads at arm's length. */
+@media (max-width:600px) and (orientation:portrait){
+  #s-flow[data-f=rp] .phone{aspect-ratio:9/13.6;width:min(88vw,calc((100dvh - var(--st) - var(--sb) - 262px) * 9 / 13.6))}
+  #s-flow[data-f=rp] .ph{border-radius:12cqw}
+  #s-flow[data-f=rp] .ph .hd{padding-top:13cqw}
+  #s-flow[data-f=rp] .ph .bd{top:35cqw;bottom:4cqw}
+  #s-flow[data-f=rp] .ph .rw{padding:2.2cqw;margin-top:2.2cqw}
+  #s-flow[data-f=rp] .ph .rw b{font-size:4.3cqw}
+  #s-flow[data-f=rp] .ph .s{font-size:3.7cqw}
+  #s-flow[data-f=rp] .ph .rw .why{font-size:3.5cqw}
+  #s-flow[data-f=rp] .ph .rw .fl{font-size:3.2cqw}
+  #s-flow[data-f=rp] .ph .note{font-size:3.9cqw}
+  #s-flow[data-f=rp] .ph .ax{font-size:3.4cqw}
+  #s-flow[data-f=rp] #f-text{font-size:14.5px;line-height:1.3}
+}
 .ph [data-act]{cursor:pointer}
 .ph .flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none;z-index:5}
 .ph .flash.go{animation:flash .5s ease-out}
@@ -766,7 +781,7 @@ function renderFlow(instant){
     $("#f-pill").textContent=s.pill; $("#f-ttl").textContent=s.ttl; bd.innerHTML=s.body(); bd.classList.remove("out");
     if(s.enter) s.enter();
   };
-  $("#f-app").textContent=f.app; $("#f-title").textContent=s.title; $("#f-text").textContent=s.text;
+  $("#s-flow").dataset.f=F.id; $("#f-app").textContent=f.app; $("#f-title").textContent=s.title; $("#f-text").textContent=s.text;
   $("#f-dots").innerHTML=f.steps.map(function(x,i){return '<b class="'+(i<=F.n?'on':'')+'"></b>'}).join("");
   $("#f-next").classList.toggle("show",!!s.last); $("#f-next").textContent=F.back==="time"?"Back to your trip":"Back to the three apps";
   if(instant) fill(); else {bd.classList.add("out"); setTimeout(fill,200)}
