@@ -61,6 +61,7 @@ body[data-s="pick"] #restart{color:#fff}
 #s-idle .cta{background:#fff;color:var(--teal);font-size:21px;min-height:66px;padding:0 40px;animation:pulse 2.2s ease-in-out infinite}
 @keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(255,255,255,.55)}60%{box-shadow:0 0 0 18px rgba(255,255,255,0)}}
 #s-idle .foot{position:absolute;top:calc(var(--st) + 22px);left:var(--pad);opacity:.9}
+#ver{position:absolute;z-index:3;right:14px;bottom:calc(var(--sb) + 8px);font-size:11px;font-weight:700;letter-spacing:.04em;color:#fff;opacity:.38;pointer-events:none}
 
 /* pick */
 #s-pick{background:var(--night)}
@@ -353,6 +354,7 @@ sup{font-size:.45em;vertical-align:.9em;line-height:0;font-weight:400}
 <button id="restart" aria-label="Start over"><svg class="ico" viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 2.3-5.7M4 4v4h4"/></svg></button>
 
 <section class="screen on" id="s-idle">
+  <div id="ver">v5</div>
   <div id="slides"></div>
   <div class="scrim"></div>
   <div class="foot eyebrow">Your Perfect Jamaica</div>
@@ -827,7 +829,17 @@ document.addEventListener("gesturestart",function(e){e.preventDefault()});
 document.addEventListener("contextmenu",function(e){e.preventDefault()});
 ["negril-sunset","frenchmans-cove","port-antonio-sunrise","reach-falls","rio-grande-raft","cliff-jump","hammock","craft-market","blue-mountains-trail","jerk-pit","devon-house","corn-soup-stall","firefly-view","coffee-veranda-rain","kingston-music-yard","terrace-restaurant","blue-mountains-sunrise-hike"].forEach(function(n){new Image().src=img(n)});
 // Offline cache only on the deployed copy, so local edits are never served stale.
-if("serviceWorker" in navigator && location.protocol==="https:") navigator.serviceWorker.register("sw.js");
+if("serviceWorker" in navigator && location.protocol==="https:"){
+  // when a new version takes over, reload once so the phone never keeps showing the old page
+  var hadSW=!!navigator.serviceWorker.controller, reloaded=false;
+  navigator.serviceWorker.addEventListener("controllerchange",function(){
+    if(hadSW && !reloaded){reloaded=true; location.reload();}
+  });
+  navigator.serviceWorker.register("sw.js",{updateViaCache:"none"}).then(function(r){
+    r.update();
+    document.addEventListener("visibilitychange",function(){if(!document.hidden) r.update()});
+  });
+}
 // test hook: ?s=reveal|time|eco|end&a=abab jumps straight to a screen with a set of answers
 var q=new URLSearchParams(location.search);
 if(q.get("s")){
