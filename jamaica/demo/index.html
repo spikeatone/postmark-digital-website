@@ -276,6 +276,19 @@ sup{font-size:.45em;vertical-align:.9em;line-height:0;font-weight:400}
 .ph .vf::after{content:"";position:absolute;inset:5cqw;border:.6cqw solid rgba(255,255,255,.85);border-radius:3cqw}
 .ph .shut{width:21cqw;height:21cqw;border-radius:50%;background:#fff;border:1.6cqw solid var(--teal);margin:5cqw auto 0;box-shadow:0 0 0 0 rgba(0,107,117,.5);animation:ring 1.8s ease-out infinite}
 @keyframes ring{0%{box-shadow:0 0 0 0 rgba(0,107,117,.45)}70%,100%{box-shadow:0 0 0 6cqw rgba(0,107,117,0)}}
+.ph .note.go,.ph .rw.go{cursor:pointer;animation:ring 1.8s ease-out infinite}
+.ph .note.go b{display:block;font-weight:800;text-decoration:underline;margin-top:.6cqw}
+.ph .rw.go{border:.5cqw solid var(--teal)}
+.ph .rw .why{display:block;color:var(--teal);font-weight:700;font-size:3.2cqw;margin-top:.6cqw}
+.ph .rw .fl{display:inline-block;background:var(--warn-bg);color:var(--warn);font-weight:800;font-size:2.9cqw;border-radius:9cqw;padding:.6cqw 2cqw;margin-top:1cqw}
+.ph .ax{display:flex;align-items:center;gap:2.4cqw;font-size:3.1cqw;font-weight:700;color:var(--ink2);margin-top:2.6cqw}
+.ph .ax span{flex:none;width:21cqw}.ph .ax span:last-child{text-align:right;color:var(--ink)}
+.ph .ax i{position:relative;flex:1;height:.8cqw;border-radius:1cqw;background:var(--line)}
+.ph .ax u,.ph .ax b{position:absolute;top:50%;width:3.6cqw;height:3.6cqw;margin:-1.8cqw 0 0 -1.8cqw;border-radius:50%}
+.ph .ax u{left:var(--from);border:.5cqw dashed var(--ink2)}
+.ph .ax b{left:var(--to);background:var(--teal);animation:axm 1s .5s cubic-bezier(.3,.7,.2,1) both}
+@keyframes axm{from{left:var(--from)}}
+.base .eng span.go{cursor:pointer;background:rgba(109,217,223,.16);border-color:#6DD9DF}
 .ph .lab{font-size:3.5cqw;font-weight:800;color:var(--ink2);margin:3.4cqw 0 2cqw}
 .ph .tg{display:inline-block;border:.5cqw solid var(--line);background:#fff;border-radius:9cqw;padding:2.8cqw 4.2cqw;font-weight:800;font-size:4.2cqw;margin:0 1.6cqw 2.2cqw 0;transition:background .15s,color .15s}
 .ph .tg.on{background:var(--teal);border-color:var(--teal);color:#fff}
@@ -409,7 +422,7 @@ sup{font-size:.45em;vertical-align:.9em;line-height:0;font-weight:400}
     <div class="base">
       <div class="nm">Landfall<sup>™</sup></div>
       <div class="d">The foundational services layer. Already built and proven.</div>
-      <div class="eng"><span>Visitor profile</span><span>Journey state</span><span>Recommender</span><span>Itinerary engine</span><span>Re-plan engine</span><span>Contact governor</span></div>
+      <div class="eng"><span>Visitor profile</span><span>Journey state</span><span>Recommender</span><span>Itinerary engine</span><span class="go" id="eng-rp">Re-plan engine · tap to try</span><span>Contact governor</span></div>
     </div>
     <div class="count">
       <div class="now"><div class="k">5</div><p>things Jamaica learns about a visitor today, at the border</p></div>
@@ -602,7 +615,7 @@ function body(i){
    case 1: return '<div class="big">Your first draft</div><div class="s">Built from your signature. Change anything.</div>'+row(a.i,a.n,"Day 1")+row(b.i,b.n,"Day 2")+row(c.i,c.n,"Day 3");
    case 2: return '<div class="big">34 days to go</div><div class="s">Everything you booked, in one place.</div>'+row(0,"Flights","Confirmed",ck)+row(0,"Where you're staying","Confirmed",ck)+row(a.i,a.n,"Reserved for day 1");
    case 3: return '<div class="big">5 days to go</div><div class="s">Before you fly</div>'+row(0,"Arrival form","Done",ck)+row(0,"Ride from the airport","Booked",ck)+row(0,"Maps saved for offline","Done",ck);
-   case 4: return '<div class="big">Day 3 of 8</div><div class="s">Today</div>'+row(b.i,b.n,"9:00 am",nm(1))+row(a.i,a.n,"12:30 pm",nm(2))+row(c.i,c.n,"4:00 pm",nm(3))+'<div class="note">Rain after 3. Want a drier afternoon?</div>';
+   case 4: return '<div class="big">Day 3 of 8</div><div class="s">Today</div>'+row(b.i,b.n,"9:00 am",nm(1))+row(a.i,a.n,"12:30 pm",nm(2))+row(c.i,c.n,"4:00 pm",nm(3))+'<div class="note go" data-rp="1">Rain from noon. Want a drier afternoon?<b>Tap to see the re-plan</b></div>';
    case 5: return '<div class="big">Your 8 days</div><div class="s">A recap worth sharing.</div><div class="grid"><div '+bg(a.i)+'></div><div '+bg(b.i)+'></div><div '+bg(c.i)+'></div></div>';
    default: return '<div class="s" style="margin-bottom:2.4cqw;font-weight:800">New since your trip</div><div class="c"><div class="im" '+bg(d.i)+'></div><div class="t"><b class="h">'+d.n+'</b><div class="s">'+d.a+'</div><div class="bc">Because you loved '+a.n+'.</div></div></div>';
   }
@@ -673,7 +686,38 @@ function runStatus(after){
 function countTo(el,to,ms){
   var t0=null; (function f(t){ if(!t0) t0=t; var k=Math.min(1,(t-t0)/ms); el.textContent=Math.round(to*(1-Math.pow(1-k,3))); if(k<1) requestAnimationFrame(f) })(performance.now());
 }
+var RPDAY=[["frenchmans-cove","Frenchman's Cove","10:00 · Port Antonio"],["jerk-pit","Boston Bay jerk","1:00 · Boston Bay"],["rio-grande-raft","Rio Grande rafting","4:00 · Berridale","Booked · non-refundable"]];
+var RPDAY4=[["frenchmans-cove","A beach day","Morning · Frenchman's Cove"],["jerk-pit","Lunch on the sand","Afternoon · Port Antonio"]];
+var RAFT=["rio-grande-raft","Rio Grande rafting","4:00 · Still booked","Change link in your tasks"];
+var RPS={slow:{t:"Slow and covered",l:"A coffee tasting under a tin roof, then a long jerk lunch.",w:"Because you lean toward a slow pace.",i:"coffee-veranda-rain",
+   d:[["coffee-veranda-rain","Coffee tasting","12:30 · Under a tin roof in the hills"],["jerk-pit","Boston Bay jerk","2:30 · A long lunch suits a rainy afternoon"],RAFT]},
+  cook:{t:"Cook it yourself",l:"A jerk class with a Boston Bay pit master.",w:"Because you lean toward the local and authentic.",i:"jerk-pit",
+   d:[["jerk-pit","Jerk class with a pit master","1:00 · Boston Bay, under cover"],RAFT]},
+  wait:{t:"Wait it out",l:"The rain clears by three. Keep your 4:00 rafting.",w:"Because your rafting is booked.",i:"rio-grande-raft",
+   d:[["jerk-pit","Boston Bay jerk","1:00 · Under the roof while it rains"],["rio-grande-raft","Rio Grande rafting","4:00 · Booked, and dry by then"]]}};
+var RPM={hidden:{t:"Hidden places",ax:[["Curated","Serendipitous",55,84],["Crowd","Solitude",70,92]],
+   d:[["reach-falls","Reach Falls","Because today you want hidden places"],["corn-soup-stall","A soup stall locals love","Because three locals rated it five stars this week"],["firefly-view","Firefly at golden hour","Because it's quiet, high up, and almost empty"]]},
+  lively:{t:"Somewhere lively",ax:[["Crowd","Solitude",70,18],["Fast-paced","Slow-paced",72,34]],
+   d:[["craft-market","The craft market","Because today you want a crowd"],["jerk-pit","Boston Bay at the lunch rush","Because it's loud, smoky, and full of locals"],["kingston-music-yard","A music yard after dark","Because you asked for lively"]]}};
+function rpRows(a){return a.map(function(r,i){return '<div class="rw"'+(i?'':' style="margin-top:0"')+'><div class="th" '+bg(r[0])+'></div><div><b>'+r[1]+'</b><span class="s">'+r[2]+'</span>'+(r[3]?'<span class="fl">'+r[3]+'</span>':'')+'</div></div>'}).join("")}
 var FLOW={
+ rp:{app:"Visitor app · the re-plan engine",steps:[
+  {pill:"Exploring",ttl:"Day 3 in Port Antonio",title:"The weather turns",
+   text:"A beach morning, jerk for lunch, rafting at four. The app spots the rain before you do, and offers a new afternoon. It never changes your day on its own.",
+   body:function(){return rpRows(RPDAY)+'<div class="note go" data-act="next">Rain rolls in at noon.<b>See a drier afternoon</b></div>'}},
+  {pill:"Re-plan",ttl:"Rain from noon",title:"Pick a new afternoon",
+   text:"Three day shapes, each with a reason. What's booked stays visible, and the app never moves a booking for you.",
+   body:function(){return ["slow","cook","wait"].map(function(k){var o=RPS[k]; return '<div class="rw go" data-act="shape" data-k="'+k+'"><div class="th" '+bg(o.i)+'></div><div><b>'+o.t+'</b><span class="s">'+o.l+'</span><span class="why">'+o.w+'</span></div></div>'}).join("")}},
+  {pill:"Exploring",ttl:"Your replanned Day 3",title:"The day rebuilds around you",
+   text:"Adopted in one tap, with an hour to undo it. The rafting stays booked, with the change link ready if you want it.",
+   body:function(){return rpRows(RPS[F.d.shape||"slow"].d)+'<div class="ok">Adopted. Undo for the next hour.</div><div class="pbtn" data-act="next">The next morning</div>'}},
+  {pill:"Exploring",ttl:"Day 4",title:"Or just a change of heart",
+   text:"No weather this time, only a different mood. Say so. The app shifts your taste for today only, and rebuilds the day.",
+   body:function(){return rpRows(RPDAY4)+'<div class="lab">Not feeling it? Today I want</div>'+["hidden","lively"].map(function(k){return '<span class="tg" data-act="mood" data-k="'+k+'" style="animation:ring 1.8s ease-out infinite">'+RPM[k].t+'</span>'}).join("")}},
+  {pill:"Exploring",ttl:"Your replanned Day 4",title:"Rebuilt, for today only",last:1,
+   text:"Your usual taste stays where it was. Tomorrow starts from it again.\nEvery re-plan is offered with a reason, and nothing booked moves without you.",
+   body:function(){var m=RPM[F.d.mood||"hidden"]; return rpRows(m.d)+'<div class="lab">Just for today</div>'+m.ax.map(function(a){return '<div class="ax" style="--from:'+a[2]+'%;--to:'+a[3]+'%"><span>'+a[0]+'</span><i><u></u><b></b></i><span>'+a[1]+'</span></div>'}).join("")}}
+ ]},
  tjt:{app:"True Jamaica Team",steps:[
   {pill:"New sign-up",ttl:"Hope Bay, Portland",title:"Take the photo",
    text:"You just found a stall no database lists. Your partner talks with the owner while you get the shot.",
@@ -712,8 +756,8 @@ var FLOW={
    enter:function(){countTo($("#f-k1"),40,1100); countTo($("#f-k2"),12,1100)}}
  ]}
 };
-function startFlow(id){
-  F={id:id,n:0,d:{tags:{},seg:[null,null,null],closed:false}}; renderFlow(true); show("flow");
+function startFlow(id,back){
+  F={id:id,n:0,back:back||"eco",d:{tags:{},seg:[null,null,null],closed:false}}; renderFlow(true); show("flow");
 }
 function nextStep(){ if(!F) return; F.n++; renderFlow() }
 function renderFlow(instant){
@@ -724,13 +768,15 @@ function renderFlow(instant){
   };
   $("#f-app").textContent=f.app; $("#f-title").textContent=s.title; $("#f-text").textContent=s.text;
   $("#f-dots").innerHTML=f.steps.map(function(x,i){return '<b class="'+(i<=F.n?'on':'')+'"></b>'}).join("");
-  $("#f-next").classList.toggle("show",!!s.last);
+  $("#f-next").classList.toggle("show",!!s.last); $("#f-next").textContent=F.back==="time"?"Back to your trip":"Back to the three apps";
   if(instant) fill(); else {bd.classList.add("out"); setTimeout(fill,200)}
   armIdle();
 }
 $("#f-body").addEventListener("click",function(e){
   var t=e.target.closest("[data-act]"); if(!t||!F) return; var a=t.dataset.act;
   if(a==="next") nextStep();
+  else if(a==="shape"){ F.d.shape=t.dataset.k; nextStep() }
+  else if(a==="mood"){ F.d.mood=t.dataset.k; nextStep() }
   else if(a==="shutter"){ var fl=$("#f-flash"); fl.classList.remove("go"); void fl.offsetWidth; fl.classList.add("go"); t.removeAttribute("data-act"); setTimeout(nextStep,420) }
   else if(a==="tag"){
     var k=t.dataset.k; F.d.tags[k]=!F.d.tags[k]; t.classList.toggle("on",F.d.tags[k]);
@@ -750,7 +796,9 @@ $("#f-body").addEventListener("click",function(e){
     $("#f-cl").style.color=F.d.closed?"var(--ok)":"";
   }
 });
-$("#f-next").addEventListener("click",function(){ F=null; show("eco") });
+$("#f-next").addEventListener("click",function(){ var b=F&&F.back==="time"?"time":"eco"; F=null; show(b) });
+$("#t-body").addEventListener("click",function(e){ if(e.target.closest("[data-rp]")) startFlow("rp","time") });
+$("#eng-rp").addEventListener("click",function(){ startFlow("rp","eco") });
 $$(".unit").forEach(function(u){u.addEventListener("click",function(){
   var g=u.dataset.go; if(g==="ypj"){ $("#sig").classList.remove("go"); $("#to-eco").classList.remove("show"); $("#scrub").classList.add("nudge"); $("#hint").style.opacity=1; startPick() } else startFlow(g);
 })});
@@ -774,7 +822,7 @@ if(q.get("s")){
   if(s==="time"||s==="eco"||s==="end") buildTime();
   if(s==="time"&&q.get("t")){setPos(+q.get("t")/6); setState(+q.get("t"),true)}
   if(s==="eco"||s==="flow") buildEco();
-  if(s==="flow"){ startFlow(q.get("f")||"tjt"); F.n=+(q.get("n")||0); renderFlow(true) }
+  if(s==="flow"){ startFlow(q.get("f")||"tjt",q.get("b")); F.n=+(q.get("n")||0); renderFlow(true) }
   else { show(s); if(s==="reveal") setTimeout(checkSig,1500) }
 }
 })();
