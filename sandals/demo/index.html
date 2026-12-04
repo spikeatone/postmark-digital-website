@@ -587,7 +587,7 @@ body[data-s="end"] #back::after,body[data-s="eco"] #back::after,body[data-s="boo
       <div class="unit"><div class="phone"><div class="ph mini land" id="m-partner"></div></div><div class="lbl">The partner portal<span>For island operators</span></div><div class="wire"></div></div>
     </div>
     <div class="base" id="base">
-      <div class="nm">Landfall<sup>™</sup></div>
+      <div class="nm">Shorelight<sup>™</sup></div>
       <div class="d">The foundational services layer. Already built and proven.</div>
       <div class="eng"><span>Guest profile</span><span>Journey state</span><span>Recommender</span><span>Itinerary and re-plan</span><span>Contact governor</span><span class="new">Recognition bridge · to build</span></div>
     </div>
@@ -822,14 +822,14 @@ var J=[
  // ---- 2029 · Royal Caribbean ----
  {stop:1,when:"2029 · Boarding in Bridgetown, as it works today",title:"With today's technology, they board as strangers",
   text:"Two years later, after two nights at Sandals Barbados, they take their first Royal Caribbean sailing. This is the gangway as it works now. Nobody at Royal Caribbean knows them, and nothing Sandals learned comes aboard.",
-  turn:"team",ask:"tap the SeaPass card in the crew's phone",won:function(){return "Sandals knows "+L()+" things about them. None of them reach the ship."},nx:'See this transformed by Landfall<sup>™</sup>',
+  turn:"team",ask:"tap the SeaPass card in the crew's phone",won:function(){return "Sandals knows "+L()+" things about them. None of them reach the ship."},nx:'See this transformed by Shorelight<sup>™</sup>',
   done:function(){return scanned},k:function(){return L()},v:2,b:2,
   g:function(){return {mode:"old",pill:"New guest",ttl:"Welcome aboard",
     body:'<div class="s" style="margin-bottom:3cqw">We don\'t know you yet. Set up your profile to get started.</div>'+gr("Allergies","Not answered yet","ask")+gr("Celebrating anything?","Not answered yet","ask")+gr("What do you like?","Not answered yet","ask")}},
   t:function(){return {old:1,who:"Royal Caribbean gangway, as it works now",pill:"2029 · Bridgetown",ttl:"Boarding · Stateroom 9214",
     body:scanned?gr("On file","First sailing · no history",hi("scan"))+gr("The crew has to ask","Any allergies?","ask")+gr("The crew has to ask","Celebrating anything?","ask")+gr("The crew has to ask","Still or sparkling?","ask")
       :'<div class="pass" data-a="scan"><span>SeaPass</span><b>Maya and Jordan</b><span>First sailing</span></div><div class="tap">Tap the card to scan it</div>'}}},
- {stop:1,when:"2029 · The same gangway, with Landfall™",title:'With Landfall<sup>™</sup>, known by name on day one',
+ {stop:1,when:"2029 · The same gangway, with Shorelight™",title:'With Shorelight<sup>™</sup>, known by name on day one',
   text:"Same couple, same gangway. This is the new reality for every guest and every team member, on every ship and at every resort. The allergy is in the galley before they sit down, and the crew knows not to bring a second anniversary cake.",
   turn:null,won:"Everything Sandals learned is on the ship, in both phones.",
   k:function(){return L()},v:2,b:2,
@@ -1004,7 +1004,7 @@ function buildEco(mode){
   ecoMode=mode||ecoMode; var ov=ecoMode==="over";
   $("#s-eco").dataset.mode=ecoMode;
   eco=0; est=[0,0,0]; ecoBusy=false; [0,1,2].forEach(ecoPhone); $("#trio").removeAttribute("data-from"); $("#base").classList.remove("lit");
-  $("#eco-h").innerHTML=ov?'We are proposing three surfaces that seamlessly connect to provide a magical, deeply personalized guest experience. All three run atop Landfall<sup>™</sup>, our proprietary AI-powered orchestration layer.'
+  $("#eco-h").innerHTML=ov?'We are proposing three surfaces that seamlessly connect to provide a magical, deeply personalized guest experience. All three run atop Shorelight<sup>™</sup>, our proprietary AI-powered orchestration layer.'
     :'Now all three together. A tap in any one of them reaches the other two.';
   $("#eco-tier").textContent=ov?"The three surfaces":"What we build first, as working prototypes";
   $("#fan").innerHTML=ov?'One record of each guest, on water and on land.<small>Next, follow one couple for ten years, with the first two side by side.</small>':ECOFAN[0];

@@ -1,5 +1,5 @@
 // Offline cache for the Sandals hand-over demo. Bump VERSION whenever a file changes.
-const VERSION = "sandals-demo-23";
+const VERSION = "sandals-demo-24";
 const FILES = [
   "./", "index.html", "manifest.webmanifest", "qr.svg", "icon-180.png", "icon-512.png",
   "img/blue-mountains-sunrise-hike.jpg",
