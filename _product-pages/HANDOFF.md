@@ -42,7 +42,7 @@ confirm the live pages with `curl`.
 
 | App | Pages | Notes |
 |---|---|---|
-| Airline Architect `6790569697` | `/airline-architect/`, `/de/airline-architect/` | All 23 of its 4-5★ reviews (6 Dec): 13 in full (translated on German) and 10 as stars and name only (§6). **4.4/5 from 30 US ratings** on English, **4.1/5 from 10 DE ratings** on German (first shown 6 Dec). Reviewers can edit a review: ASC then REPLACES it (new id, old one gone), so on each refresh check every page review id still exists in ASC (Kylie2412, 12 Oct) |
+| Airline Architect `6790569697` | `/airline-architect/`, `/de/airline-architect/` | **Copy and screenshots are 2.0.5** (6 Dec, both languages). All 23 of its 4-5★ reviews (6 Dec): 13 in full (translated on German) and 10 as stars and name only (§6). **4.4/5 from 30 US ratings** on English, **4.1/5 from 10 DE ratings** on German (first shown 6 Dec). Reviewers can edit a review: ASC then REPLACES it (new id, old one gone), so on each refresh check every page review id still exists in ASC (Kylie2412, 12 Oct) |
 | FC Architect `6798026159` | `/fc-architect/` + `/de/ /fr/ /it/ /es/ /pt/ /nl/fc-architect/` | pt = **European** Portuguese (`"locale": "pt-PT"`). All 6 of its 4-5★ reviews (19 Oct): 3 in full (2 US, 1 DE, translated on every page) and 3 as stars and name only; no average (no storefront has 10+). **Copy reflects 1.10** (8 Oct): a "Bid for players at rival clubs" row with each language's own `17-rival-bid.png`, world cards for the 4 scout levels and the 20-player squads, and a "sign players from other clubs" FAQ. Bid-shot alts name no player: generated names collide with real ones (it "Chiesa", es "Isco", pt "Vitinha"). The de/fr/es/pt/nl bid shots show the league name as in-app text (no logo), as the starting-situation shot already did |
 | Vineyard Architect `6794776474` | `/vineyard-architect/` | English only (the app is English only). No written reviews yet |
 | Fruition `6794896515` | `/fruition/`, `/es/fruition/` (Latin American), `/pt/fruition/` (Brazilian) | Non-game (`schemaType`, `applicationCategory`, own CTA labels). Support moved to `/fruition/support/`; `/fruition/` itself stays the ASC support URL (all 9 locales) until the next version; `/fruition/privacy.html` is hard-coded in the app (`PaywallView.swift:31`) |
@@ -167,6 +167,7 @@ then one build.
 
 ## 7. How to (the non-obvious bits)
 
+- **`--images` re-exports EVERY page** from the apps' live folders, so it picks up screenshots other sessions have replaced. After it, `git restore` the image files of pages you aren't refreshing (6 Dec: FC had 8 replaced shots in all 7 languages, alt text not yet checked).
 - **Build:** `/usr/bin/python3 _product-pages/build.py`. Add `--images` when art or screenshots change. System
   python is 3.9, so no 3.10+ syntax. **After editing `/assets/product.css`, always rebuild:** pages link
   `product.css?v=<content hash>`, and the hash only changes on a build.

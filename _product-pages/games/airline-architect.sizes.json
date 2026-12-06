@@ -11,10 +11,6 @@
     1200,
     630
   ],
-  "shot-cabin.webp": [
-    640,
-    1391
-  ],
   "shot-crews.webp": [
     640,
     1391
@@ -23,31 +19,35 @@
     640,
     1391
   ],
-  "shot-fleetdetail.webp": [
+  "shot-inbox.webp": [
     640,
     1391
   ],
   "shot-ipad.webp": [
     1200,
-    1600
+    1564
+  ],
+  "shot-livery.webp": [
+    640,
+    1391
   ],
   "shot-maintenance.webp": [
     640,
     1391
   ],
-  "shot-marketplace.webp": [
+  "shot-map.webp": [
     640,
     1391
   ],
-  "shot-network.webp": [
+  "shot-plan.webp": [
     640,
     1391
   ],
-  "shot-ops.webp": [
+  "shot-rivals.webp": [
     640,
     1391
   ],
-  "shot-research.webp": [
+  "shot-store.webp": [
     640,
     1391
   ]
