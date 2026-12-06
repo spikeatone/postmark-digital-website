@@ -11,7 +11,7 @@
   "minOS": "18.0",
   "languages": ["de", "en", "fr", "it", "es", "pt", "nl"],
   "footerNote": "Vereins-, Liga- und Wettbewerbsnamen dienen nur der Identifizierung; FC Architect ist mit keiner Liga, keinem Verein und keinem Verband verbunden und wird von ihnen weder unterstützt noch lizenziert.",
-  "_comment_facts": "The 1.10 additions (bids for rival clubs' players, scout levels, club squads) were translated 8 Oct 2026 from the English page, whose facts are checked against the live 1.10 (51) build: see fc-architect.json's _comment_facts. The bid screenshot's alt names no player (generated names can match real people) and leaves out the on-screen league name. German translation of fc-architect.json (same slug; published at /de/fc-architect/ with hreflang). Facts identical to the English page, checked 7-8 Oct 2026 against the live 1.9 build and the live de-DE listing: see fc-architect.json's _comment_facts for every source. The German screenshots (App Store/iPhone 6.9-inch/de/) show a German career: 3. Liga, 20 clubs, 38 matchdays (LeaguePyramid.swift:52), live match vs 1. FC Saarbrücken. Terms follow the app's German strings and the de-DE listing (Ausgangslage, Vorstandsziele, Live spielen, Sofort-Ergebnis, Heim/Auswärts/Ausweich). 'Bundesliga' stays out of the title, headings and copy, as in the de-DE listing (trademark caution). Search targets from Apple Ads DE: fußballmanager (best, $1.50 CPI), fussball manager, verein aufbauen / fußballverein gründen, fußball simulation. A native-speaker read is recommended before relying on this copy.",
+  "_comment_facts": "Brought to app version 1.14 on 6 Dec 2026, from the English page. The 1.10 additions (bids for rival clubs' players, scout levels, club squads) were translated 8 Oct 2026 from the English page, whose facts are checked against the live 1.10 (51) build: see fc-architect.json's _comment_facts. The bid screenshot's alt names no player (generated names can match real people) and leaves out the on-screen league name. German translation of fc-architect.json (same slug; published at /de/fc-architect/ with hreflang). Facts identical to the English page, checked 7-8 Oct 2026 against the live 1.9 build and the live de-DE listing: see fc-architect.json's _comment_facts for every source. The German screenshots (App Store/iPhone 6.9-inch/de/) show a German career: 3. Liga, 20 clubs, 38 matchdays (LeaguePyramid.swift:52), live match vs 1. FC Saarbrücken. Terms follow the app's German strings and the de-DE listing (Ausgangslage, Vorstandsziele, Live spielen, Sofort-Ergebnis, Heim/Auswärts/Ausweich). 'Bundesliga' stays out of the title, headings and copy, as in the de-DE listing (trademark caution). Search targets from Apple Ads DE: fußballmanager (best, $1.50 CPI), fussball manager, verein aufbauen / fußballverein gründen, fußball simulation. A native-speaker read is recommended before relying on this copy.",
   "theme": {
     "bg": "#0C2110",
     "bgAlt": "#0F3214",
@@ -43,7 +43,7 @@
     "imagePosition": "60% 55%",
     "h1": "FC Architect",
     "h1Sub": "Der Fußballmanager für iPhone und iPad",
-    "lede": "Gründe deinen eigenen Fußballverein ganz unten in einer echten europäischen Ligapyramide und führe ihn bis in die höchste Spielklasse. Gib ihm einen Namen, entwirf Wappen und Trikots, verpflichte Spieler in echten Transferfenstern, stell die Taktik ein und coache das Spiel live, während dich das Geld auf dem Boden hält. 400 echte Vereine stehen dir im Weg.",
+    "lede": "Gründe deinen eigenen Fußballverein ganz unten in einer echten europäischen Ligapyramide und führe ihn bis in die höchste Spielklasse. Gib ihm einen Namen, entwirf Wappen und Trikots, verpflichte Spieler in echten Transferfenstern, stell die Taktik ein und coache das Spiel live im 3D-Stadion, während dich das Geld auf dem Boden hält. 400 echte Vereine stehen dir im Weg.",
     "chips": [
       "Erste Saison kostenlos",
       "Einmalkauf, kein Abo",
@@ -82,27 +82,27 @@
       "eyebrow": "Die Pyramiden",
       "h2": "Ganz unten anfangen, gegen echte Vereine",
       "body": "Wähle England, Spanien, Deutschland, Italien, Frankreich, Portugal oder die Niederlande und starte in der 3. Liga, der League Two, der Serie C, der Ligue 2, der Segunda División, der Liga Portugal 2 oder der Eerste Divisie. In jedem Land gelten die echten Regeln für Auf- und Abstieg, Playoffs und Punktgleichheit, und Zweitmannschaften können nie aufsteigen. Eine Saison in der 3. Liga hat 38 Spieltage.",
-      "alt": "Tabelle der 3. Liga nach 4 von 38 Spieltagen, Demo FC auf Platz 6 von 20 echten Vereinen"
+      "alt": "Tabelle der 3. Liga nach 28 Spieltagen, Demo FC mit 46 Punkten auf Platz 8 von 20 Vereinen, sechs Punkte hinter Platz 3"
+    },
+    {
+      "shot": "match",
+      "eyebrow": "Spieltag",
+      "h2": "Schau deiner Elf im 3D-Stadion zu",
+      "body": "Alle 22 Spieler laufen, drehen sich und jubeln in den Farben ihrer Mannschaft. Eine Kamera wie im Fernsehen folgt dem Spiel, mit Nahaufnahmen bei Ecken, Freistößen und Elfmetern. Stadien gibt es in vier Größen, mit Sitzen in den Farben der Heimmannschaft. Wechsle bis zu fünfmal aus und stell das Tempo von einem Viertel bis 10× ein. Wenn dir das flache Spielfeld lieber ist, schalte während des Spiels auf Klassisch um. Oder hol dir das Sofort-Ergebnis und simuliere auf Wunsch gleich bis zum Saisonende.",
+      "alt": "Live-Spiel gegen den 1. FC Saarbrücken im 3D-Stadion, mit kleiner Spielfeldkarte, Momentum- und Ballbesitz-Leiste, Tempo-Steuerung und dem Umschalter zwischen Stadion und Klassisch"
     },
     {
       "shot": "lineup",
       "eyebrow": "Taktik",
       "h2": "Elf, Formation und Ausrichtung wählen",
       "body": "Wähle aus 8 Formationen, 5 Mentalitäten und 3 Zweikampf-Einstellungen. Tippe einen Spieler an, um ihn zu tauschen, und die Formation folgt deiner Elf. Ein voraussichtliches Ergebnis reagiert auf jede Änderung, bevor du bestätigst.",
-      "alt": "Spielvorbereitung mit einem 4-4-2 auf dem Spielfeld, Spielerporträts mit Stärkewerten und den Schaltflächen Live spielen und Sofort-Ergebnis"
-    },
-    {
-      "shot": "match",
-      "eyebrow": "Spieltag",
-      "h2": "Coache das Spiel live oder simuliere die Saison",
-      "body": "Verfolge alle 22 Spieler auf einem 2D-Spielfeld mit Momentum-Leiste und Liveticker. Wechsle bis zu fünfmal aus und stell das Tempo von einem Viertel bis 10× ein. Die Zeit, die du in den Menüs verbringst, wird als Nachspielzeit angehängt. Oder hol dir das Sofort-Ergebnis, simuliere den Spieltag oder gleich die ganze Saison.",
-      "alt": "Live-Spiel gegen den 1. FC Saarbrücken: 2D-Spielfeld mit 22 Spielerpunkten, Momentum- und Ballbesitz-Leiste und Tempo-Steuerung"
+      "alt": "Spielvorbereitung gegen den 1. FC Saarbrücken mit einem 4-4-2 auf dem Spielfeld, Spielerporträts mit Stärkewerten und den Schaltflächen Live spielen und Sofort-Ergebnis"
     },
     {
       "shot": "bid",
       "eyebrow": "Transfers",
       "h2": "Biete für Spieler der Konkurrenz",
-      "body": "Tippe während eines Transferfensters in der Tabelle auf einen Verein, um seinen ganzen Kader zu sehen, und biete dann für einen Spieler seinen Marktwert, +25 % oder +50 %. Der Verein nimmt an, nennt seinen Preis oder lehnt bis zum Ende des Fensters ab. Ein Spieler wechselt auch eine Liga tiefer zu dir, aber nicht zwei. Ein Verein, der dir einen Stammspieler verkauft, ist geschwächt, bis er Ersatz gefunden hat.",
+      "body": "Tippe während eines Transferfensters in der Tabelle auf einen Verein, um seinen ganzen Kader zu sehen, und biete dann für einen Spieler seinen Marktwert, +25 % oder +50 %. Der Verein nimmt an, nennt seinen Preis oder lehnt bis zum Ende des Fensters ab. Ein Spieler wechselt auch eine Liga tiefer zu dir, aber nicht zwei, und Vereine aus dem Oberhaus verkaufen nicht an dich. Ein Verein, der dir einen Stammspieler verkauft, ist geschwächt, bis er Ersatz gefunden hat.",
       "alt": "Spielerprofil eines 27-jährigen Stürmers des 1. FC Heidenheim mit Stärke 66, markiert als Stammspieler, der eine Liga tiefer wechseln würde: Der Verein fordert 324.000 € Ablöse, darunter stehen Gehalt pro Woche, Budget nach der Zahlung und die Schaltfläche Verpflichten"
     },
     {
@@ -110,14 +110,14 @@
       "eyebrow": "Dein Verein",
       "h2": "Gründe einen Verein und wähle die Ausgangslage",
       "body": "Benenne den Verein und sein Stadion, entwirf ein Wappen sowie Heim-, Auswärts- und Ausweichtrikot und wähle dann eine Ausgangslage: einen klassischen Start, einen gefallenen Riesen mit alterndem Kader, einen hoch verschuldeten Verein, der erst überleben muss, oder ein Millionenprojekt mit Geld zum Ausgeben.",
-      "alt": "Neuer Verein mit den vier Ausgangslagen Klassisch, Gefallener Riese, Hoch verschuldet und Millionenprojekt, Start in Deutschland in der 3. Liga"
+      "alt": "Neuer Verein mit den vier Ausgangslagen Klassisch, Gefallener Riese, Hoch verschuldet und Millionenprojekt, darunter der Start in der 3. Liga mit Stadionkapazität, Startbudget und Vermögen"
     },
     {
       "shot": "finance",
       "eyebrow": "Finanzen",
       "h2": "Echtes Geld, echte Konsequenzen",
-      "body": "Tickets, TV-Gelder, Vermarktung und Prämien bringen Geld. Gehälter, Spielbetrieb, Reisen und Verwaltung kosten Geld. Vereine in den unteren Ligen verlieren strukturell Geld, und die Verluste zehren an deinem Privatvermögen. Ist es aufgebraucht, ist der Verein zahlungsunfähig und deine Karriere vorbei.",
-      "alt": "Finanzen mit Budget, Privatvermögen, wöchentlichen Gehaltskosten sowie Einnahmen und Kosten der Saison"
+      "body": "Tickets, TV-Gelder, Vermarktung und Prämien bringen Geld. Gehälter, Spielbetrieb, Reisen und Verwaltung kosten Geld. Eine einzige Aufstellung zeigt den aktuellen Stand und die Hochrechnung für die ganze Saison. Vereine in den unteren Ligen verlieren strukturell Geld, und die Verluste zehren an deinem Privatvermögen. Ist es aufgebraucht, bietet dir die Bank einmalig einen Rettungskredit an. Geht dir das Geld noch einmal aus, ist deine Karriere vorbei.",
+      "alt": "Finanzen mit Kasse, Privatvermögen und wöchentlichen Gehaltskosten, darunter Einnahmen und Kosten der Saison in einer Aufstellung bis zum Nettoergebnis und zur Hochrechnung für die ganze Saison"
     }
   ],
   "details": {
@@ -127,13 +127,13 @@
         "shot": "board",
         "h3": "Erfülle die Vorstandsziele",
         "body": "Jede Saison setzt der Vorstand zwei oder drei Ziele für Liga, Pokal und Finanzen, mit einem Bonus für jedes erreichte Ziel.",
-        "alt": "Vereinsübersicht mit Vorstandszielen, besten Torschützen und dem Aufstiegsrennen in der 3. Liga, Platz 6 von 20"
+        "alt": "Vereinsübersicht mit dem nächsten Spiel, einem Heimspiel im Pokal, der aktuellen Form, der Schaltfläche Pokalspiel live spielen und drei Vorstandszielen"
       },
       {
         "shot": "stadium",
         "h3": "Bau das Stadion aus",
         "body": "Die Kapazität bestimmt deine Zuschauereinnahmen, und der Aufstieg bringt keine neuen Plätze. Baue neue Tribünen, die nach einer bis drei Saisons öffnen, ergänze Hospitality, verkaufe die Namensrechte und verbessere das Trainingszentrum, damit sich weniger Spieler verletzen.",
-        "alt": "Stadion-Tab mit einem Foto des Stadions bei Nacht und dem Stadionplan mit allen Tribünen"
+        "alt": "Stadion-Tab mit einem Foto des Demo Park unter Flutlicht in der Abenddämmerung und dem Stadionplan mit allen Tribünen"
       },
       {
         "shot": "kits",
@@ -180,9 +180,9 @@
   },
   "devices": {
     "h2": "Gemacht für iPhone und iPad",
-    "body": "FC Architect ist nativ für iPhone und iPad gebaut. Auf dem iPad öffnet sich der Verein in einer Ansicht mit Seitenleiste, die das ganze Bild zeigt, in jeder Ausrichtung.",
+    "body": "FC Architect ist nativ für iPhone, iPhone Duo und iPad gebaut. Deine Kasse, dein nächstes Spiel und deine Mitteilungen stehen in jedem Tab ganz oben. Auf dem iPad öffnet sich der Verein in einer Ansicht mit Seitenleiste, die das ganze Bild zeigt, in jeder Ausrichtung.",
     "shot": "ipad",
-    "alt": "FC Architect auf dem iPad: die Vereinsübersicht in zwei Spalten mit Trikots, Form, Vorstandszielen und nächstem Spiel",
+    "alt": "FC Architect auf dem iPad: die Vereinsübersicht mit Wappen und Trikots, darunter das nächste Spiel, die Vorstandsziele und das Scouting",
     "bullets": [
       "Läuft offline, ohne Konto",
       "Auf Deutsch, Englisch, Französisch, Italienisch, Spanisch, Portugiesisch und Niederländisch",
@@ -213,11 +213,11 @@
     },
     {
       "q": "Kann ich Spiele live coachen?",
-      "a": "Ja. Spiel live mit Echtzeituhr, einer Tempoleiste von einem Viertel bis 10× und bis zu fünf Auswechslungen, oder hol dir das Sofort-Ergebnis. Du kannst auch einen ganzen Spieltag oder die komplette Saison simulieren."
+      "a": "Ja. Live-Spiele laufen in einem 3D-Stadion oder, wenn du auf Klassisch umschaltest, auf einem flachen Spielfeld. Das Tempo reicht von einem Viertel bis 10×, und du kannst bis zu fünfmal auswechseln. Oder du holst dir das Sofort-Ergebnis. Du kannst auch einen Spieltag oder den Rest der Saison simulieren."
     },
     {
       "q": "Kann ich Spieler von anderen Vereinen verpflichten?",
-      "a": "Ja. Öffne während eines Transferfensters über die Tabelle einen beliebigen Verein aus der Ligapyramide deines Landes und biete für einen seiner Spieler den Marktwert, +25 % oder +50 %. Der Verein nimmt an, nennt seinen Preis oder lehnt bis zum Ende des Fensters ab. Ein Spieler wechselt auch eine Liga tiefer zu dir, aber nicht zwei. Außerdem kannst du Spieler vom Transfermarkt verpflichten und dir jederzeit ablösefreie Spieler holen."
+      "a": "Ja. Öffne während eines Transferfensters über die Tabelle einen beliebigen Verein aus der Ligapyramide deines Landes und biete für einen seiner Spieler den Marktwert, +25 % oder +50 %. Der Verein nimmt an, nennt seinen Preis oder lehnt bis zum Ende des Fensters ab. Ein Spieler wechselt auch eine Liga tiefer zu dir, aber nicht zwei. Vereine aus dem Oberhaus verkaufen ihre Spieler nicht an dich. Außerdem kannst du Spieler vom Transfermarkt verpflichten und dir jederzeit ablösefreie Spieler holen."
     },
     {
       "q": "Gibt es FC Architect für Android oder PC?",
@@ -233,7 +233,7 @@
     },
     {
       "q": "Was passiert, wenn meinem Verein das Geld ausgeht?",
-      "a": "Verluste zehren an deinem Privatvermögen. Ist es aufgebraucht, ist der Verein zahlungsunfähig und die Karriere vorbei, also behalte die Gehälter im Blick. In einem anderen Speicherplatz kannst du einen neuen Verein gründen."
+      "a": "Verluste zehren an deinem Privatvermögen. Ist es aufgebraucht, bietet dir die Bank einen Rettungskredit an, nur einmal in der Vereinsgeschichte. Du zahlst ihn mit 10 % Zinsen über drei Saisons zurück und kannst ein Transferfenster lang niemanden verpflichten. Lehnst du ihn ab oder geht dir das Geld noch einmal aus, ist die Karriere vorbei. In einem anderen Speicherplatz kannst du einen neuen Verein gründen."
     },
     {
       "q": "Was unterscheidet FC Architect von anderen Fußballmanagern?",
@@ -284,10 +284,10 @@
       "match": "~/Architect Universe/FC Architect/App Store/iPhone 6.9-inch/de/11-updated-game-sim.png",
       "bid": "~/Architect Universe/FC Architect/App Store/iPhone 6.9-inch/de/17-rival-bid.png",
       "start": "~/Architect Universe/FC Architect/App Store/iPhone 6.9-inch/de/15-starting-situation.png",
-      "finance": "~/Architect Universe/FC Architect/App Store/iPhone 6.9-inch/de/06-finance.png",
+      "finance": "~/Architect Universe/FC Architect/App Store/Website 1.14/de/06-finance.png",
       "board": "~/Architect Universe/FC Architect/App Store/iPhone 6.9-inch/de/16-board-objectives.png",
-      "stadium": "~/Architect Universe/FC Architect/App Store/iPhone 6.9-inch/de/04-stadium-photo.png",
-      "kits": "~/Architect Universe/FC Architect/App Store/iPhone 6.9-inch/de/12-kit-designer.png",
+      "stadium": "~/Architect Universe/FC Architect/App Store/Website 1.14/de/04-stadium.png",
+      "kits": "~/Architect Universe/FC Architect/App Store/Website 1.14/de/12-kit.png",
       "squad": "~/Architect Universe/FC Architect/App Store/iPhone 6.9-inch/de/02-squad.png",
       "ipad": "~/Architect Universe/FC Architect/App Store/iPad 13-inch/de/16-board-objectives.png"
     },
