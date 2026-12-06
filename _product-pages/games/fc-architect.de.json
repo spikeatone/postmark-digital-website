@@ -180,9 +180,9 @@
   },
   "devices": {
     "h2": "Gemacht für iPhone und iPad",
-    "body": "FC Architect ist nativ für iPhone, iPhone Duo und iPad gebaut. Deine Kasse, dein nächstes Spiel und deine Mitteilungen stehen in jedem Tab ganz oben. Auf dem iPad öffnet sich der Verein in einer Ansicht mit Seitenleiste, die das ganze Bild zeigt, in jeder Ausrichtung.",
+    "body": "FC Architect ist nativ für iPhone, iPhone Duo und iPad gebaut. Deine Kasse, dein nächstes Spiel und deine Mitteilungen stehen in jedem Tab ganz oben. Auf dem iPad siehst du im Live-Spiel das ganze Stadion auf einmal. Außerdem öffnet sich dort der Verein in einer Ansicht mit Seitenleiste, die das ganze Bild zeigt, in jeder Ausrichtung.",
     "shot": "ipad",
-    "alt": "FC Architect auf dem iPad: die Vereinsübersicht mit Wappen und Trikots, darunter das nächste Spiel, die Vorstandsziele und das Scouting",
+    "alt": "Live-Spiel auf dem iPad gegen den 1. FC Saarbrücken: das ganze 3D-Stadion mit allen 22 Spielern und den Tribünen, darunter die Tempo-Steuerung und der Liveticker",
     "bullets": [
       "Läuft offline, ohne Konto",
       "Auf Deutsch, Englisch, Französisch, Italienisch, Spanisch, Portugiesisch und Niederländisch",
@@ -289,7 +289,7 @@
       "stadium": "~/Architect Universe/FC Architect/App Store/Website 1.14/de/04-stadium.png",
       "kits": "~/Architect Universe/FC Architect/App Store/Website 1.14/de/12-kit.png",
       "squad": "~/Architect Universe/FC Architect/App Store/iPhone 6.9-inch/de/02-squad.png",
-      "ipad": "~/Architect Universe/FC Architect/App Store/iPad 13-inch/de/16-board-objectives.png"
+      "ipad": "~/Architect Universe/FC Architect/App Store/iPad 13-inch/de/11-updated-game-sim.png"
     },
     "shotWidth": 640,
     "ipadWidth": 1200

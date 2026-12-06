@@ -181,9 +181,9 @@
   },
   "devices": {
     "h2": "Feito para iPhone e iPad",
-    "body": "O FC Architect foi criado de raiz para iPhone, iPhone Duo e iPad. Fora dos jogos ao vivo, tens sempre no topo do ecrã o dinheiro em caixa, o próximo jogo e as notificações. No iPad, o clube abre numa vista com barra lateral, com espaço para ver tudo, em qualquer orientação.",
+    "body": "O FC Architect foi criado de raiz para iPhone, iPhone Duo e iPad. Fora dos jogos ao vivo, tens sempre no topo do ecrã o dinheiro em caixa, o próximo jogo e as notificações. No iPad, vês o estádio inteiro de uma só vez durante um jogo ao vivo, e o clube abre numa vista com barra lateral, com espaço para ver tudo, em qualquer orientação.",
     "shot": "ipad",
-    "alt": "FC Architect no iPad: o ecrã Clube com o emblema e os equipamentos em cima e, por baixo, o próximo jogo, os objetivos da direção e a prospeção",
+    "alt": "Jogo ao vivo no iPad contra o Sporting CP B: o estádio inteiro em 3D com os 22 jogadores e as bancadas e, por baixo, os controlos de velocidade e o relato",
     "bullets": [
       "Joga-se offline, sem conta",
       "Em português, inglês, alemão, francês, italiano, espanhol e neerlandês",
@@ -290,7 +290,7 @@
       "stadium": "~/Architect Universe/FC Architect/App Store/Website 1.14/pt/04-stadium.png",
       "kits": "~/Architect Universe/FC Architect/App Store/Website 1.14/pt/12-kit.png",
       "squad": "~/Architect Universe/FC Architect/App Store/iPhone 6.9-inch/pt/02-squad.png",
-      "ipad": "~/Architect Universe/FC Architect/App Store/iPad 13-inch/pt/16-board-objectives.png"
+      "ipad": "~/Architect Universe/FC Architect/App Store/iPad 13-inch/pt/11-updated-game-sim.png"
     },
     "shotWidth": 640,
     "ipadWidth": 1200

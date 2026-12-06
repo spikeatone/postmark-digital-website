@@ -180,9 +180,9 @@
   },
   "devices": {
     "h2": "Gemaakt voor iPhone en iPad",
-    "body": "FC Architect is native gebouwd voor iPhone, iPhone Duo en iPad. Je kas, je volgende wedstrijd en je meldingen staan bovenaan elk tabblad. Op de iPad zie je je club in een indeling met zijbalk, met ruimte voor het hele plaatje, staand en liggend.",
+    "body": "FC Architect is native gebouwd voor iPhone, iPhone Duo en iPad. Je kas, je volgende wedstrijd en je meldingen staan bovenaan elk tabblad. Op de iPad zie je tijdens een livewedstrijd het hele stadion in één keer. Je club opent er in een indeling met zijbalk, met ruimte voor het hele plaatje, staand en liggend.",
     "shot": "ipad",
-    "alt": "FC Architect op de iPad: het clubscherm met het logo en de tenues boven de volgende wedstrijd, in de KNVB Beker tegen FC Emmen, de doelen van het bestuur en scouting",
+    "alt": "Livewedstrijd op de iPad tegen Almere City: het hele 3D-stadion met alle 22 spelers en de tribunes, met daaronder de snelheidsknoppen en het liveverslag",
     "bullets": [
       "Speelt offline, zonder account",
       "In het Nederlands, Engels, Duits, Frans, Italiaans, Spaans en Portugees",
@@ -289,7 +289,7 @@
       "stadium": "~/Architect Universe/FC Architect/App Store/Website 1.14/nl/04-stadium.png",
       "kits": "~/Architect Universe/FC Architect/App Store/Website 1.14/nl/12-kit.png",
       "squad": "~/Architect Universe/FC Architect/App Store/iPhone 6.9-inch/nl/02-squad.png",
-      "ipad": "~/Architect Universe/FC Architect/App Store/iPad 13-inch/nl/16-board-objectives.png"
+      "ipad": "~/Architect Universe/FC Architect/App Store/iPad 13-inch/nl/11-updated-game-sim.png"
     },
     "shotWidth": 640,
     "ipadWidth": 1200
