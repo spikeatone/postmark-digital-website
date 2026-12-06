@@ -69,8 +69,10 @@ def check(rel):
     errs = []
     if html.count("<h1") != 1:
         errs.append("h1 count %d" % html.count("<h1"))
-    if "—" in html:
-        errs.append("em dash x%d" % html.count("—"))
+    # Reviews are verbatim from the App Store, so a reviewer's own em dash is allowed.
+    ours = re.sub(r'<section class="reviews".*?</section>', "", html, flags=re.S)
+    if chr(0x2014) in ours:
+        errs.append("em dash x%d" % ours.count(chr(0x2014)))
     for tag, a in p.tags:
         if tag == "img" and "alt" not in a:
             errs.append("img without alt: %s" % a.get("src"))
