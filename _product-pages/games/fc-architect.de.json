@@ -11,7 +11,7 @@
   "minOS": "18.0",
   "languages": ["de", "en", "fr", "it", "es", "pt", "nl"],
   "footerNote": "Vereins-, Liga- und Wettbewerbsnamen dienen nur der Identifizierung; FC Architect ist mit keiner Liga, keinem Verein und keinem Verband verbunden und wird von ihnen weder unterstützt noch lizenziert.",
-  "_comment_facts": "Brought to app version 1.14 on 6 Dec 2026, from the English page. The 1.10 additions (bids for rival clubs' players, scout levels, club squads) were translated 8 Oct 2026 from the English page, whose facts are checked against the live 1.10 (51) build: see fc-architect.json's _comment_facts. The bid screenshot's alt names no player (generated names can match real people) and leaves out the on-screen league name. German translation of fc-architect.json (same slug; published at /de/fc-architect/ with hreflang). Facts identical to the English page, checked 7-8 Oct 2026 against the live 1.9 build and the live de-DE listing: see fc-architect.json's _comment_facts for every source. The German screenshots (App Store/iPhone 6.9-inch/de/) show a German career: 3. Liga, 20 clubs, 38 matchdays (LeaguePyramid.swift:52), live match vs 1. FC Saarbrücken. Terms follow the app's German strings and the de-DE listing (Ausgangslage, Vorstandsziele, Live spielen, Sofort-Ergebnis, Heim/Auswärts/Ausweich). 'Bundesliga' stays out of the title, headings and copy, as in the de-DE listing (trademark caution). Search targets from Apple Ads DE: fußballmanager (best, $1.50 CPI), fussball manager, verein aufbauen / fußballverein gründen, fußball simulation. A native-speaker read is recommended before relying on this copy.",
+  "_comment_facts": "CORRECTED 7 Dec 2026: no play-off claims. In 1.14 (722da98) the player's club moves on final position alone (CareerEngine.movement); play-off ties only place the other clubs. No 'lowest fully professional' claim and no 'every league scores like itself': only the top flights are tuned to their own country, lower divisions use England's ratios (LeagueScoring). Brought to app version 1.14 on 6 Dec 2026, from the English page. The 1.10 additions (bids for rival clubs' players, scout levels, club squads) were translated 8 Oct 2026 from the English page, whose facts are checked against the live 1.10 (51) build: see fc-architect.json's _comment_facts. The bid screenshot's alt names no player (generated names can match real people) and leaves out the on-screen league name. German translation of fc-architect.json (same slug; published at /de/fc-architect/ with hreflang). Facts identical to the English page, checked 7-8 Oct 2026 against the live 1.9 build and the live de-DE listing: see fc-architect.json's _comment_facts for every source. The German screenshots (App Store/iPhone 6.9-inch/de/) show a German career: 3. Liga, 20 clubs, 38 matchdays (LeaguePyramid.swift:52), live match vs 1. FC Saarbrücken. Terms follow the app's German strings and the de-DE listing (Ausgangslage, Vorstandsziele, Live spielen, Sofort-Ergebnis, Heim/Auswärts/Ausweich). 'Bundesliga' stays out of the title, headings and copy, as in the de-DE listing (trademark caution). Search targets from Apple Ads DE: fußballmanager (best, $1.50 CPI), fussball manager, verein aufbauen / fußballverein gründen, fußball simulation. A native-speaker read is recommended before relying on this copy.",
   "theme": {
     "bg": "#0C2110",
     "bgAlt": "#0F3214",
@@ -72,8 +72,8 @@
   "intro": {
     "h2": "Ein Fußballmanager auf den echten Ligapyramiden",
     "paragraphs": [
-      "FC Architect ist eine Fußballmanager-Simulation für alle, die aufs Detail achten. Wähle eines von sieben Ländern und steig in der untersten voll professionellen Liga ein, gegen die echten Vereine, die dort in der Saison 2026/27 spielen. Die Auf- und Abstiegsregeln jedes Landes sind so nachgebildet, wie sie veröffentlicht sind: die Vierer-Playoffs in England, die Relegation 16. gegen 3. in Deutschland, das französische Barrage und das Serie-C-Finalturnier mit 28 Vereinen.",
-      "Die Spiel-Engine ist an sieben Saisons echter Ergebnisse geeicht, und jede Liga trifft auf ihre eigene Art. Auch das Geld ist echt. In den unteren Ligen fressen die Gehälter den Großteil des Umsatzes, und Verluste zehren an deinem eigenen Vermögen, bis es aufgebraucht ist. Jeder Aufstieg zählt."
+      "FC Architect ist eine Fußballmanager-Simulation für alle, die aufs Detail achten. Wähle eines von sieben Ländern und fang unten an: in Deutschland und Italien in der dritten Liga, in England in der vierten, in Spanien, Frankreich, Portugal und den Niederlanden in der zweiten. Du triffst auf die echten Vereine, die dort in der Saison 2026/27 spielen, und jedes Land hat seine eigenen Auf- und Abstiegsplätze.",
+      "Die Spiel-Engine ist an echten Ergebnissen aus mehreren Jahren geeicht. Deshalb fallen im deutschen Oberhaus mehr Tore pro Spiel als im spanischen, genau wie in Wirklichkeit. Auch das Geld ist echt. In den unteren Ligen fressen die Gehälter den Großteil des Umsatzes, und Verluste zehren an deinem eigenen Vermögen, bis es aufgebraucht ist. Jeder Aufstieg zählt."
     ]
   },
   "highlights": [
@@ -81,7 +81,7 @@
       "shot": "league",
       "eyebrow": "Die Pyramiden",
       "h2": "Ganz unten anfangen, gegen echte Vereine",
-      "body": "Wähle England, Spanien, Deutschland, Italien, Frankreich, Portugal oder die Niederlande und starte in der 3. Liga, der League Two, der Serie C, der Ligue 2, der Segunda División, der Liga Portugal 2 oder der Eerste Divisie. In jedem Land gelten die echten Regeln für Auf- und Abstieg, Playoffs und Punktgleichheit, und Zweitmannschaften können nie aufsteigen. Eine Saison in der 3. Liga hat 38 Spieltage.",
+      "body": "Wähle England, Spanien, Deutschland, Italien, Frankreich, Portugal oder die Niederlande und starte in der 3. Liga, der League Two, der Serie C, der Ligue 2, der Segunda División, der Liga Portugal 2 oder der Eerste Divisie. Bei Punktgleichheit gelten in jedem Land die echten Regeln, und Zweitmannschaften können nie aufsteigen. Eine Saison in der 3. Liga hat 38 Spieltage.",
       "alt": "Tabelle der 3. Liga nach 28 Spieltagen, Demo FC mit 46 Punkten auf Platz 8 von 20 Vereinen, sechs Punkte hinter Platz 3"
     },
     {
@@ -209,7 +209,7 @@
     },
     {
       "q": "Kann ich in Deutschland starten?",
-      "a": "Ja. Wähle Deutschland und starte in der 3. Liga gegen die echten Vereine der Saison 2026/27. Es gelten die deutschen Regeln, auch die Relegation zwischen dem Tabellen-16. der höheren und dem Tabellen-3. der unteren Liga. Insgesamt gibt es 18 Ligen in sieben Ländern."
+      "a": "Ja. Wähle Deutschland und starte in der 3. Liga gegen die echten Vereine der Saison 2026/27. Bei Punktgleichheit gelten die deutschen Regeln, und Zweitmannschaften können nie aufsteigen. Insgesamt gibt es 18 Ligen in sieben Ländern."
     },
     {
       "q": "Kann ich Spiele live coachen?",

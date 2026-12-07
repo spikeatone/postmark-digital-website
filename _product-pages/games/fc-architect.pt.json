@@ -12,7 +12,7 @@
   "minOS": "18.0",
   "languages": ["pt", "en", "de", "fr", "it", "es", "nl"],
   "footerNote": "Os nomes de clubes, ligas e competições são usados apenas para identificação; o FC Architect não tem qualquer ligação a ligas, clubes ou federações, nem é apoiado ou licenciado por nenhum deles.",
-  "_comment_facts": "Brought to app version 1.14 on 6 Dec 2026 from the English page, with the alt texts rewritten from the pt screenshots. The 1.10 additions (bids for players at other clubs, scout levels, club squads) were translated 8 Oct 2026 from the English page, and their facts are checked against the live 1.10 (51) build; see fc-architect.json's _comment_facts. DEVIATION: the bid alt describes the player by age, position and club, never by his generated name (the pt shot's name matches a real Portugal international's nickname). European Portuguese (pt-PT, tu-form) translation of fc-architect.json, made 8 Oct 2026; facts identical, see the English file's _comment_facts for every source. Terms from the live pt-PT listing (subtitle 'Treinador: constrói o clube') and the app's pt-PT strings (Situação inicial, Objetivos da direção, Jogar ao vivo, Resultado imediato, Plantel, Jornada, Época, Entradas, Camarotes). Screenshots from iPhone 6.9-inch/pt/ show a Portuguese career: Liga Portugal 2, 18 clubs, 34 matchdays, live match vs Sporting CP B; Portugal FAQ rules from LeaguePyramid.swift:159-173. 'Liga Portugal' stays out of the title and all headings. Search targets (Apple Ads PT): treinador de futebol, futebol manager, jogo de futebol. A native pt-PT read is recommended.",
+  "_comment_facts": "CORRECTED 7 Dec 2026: no play-off claims. In 1.14 (722da98) the player's club moves on final position alone (CareerEngine.movement); play-off ties only place the other clubs. No 'lowest fully professional' claim and no 'every league scores like itself': only the top flights are tuned to their own country, lower divisions use England's ratios (LeagueScoring). Brought to app version 1.14 on 6 Dec 2026 from the English page, with the alt texts rewritten from the pt screenshots. The 1.10 additions (bids for players at other clubs, scout levels, club squads) were translated 8 Oct 2026 from the English page, and their facts are checked against the live 1.10 (51) build; see fc-architect.json's _comment_facts. DEVIATION: the bid alt describes the player by age, position and club, never by his generated name (the pt shot's name matches a real Portugal international's nickname). European Portuguese (pt-PT, tu-form) translation of fc-architect.json, made 8 Oct 2026; facts identical, see the English file's _comment_facts for every source. Terms from the live pt-PT listing (subtitle 'Treinador: constrói o clube') and the app's pt-PT strings (Situação inicial, Objetivos da direção, Jogar ao vivo, Resultado imediato, Plantel, Jornada, Época, Entradas, Camarotes). Screenshots from iPhone 6.9-inch/pt/ show a Portuguese career: Liga Portugal 2, 18 clubs, 34 matchdays, live match vs Sporting CP B; Portugal FAQ rules from LeaguePyramid.swift:159-173. 'Liga Portugal' stays out of the title and all headings. Search targets (Apple Ads PT): treinador de futebol, futebol manager, jogo de futebol. A native pt-PT read is recommended.",
   "theme": {
     "bg": "#0C2110",
     "bgAlt": "#0F3214",
@@ -73,8 +73,8 @@
   "intro": {
     "h2": "Um jogo de gestão de futebol assente nas pirâmides reais",
     "paragraphs": [
-      "O FC Architect é um jogo de gestão de futebol para quem gosta de pormenor. Escolhe um de sete países e entra na divisão totalmente profissional mais baixa, contra os clubes reais que lá jogam na época 2026-27. As regras de subida e descida de cada país estão reproduzidas tal como foram publicadas: os play-offs a quatro em Inglaterra, o play-off alemão entre o 16.º e o 3.º, o barrage francês e o quadro de 28 clubes da Serie C italiana.",
-      "O motor de jogo está calibrado com sete épocas de resultados reais, e cada liga marca à sua maneira. O dinheiro também é real. Nas divisões inferiores, os salários absorvem a maior parte das receitas, e os prejuízos saem do teu património pessoal até ele se esgotar, por isso cada subida conta."
+      "O FC Architect é um jogo de gestão de futebol para quem gosta de pormenor. Escolhe um dos sete países e começa de baixo: no segundo escalão em Portugal, em Espanha, em França e nos Países Baixos, no terceiro na Alemanha e em Itália, e no quarto em Inglaterra. Defrontas os clubes reais que lá jogam na época 2026-27, e cada país tem os seus próprios lugares de subida e de descida.",
+      "O motor de jogo está calibrado com anos de resultados reais: no primeiro escalão alemão marcam-se mais golos por jogo do que no espanhol, como na realidade. O dinheiro também é real. Nas divisões inferiores, os salários absorvem a maior parte das receitas, e os prejuízos saem do teu património pessoal até ele se esgotar, por isso cada subida conta."
     ]
   },
   "highlights": [
@@ -82,7 +82,7 @@
       "shot": "league",
       "eyebrow": "As pirâmides",
       "h2": "Começa na base, contra clubes reais",
-      "body": "Escolhe Portugal, Inglaterra, Espanha, Alemanha, Itália, França ou os Países Baixos e começa na Liga Portugal 2, na League Two, na Segunda División, na 3. Liga, na Serie C, na Ligue 2 ou na Eerste Divisie. Em cada país aplicam-se as regras reais de subida, descida, play-offs e desempate, e as equipas B nunca podem subir. Uma época na Liga Portugal 2 tem 34 jornadas.",
+      "body": "Escolhe Portugal, Inglaterra, Espanha, Alemanha, Itália, França ou os Países Baixos e começa na Liga Portugal 2, na League Two, na Segunda División, na 3. Liga, na Serie C, na Ligue 2 ou na Eerste Divisie. Em cada país aplicam-se os critérios de desempate reais, e as equipas B nunca podem subir. Uma época na Liga Portugal 2 tem 34 jornadas.",
       "alt": "Classificação da Liga Portugal 2 após 28 de 34 jornadas: a Académica lidera com 52 pontos e o Demo FC é 18.º e último, com 18, em zona de descida"
     },
     {
@@ -210,7 +210,7 @@
     },
     {
       "q": "Posso começar em Portugal?",
-      "a": "Sim. Escolhe Portugal e começa na Liga Portugal 2, contra os clubes reais da época 2026-27. Aplicam-se as regras portuguesas: os dois primeiros sobem diretamente, o 3.º disputa um play-off com o 16.º do primeiro escalão, e as equipas B nunca sobem. No total, há 18 divisões em sete países: Portugal, Inglaterra, Espanha, Alemanha, Itália, França e Países Baixos."
+      "a": "Sim. Escolhe Portugal e começa na Liga Portugal 2, contra os clubes reais da época 2026-27. Aplicam-se os critérios de desempate portugueses, e as equipas B nunca podem subir. No total, há 18 divisões em sete países: Portugal, Inglaterra, Espanha, Alemanha, Itália, França e Países Baixos."
     },
     {
       "q": "Posso jogar os jogos ao vivo?",
