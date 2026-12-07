@@ -135,7 +135,7 @@ then one build.
   - Organization + WebPage + VideoGame/MobileApplication + FAQPage JSON-LD;
   - **never aggregateRating or Review markup** (the ratings come from the App Store, and Google forbids that).
 - **Copy:**
-  - plain, specific, no em dashes;
+  - plain, specific; an em dash only where the grammar needs one, such as an aside (Spike, 7 Dec: "He'll drop one division to join you—but not two—and top-flight clubs don't sell"), set without spaces;
   - real aircraft names are approved; club and league names are for identification only;
   - keep top-flight league trademarks (Premier League, Bundesliga, LaLiga, Serie A, Ligue 1, Eredivisie, Liga Portugal) out of titles and headings;
   - never show league logos. FC ships real league logos in the app, and the designer accepted that risk on 7 Oct.

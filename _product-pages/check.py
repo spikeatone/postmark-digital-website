@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """HANDOFF §7 checks for every built page (product pages, drafts and the hand-written pages):
-one <h1>, no em dashes, every <img> has alt, JSON-LD parses, title <= 60 and description <= 160,
+one <h1>, every em dash listed for a look, every <img> has alt, JSON-LD parses, title <= 60 and description <= 160,
 every hreflang sibling lists the same set, and internal links and images exist on disk.
 
     /usr/bin/python3 _product-pages/check.py            # every page
@@ -72,7 +72,9 @@ def check(rel):
     # Reviews are verbatim from the App Store, so a reviewer's own em dash is allowed.
     ours = re.sub(r'<section class="reviews".*?</section>', "", html, flags=re.S)
     if chr(0x2014) in ours:
-        errs.append("em dash x%d" % ours.count(chr(0x2014)))
+        # Allowed where the grammar needs one, such as an aside (Spike, 7 Dec 2026). Listed so each gets a look.
+        for m in re.finditer(r".{0,30}\u2014.{0,30}", re.sub(r"<[^>]+>", "", ours)):
+            print("NOTE %s: em dash, check it's needed: %s" % (rel, m.group(0).strip()))
     for tag, a in p.tags:
         if tag == "img" and "alt" not in a:
             errs.append("img without alt: %s" % a.get("src"))
