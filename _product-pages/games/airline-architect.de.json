@@ -14,7 +14,7 @@
     "en"
   ],
   "footerNote": "Flugzeug-, Flughafen- und Airline-Namen dienen nur der Identifizierung; Airline Architect ist mit keinem Hersteller, keinem Flughafen und keiner Airline verbunden und wird von ihnen nicht unterstützt.",
-  "_comment_facts": "German version of airline-architect.json, refreshed 6 Dec 2026 for 2.0.5. Facts identical; every number's source is in that file's _comment_facts. Wording follows the live de-DE 2.0 listing and release notes and the app's German strings (Posteingang, Jetzt handeln / Mit Frist / Vorausplanen, Shop, Wartungsleiterin, Crew-Analyse); screenshots are the German 2.0 captures. The German build shows money in euros (symbol swap only, Currency.swift), so the start reads '20 Millionen Startkapital' with no currency. A native-speaker read is recommended.",
+  "_comment_facts": "Copy rewritten 7 Dec 2026 from Spike's approved English; states the German price (7,99 €): update when it changes. German version of airline-architect.json, refreshed 6 Dec 2026 for 2.0.5. Facts identical; every number's source is in that file's _comment_facts. Wording follows the live de-DE 2.0 listing and release notes and the app's German strings (Posteingang, Jetzt handeln / Mit Frist / Vorausplanen, Shop, Wartungsleiterin, Crew-Analyse); screenshots are the German 2.0 captures. The German build shows money in euros (symbol swap only, Currency.swift), so the start reads '20 Millionen Startkapital' with no currency. A native-speaker read is recommended.",
   "theme": {
     "bg": "#0B1230",
     "bgAlt": "#101937",
@@ -29,7 +29,7 @@
   },
   "seo": {
     "title": "Airline Architect: Airline-Manager für iPhone & iPad",
-    "description": "Ein Jet, 20 Mio. Startkapital, deine eigene Airline: 472 echte Flughäfen, 39 echte Flugzeuge, echte US-Ticketpreise. Gratis starten, Vollversion per Einmalkauf.",
+    "description": "Du hast 20 Mio. Startkapital und einen leeren Hangar. Bau deine Airline auf: 472 echte Flughäfen, 39 echte Flugzeuge, echte US-Ticketpreise. Gratis spielen.",
     "ogImage": "og.jpg",
     "ogImageAlt": "Ein Verkehrsflugzeug über der nächtlich beleuchteten Küste Nordamerikas, zwischen den Städten leuchten Flugrouten",
     "genre": [
@@ -46,12 +46,12 @@
     "imagePosition": "31% 50%",
     "h1": "Airline Architect",
     "h1Sub": "Der Airline-Manager für iPhone und iPad",
-    "lede": "Du beginnst mit 20 Millionen Startkapital und einem leeren Hangar. Kauf oder lease deinen ersten Jet, eröffne Routen zwischen 472 echten Flughäfen, stell die Crews dafür ein und mach aus einem Start-up mit einem einzigen Flugzeug eine weltweite Fluggesellschaft. Die Simulation pausiert nie: Jede Entscheidung triffst du, während der Rest deiner Airline weiterfliegt.",
+    "lede": "Du hast 20 Millionen Startkapital und einen leeren Hangar. Kauf oder lease deinen ersten Jet, such dir unter 472 echten Flughäfen die erste Route aus und finde heraus, ob sie sich rechnet. Wenn ja, kommt ein zweites Flugzeug dazu, später ein Drehkreuz und irgendwann der Rest der Welt. Die Uhr bleibt nie stehen: Während du überlegst, fliegt deine Airline weiter.",
     "chips": [
       "Kostenlos spielbar",
       "Einmalkauf, kein Abo",
       "Keine Werbung",
-      "iPhone & iPad"
+      "Offline spielbar"
     ]
   },
   "stats": [
@@ -73,102 +73,102 @@
     }
   ],
   "intro": {
-    "h2": "Eine realistische Airline-Simulation, kein Klickspiel",
+    "h2": "In dieser Airline-Simulation kostet dich das falsche Flugzeug Geld",
     "paragraphs": [
-      "Airline Architect ist eine tiefgehende Airline-Management-Simulation für alle, die Wirtschaftssimulationen mit echten Zahlen mögen. Ein echtes Modell der Passagiernachfrage macht die Streckenwahl zum Kern des Spiels: Setz einen Großraumjet auf eine schwache Strecke, und er fliegt halb leer. Setz einen kleinen Regionaljet auf eine stark gefragte Hauptstrecke, und du verschenkst Geld.",
-      "Alles im Spiel ist der realen Luftfahrt nachgebildet: echte Flughäfen und Inselpisten, reale Flugzeuge mit ihrer tatsächlichen Reichweite, Sitzzahl und ihren Betriebskosten, Crews mit echten Dienst- und Ruhezeiten und planmäßige Wartungs-Checks. Du triffst die strategischen Entscheidungen. Deine Flugzeuge fliegen ihre Routen, nehmen Passagiere an Bord und spielen ganz von selbst Umsatz ein."
+      "Ein großer Jet auf einer Strecke, die kaum jemand fliegt, hebt halb leer ab. Ist das Flugzeug für eine beliebte Strecke zu klein, bleiben zahlende Passagiere am Gate stehen. Wie viele Passagiere mitwollen, berechnet für jede Route ein echtes Nachfragemodell. Erfolg hast du, wenn das Flugzeug zur Strecke passt.",
+      "Auch sonst hält sich das Spiel an die echte Luftfahrt. Reichweite, Sitzzahl und Betriebskosten der Flugzeuge entsprechen den realen Vorbildern, Crews brauchen Ruhezeiten, und Wartungs-Checks musst du einplanen. Du triffst die strategischen Entscheidungen. Deine Flugzeuge fliegen ihre Routen, nehmen Passagiere an Bord und verdienen Geld, ohne dass du eingreifen musst."
     ]
   },
   "highlights": [
     {
       "shot": "map",
       "eyebrow": "Die Karte",
-      "h2": "472 echte Flughäfen auf einer bildschirmfüllenden Karte",
-      "body": "Tippe Städte an, um eine Route zu bauen, häng weitere Stopps zu einem Rundkurs an und tippe auf eine beliebige Stadt, um ihre Flughafenseite zu öffnen. Färbe die Karte nach Routengewinn, Flotte oder Konkurrenz. Eine Tag-und-Nacht-Grenze wandert über den Globus, und echte Nachtflugverbote sperren Städte für späte Abflüge.",
+      "h2": "Dein ganzes Streckennetz auf einer Karte",
+      "body": "Tippe zwei Flughäfen an, und die Route steht. Mit weiteren Stopps verbindest du mehrere Städte zu einem Rundkurs. Färbe die Karte nach Routengewinn, Flotte oder Konkurrenz, dann siehst du, wo es gut läuft. Beim Spielen zieht die Nacht über den Globus, und echte Nachtflugverbote sperren Städte für späte Abflüge.",
       "alt": "Die Streckenkarte von Nordamerika mit 179 Routen, gefärbt nach Gewinn: 173 mit Gewinn, 6 mit Verlust, dazu der Button „Route eröffnen“"
     },
     {
       "shot": "plan",
       "eyebrow": "Streckenplanung",
       "h2": "Sieh, was eine Route bringt, bevor du sie eröffnest",
-      "body": "Die Routenplanung zeigt Gewinn pro Tag, erwartete Auslastung, Nachfrage und deinen Drehkreuz-Bonus und schlägt das beste Flugzeug vor. Die Ticketpreise auf US-Strecken stammen aus den Flugpreisdaten des US-Verkehrsministeriums für 2025 und 2026 und decken rund 5.800 Flughafenpaare ab. Eine schwach nachgefragte Strecke, die nur eine Airline fliegt, kann das Doppelte des üblichen Preises bringen, eine stark beflogene Hauptstrecke von Küste zu Küste dagegen weniger, als du denkst.",
+      "body": "Die Routenplanung zeigt dir Gewinn pro Tag, erwartete Auslastung, Nachfrage und deinen Drehkreuz-Bonus und schlägt das beste Flugzeug vor. Die Ticketpreise für US-Strecken stammen aus den Daten des US-Verkehrsministeriums für 2025 und 2026 und decken rund 5.800 Flughafenpaare ab. Auf einer ruhigen Strecke, die nur eine einzige Airline fliegt, kann ein Ticket doppelt so viel einbringen wie üblich. Auf einer viel beflogenen Strecke von Küste zu Küste ist es dagegen weniger, als du denkst.",
       "alt": "Routenplanung von Denver nach Amsterdam: 401.000 € Gewinn pro Tag, 92 % Auslastung, 80 % Drehkreuz-Bonus und ein Button, um einen Airbus A380 zu kaufen und die Route zu eröffnen"
     },
     {
       "shot": "store",
       "eyebrow": "Flugzeuge",
       "h2": "39 echte Flugzeugtypen, vom Turboprop bis zum A380",
-      "body": "Der Shop zeigt, was jedes Flugzeug auf deiner Route verdienen würde, dazu die Preise für Neukauf, Leasing und Gebrauchtkauf. Flieg Dash 8 und ATR 42, Embraer- und CRJ-Regionaljets, die A320- und die 737-Familie sowie Großraumjets bis hin zu 787, A350, 747-8 und A380. Jedes Flugzeug altert, und alte Maschinen kosten mehr im Unterhalt.",
+      "body": "Bevor du Geld ausgibst, zeigt dir der Shop, was jedes Flugzeug auf deiner Route einbringen würde und was es neu, geleast oder gebraucht kostet. Zur Auswahl stehen Dash 8, ATR 42, Embraer und CRJ, die A320- und die 737-Familie und Großraumjets bis hin zu 787, A350, 747-8 und A380. Jedes Flugzeug altert, und alte Maschinen kosten mehr im Unterhalt.",
       "alt": "Der Flugzeug-Shop für Denver nach Amsterdam empfiehlt den Airbus A380, mit Gewinn pro Tag und Preisen für Kauf, Leasing und Gebrauchtkauf"
     },
     {
       "shot": "inbox",
       "eyebrow": "Der Posteingang",
-      "h2": "Alle Entscheidungen an einem Ort, und die Uhr läuft weiter",
-      "body": "Flugzeuge am Boden, Crew-Engpässe, Angebote von Flughäfen und anstehende Checks landen in einer nach Dringlichkeit sortierten Liste: „Jetzt handeln“, „Mit Frist“ oder „Vorausplanen“. Der Rest deiner Airline fliegt weiter, während du entscheidest. Drossle das Tempo auf ein Viertel, um in Ruhe nachzudenken, oder lass die Zeit 100-mal schneller laufen. Braucht etwas deine Aufmerksamkeit, bremst das Spiel von selbst ab.",
+      "h2": "Auch wenn es Ärger gibt, geht der Flugbetrieb weiter",
+      "body": "Im Posteingang siehst du, was du sofort entscheiden musst, was eine Frist hat und was du vorausplanen kannst. Dort landen Flugzeuge, die am Boden festsitzen, Crew-Engpässe, Angebote von Flughäfen und anstehende Wartungs-Checks. Willst du in Ruhe nachdenken, drosselst du das Tempo auf ein Viertel. Läuft alles rund, lässt du die Zeit bis zu 100-mal so schnell laufen. Wenn etwas deine Aufmerksamkeit braucht, bremst das Spiel von selbst ab.",
       "alt": "Der Posteingang mit zwei Flugzeugen am Boden, die unter „Jetzt handeln“ auf ihre Reparatur warten, und dem Routen-Angebot eines Flughafens, das in 11 Tagen abläuft"
     },
     {
       "shot": "finance",
       "eyebrow": "Finanzen",
-      "h2": "Vom Start-up an die Börse",
-      "body": "Eine einzige Aufstellung zeigt, woher dein Geld kommt und wohin es fließt, und jede Gruppe lässt sich für Details aufklappen. Finanziere die Expansion mit Krediten oder bring deine Airline an die Börse, mit Live-Aktienkurs, aktivistischen Investoren und einem Vorstand, der dich absetzen kann. Nimm dann konkurrierende Airlines unter die Lupe, übernimm sie und überstehe die Integration.",
+      "h2": "Geh an die Börse, und der Vorstand redet mit",
+      "body": "Eine einzige Aufstellung zeigt, woher dein Geld kommt und wohin es fließt. Mit Krediten wächst du schneller. Oder du gehst an die Börse und hast es dann mit einem Aktienkurs, aktivistischen Investoren und einem Vorstand zu tun, der dich absetzen kann. Du kannst auch einen Konkurrenten unter die Lupe nehmen und ihn kaufen. Dann musst du nur noch die Fusion überstehen.",
       "alt": "Finanzübersicht mit 6,0 Mrd. € Nettovermögen, dem Verlauf seit dem Start und einer Cashflow-Aufstellung vom Startkapital bis zu den verfügbaren Mitteln"
     }
   ],
   "details": {
-    "h2": "Steuere jeden Bereich deiner Airline",
+    "h2": "Was deine Flugzeuge in der Luft hält",
     "items": [
       {
         "shot": "maintenance",
-        "h3": "Behalte die Wartung im Griff",
-        "body": "Bei jedem C- und D-Check hast du die Wahl: einen Reservejet einsetzen, Ersatz kaufen oder die Route pausieren. Fliegst du 30 Tage lang 100 Routen, kannst du eine Wartungsleiterin einstellen, die das alles für dich übernimmt.",
+        "h3": "Plane die Wartung ein",
+        "body": "Muss ein Flugzeug zu einem großen Check, entscheidest du, was aus seiner Route wird: Du setzt ein Reserveflugzeug ein, kaufst ein weiteres oder pausierst die Route. Wer 30 Tage lang 100 Routen fliegt, kann eine Wartungsleiterin einstellen, die das alles übernimmt.",
         "alt": "Ein fälliger C-Check mit Ausfallzeit und Kosten und der Wahl, Ersatz zu kaufen oder die Route zu pausieren"
       },
       {
         "shot": "crews",
-        "h3": "Stell Crews ein und bilde sie aus",
-        "body": "Crews halten echte Dienst- und Ruhezeiten ein, eine Crew kann also nicht ewig fliegen. Sieh, welchen Flugzeugfamilien Crews fehlen, stell beliebig viele auf einmal ein und schule sie im eigenen Trainingszentrum.",
+        "h3": "Stell Crews ein, bevor sie fehlen",
+        "body": "Für Crews gelten echte Dienst- und Ruhezeiten, eine Crew kann also nicht ewig fliegen. Sieh nach, bei welchen Flugzeugfamilien es eng wird, stell so viele Crews auf einmal ein, wie du brauchst, und schule sie im eigenen Trainingszentrum.",
         "alt": "Crew-Analyse mit einsatzbereiten und nötigen Crews je Flugzeugfamilie; bei A320, 737 und E170/175 fehlen je 7 Crews"
       },
       {
         "shot": "livery",
         "h3": "Flieg in deinen eigenen Farben",
-        "body": "Wähle Rumpfbeschriftung, Schriftart, Farben und Heckemblem und sieh deine Lackierung auf jedem Flugzeug, das du besitzt.",
+        "body": "Such dir Rumpfbeschriftung, Schriftart, Farben und Heckemblem aus. Deine Lackierung siehst du dann auf jedem Flugzeug, das dir gehört.",
         "alt": "Der Lackierungs-Editor bringt Airline-Namen, türkisfarbenes Leitwerk und Emblem auf einen Jet"
       },
       {
         "shot": "rivals",
         "h3": "Behalte die Konkurrenz im Blick",
-        "body": "Sieh, welche deiner Routen umkämpft sind und wo andere Airlines ihre Drehkreuze haben. Deine Konkurrenten fliegen Flotten, die der realen Welt entsprechen.",
+        "body": "Du siehst, welche deiner Routen umkämpft sind und wo andere Airlines ihre Drehkreuze haben. Ihre Flotten sind so zusammengesetzt wie in der Realität.",
         "alt": "Die Karte von Europa in der Konkurrenz-Ansicht, mit 107 umkämpften Routen und 29 Drehkreuzen der Konkurrenz in Violett"
       }
     ]
   },
   "world": {
-    "h2": "Eine Welt, die lebendig wirkt",
+    "h2": "Die Welt macht es dir nicht leicht",
     "items": [
       {
-        "h3": "Drehkreuze und Lounges",
-        "body": "Sichere dir eine Stadt mit einem Drehkreuz und einer Lounge, bau Kundentreue auf und halte Konkurrenten fern. Eine Live-Ansicht der Amortisierung verrät dir, ob es sich lohnt."
+        "h3": "Mach eine Stadt zu deinem Drehkreuz",
+        "body": "Mit einem Drehkreuz und einer Lounge bindest du Kunden und hältst Konkurrenten auf Abstand. Ob sich die Investition auszahlt, kannst du live verfolgen."
       },
       {
         "h3": "Gestalte jede Kabine",
         "body": "Wähle ein Layout von „Hohe Dichte“ bis „Langstrecken-Flaggschiff“ oder verteile die Sitze selbst auf First, Business, Premium Economy und Economy."
       },
       {
-        "h3": "Echte Jahreszeiten und echtes Wetter",
-        "body": "Hurrikansaison, Winterstürme und Monsun bestimmen, wo und wann Störungen zuschlagen."
+        "h3": "Echte Jahreszeiten, echtes Wetter",
+        "body": "Hurrikansaison, Winterstürme und Monsun bestimmen, wo und wann es zu Störungen kommt."
       },
       {
         "h3": "29 Game-Center-Erfolge",
-        "body": "Meilensteine von deiner ersten Route bis zu deiner ersten Übernahme, und deine Rekorde hält das Spiel fest."
+        "body": "Von der ersten Route bis zur ersten Übernahme. Deine Rekorde hält das Spiel fest."
       }
     ]
   },
   "devices": {
-    "h2": "Gemacht für iPhone und iPad",
-    "body": "Airline Architect ist nativ für iPhone und iPad entwickelt. Auf dem iPad sitzen die Tabs in einer Leiste links, der Rest des Bildschirms gehört der Karte. Deine Airlines werden über iCloud synchronisiert: Plane unterwegs eine Route auf dem iPhone und treib die Expansion zu Hause auf dem iPad voran.",
+    "h2": "Dieselbe Airline auf iPhone und iPad",
+    "body": "Deine Airlines werden über iCloud synchronisiert. So spielst du auf dem einen Gerät dort weiter, wo du auf dem anderen aufgehört hast. Airline Architect ist für beide entwickelt. Auf dem iPad sitzen die Tabs in einer Leiste links, der Rest des Bildschirms gehört der Karte.",
     "shot": "ipad",
     "alt": "Airline Architect auf dem iPad: die Streckenkarte von Nordamerika füllt den Bildschirm neben der Tab-Leiste",
     "bullets": [
@@ -178,8 +178,8 @@
     ]
   },
   "pricing": {
-    "h2": "Kostenlos spielen. Einmal zahlen, unbegrenzt wachsen.",
-    "body": "Airline Architect kannst du kostenlos im App Store laden. In der Gratisversion baust du eine Airline mit bis zu 6 Flugzeugen und 5 Routen auf. Das reicht für dein erstes Drehkreuz und um herauszufinden, ob das Spiel etwas für dich ist. Ein einziger Einmalkauf schaltet die Vollversion ohne Begrenzungen frei.",
+    "h2": "Das erste Drehkreuz ist gratis. Für alles Weitere zahlst du nur einmal.",
+    "body": "In der Gratisversion führst du eine Airline mit bis zu 6 Flugzeugen und 5 Routen. Das reicht, um dein erstes Drehkreuz aufzubauen und zu merken, ob dir das Spiel liegt. Danach hebt ein einmaliger Kauf für 7,99 € die Grenzen dauerhaft auf.",
     "bullets": [
       "Kein Abo",
       "Keine Werbung",
@@ -189,7 +189,7 @@
   "faq": [
     {
       "q": "Ist Airline Architect kostenlos?",
-      "a": "Ja. Airline Architect kannst du kostenlos laden und spielen. Die Gratisversion begrenzt deine Airline auf 6 Flugzeuge und 5 Routen, das reicht für dein erstes Drehkreuz. Ein Einmalkauf hebt die Grenzen für immer auf. Es gibt kein Abo und keine Werbung."
+      "a": "Ja, du kannst es kostenlos laden und mit bis zu 6 Flugzeugen und 5 Routen spielen. Das reicht für dein erstes Drehkreuz. Ein Einmalkauf für 7,99 € hebt die Grenzen dauerhaft auf. Es gibt kein Abo und keine Werbung."
     },
     {
       "q": "Gibt es Airline Architect für Android oder PC?",
@@ -201,7 +201,7 @@
     },
     {
       "q": "Wie realistisch ist Airline Architect?",
-      "a": "Das Spiel nutzt 472 echte Flughäfen, 39 reale Flugzeugtypen mit ihrer echten Reichweite, Sitzzahl und ihren Betriebskosten, echte US-Flugpreisdaten für rund 5.800 Flughafenpaare, Dienst- und Ruhezeiten für Crews sowie planmäßige A-, C- und D-Checks. Namen echter Airlines erscheinen nur als sachliche Referenzdaten, eine Verbindung zu ihnen besteht nicht."
+      "a": "Das Spiel nutzt 472 echte Flughäfen, 39 reale Flugzeugtypen mit echter Reichweite, echter Sitzzahl und echten Betriebskosten, echte US-Flugpreisdaten für rund 5.800 Flughafenpaare, Dienst- und Ruhezeiten für Crews sowie planmäßige A-, C- und D-Checks. Namen echter Airlines erscheinen nur als sachliche Referenzdaten, eine Verbindung zu ihnen besteht nicht."
     },
     {
       "q": "Kann ich dieselbe Airline auf iPhone und iPad spielen?",
@@ -209,11 +209,11 @@
     },
     {
       "q": "Kann ich das Spiel pausieren?",
-      "a": "Eine Pausetaste gibt es bewusst nicht: Störungen erreichen dich als Entscheidungen, während der Rest deiner Airline weiterfliegt. Das Tempo bestimmst du mit Zeitstufen von einem Viertel bis zum 100-Fachen, und wenn ein Ereignis deine Aufmerksamkeit braucht, bremst das Spiel von selbst ab."
+      "a": "Eine Pausetaste gibt es bewusst nicht. Bei Störungen musst du entscheiden, während der Rest deiner Airline weiterfliegt. Das Tempo bestimmst du selbst, von einem Viertel bis zum 100-Fachen. Bei wichtigen Ereignissen wird das Spiel automatisch langsamer."
     },
     {
       "q": "Was unterscheidet Airline Architect von anderen Airline-Manager-Spielen?",
-      "a": "Airline Architect ist in erster Linie eine Einzelspieler-Simulation. Es gibt keine Energie-Timer, kein Warten aufs Einsammeln und keine Werbung. Nachfrage, Ticketpreise, Crews und Wartung sind der echten Branche nachgebildet. Die Strategie liegt also darin, das richtige Flugzeug für den richtigen Markt zu finden, nicht im schnelleren Tippen."
+      "a": "Nachfrage, Ticketpreise, Crews und Wartung sind der echten Branche nachgebildet. Es kommt also darauf an, für jede Strecke das richtige Flugzeug zu finden. Airline Architect ist ein Einzelspieler-Spiel ohne Energie-Timer, ohne Warten aufs Einsammeln und ohne Werbung."
     },
     {
       "q": "Welche Sprachen unterstützt das Spiel?",
@@ -221,8 +221,8 @@
     }
   ],
   "cta": {
-    "h2": "Deine erste Route wartet",
-    "body": "Lade Airline Architect kostenlos im App Store und bring deine Airline in die Luft."
+    "h2": "Wohin geht dein erster Flug?",
+    "body": "Lade Airline Architect kostenlos im App Store und eröffne deine erste Route."
   },
   "related": [
     {
