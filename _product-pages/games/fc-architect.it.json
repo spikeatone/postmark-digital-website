@@ -11,7 +11,7 @@
   "minOS": "18.0",
   "languages": ["it", "en", "de", "fr", "es", "pt", "nl"],
   "footerNote": "I nomi di club, campionati e competizioni sono usati solo a scopo identificativo; FC Architect non è affiliato a nessun campionato, club o federazione, né approvato o concesso in licenza da essi.",
-  "_comment_facts": "CORRECTED 7 Dec 2026: no play-off claims. In 1.14 (722da98) the player's club moves on final position alone (CareerEngine.movement); play-off ties only place the other clubs. No 'lowest fully professional' claim and no 'every league scores like itself': only the top flights are tuned to their own country, lower divisions use England's ratios (LeagueScoring). Brought to app version 1.14 on 6 Dec 2026 from the English page, with alt text written from the it screenshots. The 1.10 additions (bids for rival players, scout levels, club squads) were translated 8 Oct 2026 from the English page, and their facts are checked against the live 1.10 (51) build: see fc-architect.json's _comment_facts. The bid alt leaves out the player's generated name (it matches a real Italy international) and his league. Italian (tu-form) translation of fc-architect.json, made 8 Oct 2026. Facts identical to the English page: see fc-architect.json's _comment_facts for every source. Voice and terms from the live it listing (1.9 description, subtitle 'Manager di calcio: fai un club', keywords) and the app's it strings (Gioca dal vivo, Risultato immediato, Situazione di partenza: Classico / Nobile decaduta / Pieno di debiti / Progetto milionario, Obiettivi della società, Inerzia, Modulo, Contrasti, maglia di casa / da trasferta / terza, Patrimonio personale, Monte ingaggi, centro sportivo). Screenshots: App Store/iPhone 6.9-inch/it/ and iPad 13-inch/it/, all present, no fallbacks; they show an Italian career in Serie C Girone A (20 clubs, 38 matchdays: LeaguePyramid.swift:127, 3 groups of 20) and a live match vs AlbinoLeffe. Only local addition: the Italy FAQ names the Serie B play-out (LeaguePyramid.swift:116, SeasonResolver.swift:219, also in the it listing) beside the 28-club Serie C bracket (SerieCPlayoff.swift). Top-flight league names kept out of title, h1Sub and headings. Search target 'manager di calcio' (listing subtitle); IT Apple Ads converts on the English 'football manager', kept in seo.keywords only. Native-speaker review pass 8 Oct 2026: language tightened to the app strings (Risultato immediato, GOL PREVISTI -> risultato previsto, le perdite intaccano il patrimonio, Gestione partite).",
+  "_comment_facts": "Copy rewritten 7 Dec 2026 from Spike's approved English; states the local price (7,99 €): update when it changes. CORRECTED 7 Dec 2026: no play-off claims. In 1.14 (722da98) the player's club moves on final position alone (CareerEngine.movement); play-off ties only place the other clubs. No 'lowest fully professional' claim and no 'every league scores like itself': only the top flights are tuned to their own country, lower divisions use England's ratios (LeagueScoring). Brought to app version 1.14 on 6 Dec 2026 from the English page, with alt text written from the it screenshots. The 1.10 additions (bids for rival players, scout levels, club squads) were translated 8 Oct 2026 from the English page, and their facts are checked against the live 1.10 (51) build: see fc-architect.json's _comment_facts. The bid alt leaves out the player's generated name (it matches a real Italy international) and his league. Italian (tu-form) translation of fc-architect.json, made 8 Oct 2026. Facts identical to the English page: see fc-architect.json's _comment_facts for every source. Voice and terms from the live it listing (1.9 description, subtitle 'Manager di calcio: fai un club', keywords) and the app's it strings (Gioca dal vivo, Risultato immediato, Situazione di partenza: Classico / Nobile decaduta / Pieno di debiti / Progetto milionario, Obiettivi della società, Inerzia, Modulo, Contrasti, maglia di casa / da trasferta / terza, Patrimonio personale, Monte ingaggi, centro sportivo). Screenshots: App Store/iPhone 6.9-inch/it/ and iPad 13-inch/it/, all present, no fallbacks; they show an Italian career in Serie C Girone A (20 clubs, 38 matchdays: LeaguePyramid.swift:127, 3 groups of 20) and a live match vs AlbinoLeffe. Only local addition: the Italy FAQ names the Serie B play-out (LeaguePyramid.swift:116, SeasonResolver.swift:219, also in the it listing) beside the 28-club Serie C bracket (SerieCPlayoff.swift). Top-flight league names kept out of title, h1Sub and headings. Search target 'manager di calcio' (listing subtitle); IT Apple Ads converts on the English 'football manager', kept in seo.keywords only. Native-speaker review pass 8 Oct 2026: language tightened to the app strings (Risultato immediato, GOL PREVISTI -> risultato previsto, le perdite intaccano il patrimonio, Gestione partite).",
   "theme": {
     "bg": "#0C2110",
     "bgAlt": "#0F3214",
@@ -26,7 +26,7 @@
   },
   "seo": {
     "title": "FC Architect: manager di calcio per iPhone e iPad",
-    "description": "Manager di calcio: fonda un club in fondo alla piramide e scala i campionati veri di 7 paesi, contro 400 club reali. Prima stagione gratis su iPhone e iPad.",
+    "description": "Fonda il tuo club di calcio, parti dalla Serie C e portalo nella massima serie. 400 club veri, 7 paesi, partite dal vivo in 3D. Prima stagione gratis.",
     "ogImage": "og.jpg",
     "ogImageAlt": "Uno stadio di calcio illuminato dai riflettori di notte, ai margini di una città, con una tribuna ancora in costruzione accanto a una gru a torre e le luci della città che arrivano fino a un orizzonte dorato",
     "genre": [
@@ -35,7 +35,7 @@
       "Strategia",
       "Manageriale di calcio"
     ],
-    "keywords": "manager di calcio, gioco manageriale di calcio, football manager, gioco allenatore calcio, fondare un club di calcio"
+    "keywords": "manager di calcio, gioco manageriale di calcio, simulatore di calcio, gioco allenatore calcio, fondare un club di calcio"
   },
   "hero": {
     "image": "hero",
@@ -43,12 +43,12 @@
     "imagePosition": "60% 55%",
     "h1": "FC Architect",
     "h1Sub": "Il manager di calcio per iPhone e iPad",
-    "lede": "Fonda il tuo club di calcio in fondo a una vera piramide del calcio europeo e portalo fino alla massima serie. Dagli un nome, disegna lo stemma e le maglie, ingaggia giocatori nelle vere sessioni di mercato, imposta la tattica e gestisci la partita dal vivo in uno stadio in 3D, mentre i conti ti tengono con i piedi per terra. Sulla tua strada trovi 400 club veri.",
+    "lede": "Il tuo club non esiste ancora. Gli dai un nome, disegni lo stemma e le maglie e lo iscrivi a un vero campionato europeo, partendo dal basso, in un gioco con 400 club veri. Da lì in poi contano i tuoi acquisti, la tua tattica e i tuoi soldi, partita dopo partita, fino alla massima serie. Tutta la prima stagione è gratis.",
     "chips": [
       "Prima stagione gratis",
       "Acquisto una tantum, niente abbonamento",
       "Niente pubblicità",
-      "iPhone e iPad"
+      "Si gioca offline"
     ]
   },
   "stats": [
@@ -65,86 +65,86 @@
       "label": "coppe nazionali nel formato reale"
     },
     {
-      "value": "34",
-      "label": "obiettivi Game Center"
+      "value": "22",
+      "label": "giocatori in campo, dal vivo in 3D"
     }
   ],
   "intro": {
-    "h2": "Un gioco manageriale costruito sulle vere piramidi del calcio",
+    "h2": "Un gioco manageriale di calcio in cui il club è tuo",
     "paragraphs": [
-      "FC Architect è una simulazione manageriale di calcio per chi ama i dettagli. Scegli uno dei sette paesi e parti dal basso: dalla terza serie in Italia e in Germania, dalla quarta in Inghilterra, dalla seconda in Spagna, in Francia, in Portogallo e nei Paesi Bassi. Affronti i club veri che militano in quelle serie nella stagione 2026/27, e ogni paese ha i suoi posti promozione e retrocessione.",
-      "Il motore delle partite è calibrato su anni di risultati veri: nella massima serie tedesca si segnano più gol a partita che in quella spagnola, come nella realtà. Anche i soldi sono veri. Nelle serie minori gli ingaggi si mangiano gran parte del fatturato, e le perdite intaccano il tuo patrimonio personale finché non si esaurisce. Per questo ogni promozione conta."
+      "In questo manager di calcio il club lo inventi tu, mentre gli avversari sono veri. Parti da una categoria inferiore, e ogni posto che guadagni in classifica lo togli a un club che nel 2026/27 gioca davvero in quel campionato.",
+      "Il motore delle partite è calibrato su anni di risultati veri: nella massima serie tedesca si segnano più gol a partita che in quella spagnola, come nella realtà. Poi ci sono i soldi. Gli ingaggi si mangiano gran parte di quello che incassa un club piccolo e le perdite escono dal tuo patrimonio personale, quindi devi salire di categoria prima di restare al verde."
     ]
   },
   "highlights": [
     {
       "shot": "league",
       "eyebrow": "Le piramidi",
-      "h2": "Parti dal basso, contro club veri",
-      "body": "Scegli Italia, Inghilterra, Spagna, Germania, Francia, Portogallo o Paesi Bassi e parti dalla Serie C, dalla League Two, dalla 3. Liga, dalla Ligue 2, dalla Segunda División, dalla Liga Portugal 2 o dalla Eerste Divisie. Per gli arrivi a pari punti valgono i criteri veri di ogni paese, e le seconde squadre non possono mai salire. Una stagione di Serie C dura 38 giornate.",
+      "h2": "Parti da dove partono i club piccoli",
+      "body": "Se scegli l'Italia parti dalla Serie C, con 38 partite contro i club veri del tuo girone. In Inghilterra cominci dalla League Two, in Germania dalla 3. Liga, in Spagna dalla Segunda División, in Francia dalla Ligue 2, in Portogallo dalla Liga Portugal 2 e nei Paesi Bassi dalla Eerste Divisie. Se chiudi abbastanza in alto, sali di categoria, dove i club sono più forti e i diritti TV rendono di più.",
       "alt": "Classifica del Girone A di Serie C dopo 28 giornate su 38, con il Demo FC 14° su 20 squadre con 34 punti"
     },
     {
       "shot": "match",
       "eyebrow": "La partita",
       "h2": "Guarda la tua squadra giocare in uno stadio in 3D",
-      "body": "I 22 giocatori corrono, si girano ed esultano con i colori della loro squadra, mentre una telecamera in stile TV segue il gioco e stringe l'inquadratura su calci d'angolo, punizioni e rigori. Gli stadi sono di quattro grandezze, con i seggiolini nei colori della squadra di casa. Fai fino a 5 sostituzioni e regola la velocità da un quarto a 10×. Se preferisci il campo piatto, passa a Classico durante la partita. Oppure scegli il risultato immediato, o simula fino a fine stagione.",
+      "body": "I tuoi giocatori corrono, si girano ed esultano con i tuoi colori, mentre una telecamera in stile TV segue l'azione e stringe su calci d'angolo, punizioni e rigori. Gli stadi hanno quattro grandezze diverse, con i seggiolini nei colori della squadra di casa. Se stai perdendo, puoi fare fino a 5 cambi. Puoi rallentare la partita a un quarto della velocità o accelerarla fino a 10×, e passare alla visuale Classico se preferisci il campo piatto. Se hai poco tempo, scegli il risultato immediato o simula l'intera stagione.",
       "alt": "Partita dal vivo contro l'AlbinoLeffe nello stadio in 3D, con una piccola mappa del campo, la barra di inerzia e possesso, i comandi della velocità, la cronaca e il selettore tra Stadio e Classico"
     },
     {
       "shot": "lineup",
       "eyebrow": "Tattica",
-      "h2": "Scegli l'undici, il modulo e l'atteggiamento",
-      "body": "Scegli tra 8 moduli, 5 mentalità e 3 stili di contrasto. Tocca un giocatore per scambiarlo con un altro, e la vista del campo segue il tuo undici. Il risultato previsto si aggiorna a ogni modifica, prima ancora che tu confermi.",
+      "h2": "Prova un modulo e guarda come cambia il risultato previsto",
+      "body": "Cambia un giocatore, prova un altro degli 8 moduli, alza o abbassa il baricentro: il risultato previsto si aggiorna ogni volta. Con 5 mentalità e 3 stili di contrasto tra cui scegliere, puoi mettere alla prova un'idea prima del fischio d'inizio.",
       "alt": "Preparazione partita contro l'AlbinoLeffe con un 4-4-2 in campo, i ritratti e le valutazioni dei giocatori e i pulsanti Gioca dal vivo e Risultato immediato"
     },
     {
       "shot": "bid",
       "eyebrow": "Mercato",
-      "h2": "Fai offerte per i giocatori dei club rivali",
-      "body": "Durante una sessione di mercato, tocca un club nella classifica per vederne tutta la rosa, poi fai un'offerta per un giocatore: il suo valore oppure il 25% o il 50% in più. Il club accetta, ti dice la cifra che vuole oppure rifiuta, e in quel caso se ne riparla alla prossima sessione. Un giocatore accetta di scendere di una categoria per passare al tuo club, ma non di due, e i club di massima serie non ti vendono nessuno. Se ingaggi un titolare, il club che lo cede resta più debole finché non lo sostituisce.",
+      "h2": "Ingaggia l'attaccante che ti ha fatto gol",
+      "body": "Tocca un club rivale in classifica e ne vedi tutta la rosa. Quando il mercato è aperto puoi offrire il valore di un giocatore, oppure il 25% o il 50% in più. Il suo club accetta, fa il suo prezzo o rifiuta fino alla sessione successiva. Per venire da te un giocatore è disposto a scendere di una categoria, ma non di due, e i club di massima serie non vendono. Se prendi un titolare, il suo vecchio club resta più debole finché non lo sostituisce.",
       "alt": "Scheda giocatore di un attaccante dell'Arezzo di 26 anni, titolare con valutazione 62, già al suo apice e disposto a scendere di categoria: i 243.000 € chiesti dal club, l'ingaggio settimanale, il budget dopo il cartellino e il pulsante Ingaggia"
     },
     {
       "shot": "start",
       "eyebrow": "Il tuo club",
-      "h2": "Fonda un club e scegli come inizia",
-      "body": "Dai un nome al club e al suo stadio, disegna lo stemma, la maglia di casa, quella da trasferta e la terza, poi scegli la situazione di partenza: un avvio classico, una nobile decaduta con una rosa anziana, un club pieno di debiti che prima deve salvarsi, oppure un progetto milionario con soldi da spendere.",
+      "h2": "Parti ricco o pieno di debiti",
+      "body": "Dai un nome al club e allo stadio, disegna lo stemma e le tre maglie, poi scegli una delle quattro situazioni di partenza. Con Classico hai una rosa modesta e un po' di soldi da spendere. La nobile decaduta ha un grande stadio d'altri tempi, una rosa anziana e una società che pretende subito la promozione. Il club pieno di debiti ne rimborsa una parte a ogni giornata. Il progetto milionario ha un proprietario ricco, una rosa giovane e uno stadio piccolo.",
       "alt": "Schermata Nuovo club con le quattro situazioni di partenza (Classico, Nobile decaduta, Pieno di debiti e Progetto milionario) e il punto di partenza: Serie C, budget iniziale di 800.000 € e patrimonio di 5.000.000 €"
     },
     {
       "shot": "finance",
       "eyebrow": "Finanze",
-      "h2": "Soldi veri, conseguenze vere",
-      "body": "Entrano biglietteria, diritti TV, ricavi commerciali e premi. Escono ingaggi, trasferte, gestione delle partite e amministrazione. Un unico prospetto mostra i conti della stagione fin qui e la proiezione sull'intera stagione. I club delle serie minori sono strutturalmente in perdita, e le perdite intaccano il tuo patrimonio personale. Se si esaurisce, la banca ti offre un prestito di salvataggio, ma una volta sola. Se resti di nuovo senza soldi, la tua carriera è finita.",
+      "h2": "Se spendi troppo puoi perdere il club",
+      "body": "Incassi da biglietti, diritti TV, ricavi commerciali e premi. Paghi ingaggi, trasferte, gestione delle partite e amministrazione, e un unico prospetto ti mostra come chiuderai la stagione se continui così. Nelle categorie inferiori un club perde soldi per forza di cose, e la differenza la metti tu, di tasca tua. Se il tuo patrimonio personale si esaurisce, la banca ti offre un solo prestito di salvataggio. Se resti di nuovo senza soldi, la tua carriera è finita.",
       "alt": "Schermata Finanze con liquidità, patrimonio personale e monte ingaggi settimanale, poi i ricavi e i costi della stagione in un unico prospetto, fino al risultato netto e alla proiezione sull'intera stagione"
     }
   ],
   "details": {
-    "h2": "Gestisci ogni parte del club",
+    "h2": "Anche tra una partita e l'altra tocca a te",
     "items": [
       {
         "shot": "board",
-        "h3": "Raggiungi gli obiettivi della società",
-        "body": "Ogni stagione la società fissa due o tre obiettivi tra campionato, coppa e conti, con un premio per ogni obiettivo raggiunto.",
+        "h3": "Tieni contenta la società",
+        "body": "Ogni stagione la società ti dà due o tre obiettivi tra campionato, coppa e conti. Per ognuno che raggiungi incassi un premio.",
         "alt": "Schermata Club con la prossima partita, in trasferta contro il Treviso, la forma recente delle due squadre, il pulsante per giocarla dal vivo e tre obiettivi della società"
       },
       {
         "shot": "stadium",
-        "h3": "Costruisci lo stadio",
-        "body": "La capienza decide gli incassi, e la promozione non aggiunge posti. Costruisci nuove tribune, pronte in una, due o tre stagioni, aggiungi l'hospitality, vendi i diritti sul nome e migliora il centro sportivo per ridurre gli infortuni.",
+        "h3": "Riempi lo stadio, poi ingrandiscilo",
+        "body": "La capienza mette un tetto agli incassi, e la promozione non aggiunge nemmeno un posto. Costruisci tribune che aprono dopo una, due o tre stagioni, aggiungi l'area hospitality, vendi i diritti sul nome e migliora il centro sportivo per ridurre gli infortuni.",
         "alt": "Scheda Stadio con una foto del Demo Park sotto un cielo grigio e la pianta dello stadio, tribuna per tribuna"
       },
       {
         "shot": "kits",
-        "h3": "Disegna stemma e maglie",
-        "body": "Scegli uno dei 20 stemmi iniziali o crea il tuo con 4 forme e 14 simboli. Poi disegna la maglia di casa, quella da trasferta e la terza, con 5 motivi e i tuoi colori.",
+        "h3": "Dai al club i tuoi colori",
+        "body": "Parti da uno dei 20 stemmi già pronti o creane uno tuo con 4 forme e 14 simboli. Poi disegna la maglia di casa, quella da trasferta e la terza, scegliendo tra 5 motivi, e guarda la squadra giocare con quei colori.",
         "alt": "Schermata Crea la tua maglia con la maglia di casa a strisce bianche e blu, vista davanti e dietro, e la scelta di stile e colori"
       },
       {
         "shot": "squad",
-        "h3": "Una rosa che vive",
-        "body": "I giocatori invecchiano, crescono verso il loro potenziale e poi calano. I contratti si avvicinano alla scadenza, e infortuni, forma e morale cambiano di settimana in settimana. I club più grandi fanno offerte per i tuoi giocatori migliori, e sei tu a decidere se vendere.",
+        "h3": "Tieni insieme la rosa",
+        "body": "I giovani crescono verso il loro potenziale, i più anziani calano. I contratti si avvicinano alla scadenza, qualcuno si infortuna, e forma e morale cambiano di settimana in settimana. Quando un club più grande fa un'offerta per il tuo giocatore migliore, decidi tu se prendere i soldi.",
         "alt": "Schermata Rosa con 16 giocatori per ruolo, le bandiere della nazionalità, le valutazioni e il totale degli ingaggi settimanali"
       }
     ]
@@ -154,33 +154,33 @@
     "items": [
       {
         "h3": "Sette coppe nazionali",
-        "body": "Ogni coppa si gioca nel suo formato reale, con premi veri a ogni turno. Gioca la tua gara dal vivo o simulala, mentre il resto del tabellone va avanti intorno a te."
+        "body": "Ogni coppa si gioca nel suo formato reale, con i premi veri di ogni turno. Gioca la tua partita dal vivo o simulala, mentre il resto del tabellone va avanti."
       },
       {
-        "h3": "Sessioni di mercato",
-        "body": "Ingaggia giocatori da un mercato di 24 nomi a ogni sessione, oppure prendi degli svincolati in qualsiasi momento dell'anno. Il mercato segue le vere finestre di tesseramento."
+        "h3": "Le vere date del mercato",
+        "body": "A ogni sessione trovi 24 giocatori sul mercato, che apre e chiude nelle date reali. Gli svincolati li puoi ingaggiare tutto l'anno."
       },
       {
-        "h3": "Quattro livelli di osservatore",
-        "body": "Gioca senza osservatore oppure ingaggia un osservatore part-time, uno a tempo pieno o una rete di osservatori. Più è bravo il tuo osservatore, più precise sono le valutazioni dei giocatori degli altri club e più lunga è la lista di giocatori che ti segnala nella schermata Club. Solo la rete di osservatori ti mostra il prezzo di un giocatore prima della tua offerta."
+        "h3": "Paga per avere osservatori migliori",
+        "body": "Senza un osservatore, dei giocatori degli altri club hai solo un'idea approssimativa. Puoi passare a un osservatore part-time, a uno a tempo pieno e infine a una rete di osservatori: a ogni livello vedi di più e ti vengono segnalati più giocatori. Solo la rete ti mostra il prezzo prima dell'offerta."
       },
       {
-        "h3": "Una rosa per ogni club",
-        "body": "Apri la scheda di qualsiasi club dei campionati del tuo paese per vederne i 20 giocatori, valutati con la precisione che il tuo osservatore riesce a darti. E l'attaccante che ti fa gol lo trovi nella rosa del suo club."
+        "h3": "Studia il prossimo avversario",
+        "body": "Apri la scheda di qualsiasi club dei campionati del tuo paese per vederne i 20 giocatori. Più è bravo il tuo osservatore, più le valutazioni sono precise."
       },
       {
         "h3": "Si gioca offline",
-        "body": "La tua carriera gira sul tuo iPhone o iPad, senza account né server, e un salvataggio, se lo rigiochi, va sempre allo stesso modo."
+        "body": "La tua carriera resta sul tuo iPhone o iPad, senza account né server, quindi puoi giocare anche durante un lungo volo."
       },
       {
         "h3": "Obiettivi Game Center",
-        "body": "34 obiettivi, più le classifiche per il minor numero di stagioni fino alla massima serie e per il maggior numero di punti in una stagione d'esordio."
+        "body": "34 obiettivi, più le classifiche per chi arriva nella massima serie in meno stagioni e per chi fa più punti nella stagione d'esordio."
       }
     ]
   },
   "devices": {
-    "h2": "Fatto per iPhone e iPad",
-    "body": "FC Architect è sviluppato in modo nativo per iPhone, iPhone Duo e iPad. Tranne che durante le partite dal vivo, la liquidità, la prossima partita e le notifiche restano sempre in cima allo schermo. Su iPad, durante una partita dal vivo, vedi tutto lo stadio in una volta, e il club si apre con una barra laterale e tutto lo spazio per avere il quadro completo, in qualsiasi orientamento.",
+    "h2": "Su iPad vedi tutto lo stadio",
+    "body": "FC Architect è fatto per iPhone, iPhone Duo e iPad. Su iPad, durante una partita dal vivo, vedi tutto lo stadio in una volta, e le schermate del club hanno una barra laterale, in qualsiasi orientamento. Su ogni dispositivo la liquidità, la prossima partita e le notifiche restano in cima a ogni scheda.",
     "shot": "ipad",
     "alt": "Partita dal vivo su iPad contro l'AlbinoLeffe: tutto lo stadio in 3D con i 22 giocatori e le tribune, e sotto i comandi della velocità e la cronaca",
     "bullets": [
@@ -190,34 +190,34 @@
     ]
   },
   "pricing": {
-    "h2": "La tua prima stagione è gratis",
-    "body": "FC Architect si scarica gratis, e tutta la tua prima stagione è gratuita con ogni funzione: partite, coppe, mercato, stadio e finanze, fino al riepilogo di fine stagione. Con un solo acquisto una tantum la tua carriera continua, stagione dopo stagione.",
+    "h2": "Gioca una stagione intera prima di pagare",
+    "body": "La prima stagione è gratis e completa: partite, coppa, mercato, stadio e finanze, fino al riepilogo di fine stagione. In Serie C sono 38 giornate di campionato per capire se il gioco fa per te. Poi, con un solo acquisto, la tua carriera continua stagione dopo stagione. Costa 7,99 € e lo paghi una volta sola.",
     "bullets": [
       "Nessun abbonamento",
       "Nessuna pubblicità",
-      "Niente timer di energia né attese per raccogliere"
+      "Niente energia da ricaricare, niente attese"
     ]
   },
   "faq": [
     {
       "q": "FC Architect è gratis?",
-      "a": "Sì. FC Architect si scarica gratis, e tutta la tua prima stagione è gratuita con ogni funzione. Un acquisto una tantum sblocca tutte le stagioni successive, per tutta la durata della tua carriera. Non ci sono abbonamenti né pubblicità."
+      "a": "Tutta la prima stagione è gratis, con ogni funzione. Un acquisto una tantum (7,99 €) sblocca tutte le stagioni successive, per tutta la durata della tua carriera. Non ci sono abbonamenti né pubblicità."
     },
     {
       "q": "In FC Architect ci sono i club veri?",
-      "a": "Sì. Affronti 400 club veri delle piramidi 2026/27 di sette paesi, con i loro colori reali. Stemmi e giocatori sono generati, e il gioco non è affiliato a nessun campionato o club, né concesso in licenza da essi."
+      "a": "Sì. Affronti 400 club veri delle piramidi 2026/27 di sette paesi, con i loro colori reali. Stemmi e giocatori sono generati, e il gioco non è affiliato a nessun campionato o club e non ha licenze ufficiali."
     },
     {
       "q": "Posso iniziare in Italia?",
-      "a": "Sì. Scegli l'Italia e parti dalla Serie C, divisa in tre gironi da 20 squadre, contro i club veri della stagione 2026/27. Per gli arrivi a pari punti valgono i criteri italiani, e le seconde squadre non possono mai salire. In tutto ci sono 18 divisioni in sette paesi: Italia, Inghilterra, Spagna, Germania, Francia, Portogallo e Paesi Bassi."
+      "a": "Sì. Scegli l'Italia e parti dalla Serie C, divisa in tre gironi da 20 squadre, contro i club veri della stagione 2026/27. Puoi iniziare anche in Germania dalla terza serie, in Inghilterra dalla quarta, oppure in Spagna, Francia, Portogallo e Paesi Bassi dalla seconda. In tutto ci sono 18 divisioni in sette paesi."
     },
     {
       "q": "Posso giocare le partite dal vivo?",
-      "a": "Sì. Le partite dal vivo si giocano in uno stadio in 3D, o su un campo piatto se passi a Classico, a una velocità da un quarto a 10× e con un massimo di 5 sostituzioni. In alternativa puoi scegliere il risultato immediato. Puoi anche simulare una giornata o il resto della stagione."
+      "a": "Sì. Le partite dal vivo si giocano in uno stadio in 3D, o su un campo piatto se passi alla visuale Classico. Scegli la velocità, da un quarto a 10×, e puoi fare fino a 5 sostituzioni. Puoi anche scegliere il risultato immediato, oppure simulare una giornata o il resto della stagione."
     },
     {
       "q": "Posso ingaggiare giocatori di altri club?",
-      "a": "Sì. Durante una sessione di mercato, dalla classifica apri la scheda di qualsiasi club della piramide del tuo paese e fai un'offerta per uno dei suoi giocatori: quanto vale oppure il 25% o il 50% in più. Il club accetta, ti dice la cifra che vuole oppure rifiuta, e in quel caso se ne riparla alla prossima sessione. Un giocatore accetta di scendere di una categoria per passare al tuo club, ma non di due. I club di massima serie non ti vendono i loro giocatori. Puoi anche ingaggiare giocatori dal mercato di ogni sessione, e gli svincolati in qualsiasi momento."
+      "a": "Sì. Quando il mercato è aperto, tocca in classifica un club dei campionati del tuo paese e fai un'offerta per uno dei suoi giocatori: il suo valore, oppure il 25% o il 50% in più. Il club accetta, ti dice quanto vuole o rifiuta fino alla sessione successiva. Un giocatore accetta di scendere di una categoria per venire da te, ma non di due. I club di massima serie non ti vendono i loro giocatori. Puoi anche ingaggiare chi è sul mercato, e gli svincolati in qualsiasi momento."
     },
     {
       "q": "FC Architect è disponibile per Android o PC?",
@@ -233,11 +233,11 @@
     },
     {
       "q": "Cosa succede se il mio club resta senza soldi?",
-      "a": "Le perdite intaccano il tuo patrimonio personale. Quando si esaurisce, la banca ti offre un prestito di salvataggio, una sola volta nella storia del club. Lo rimborsi in tre stagioni con il 10% di interessi e non puoi ingaggiare nessuno per una sessione di mercato. Se lo rifiuti, o se resti di nuovo senza soldi, la carriera finisce. Puoi fondare un nuovo club in un altro slot di salvataggio."
+      "a": "Le perdite escono dal tuo patrimonio personale. Quando si esaurisce, la banca ti offre un prestito di salvataggio, una sola volta nella storia del club. Lo rimborsi in tre stagioni con il 10% di interessi e non puoi ingaggiare nessuno per una sessione di mercato. Se lo rifiuti, o se resti di nuovo senza soldi, la carriera finisce. Puoi fondare un nuovo club in un altro slot di salvataggio."
     },
     {
       "q": "In cosa è diverso dagli altri giochi manageriali di calcio?",
-      "a": "FC Architect è un gioco per giocatore singolo e ti fa partire con un club nuovo di zecca in fondo a una piramide vera. Niente timer di energia, niente pubblicità e niente vantaggi a pagamento. La scalata dipende dai tuoi acquisti, dalla tua tattica e da come gestisci i soldi."
+      "a": "Parti con un club nuovo invece di prenderne uno che esiste già, e cominci dal basso in un campionato vero. Si gioca da soli e si compra una volta sola. Non c'è energia da ricaricare, non c'è pubblicità e non si paga per vincere."
     },
     {
       "q": "In quali lingue è disponibile?",
@@ -246,7 +246,7 @@
   ],
   "cta": {
     "h2": "Il tuo club parte dal basso",
-    "body": "Scarica FC Architect gratis dall'App Store e inizia la scalata."
+    "body": "Dagli un nome, scegli un paese e gioca gratis la prima stagione."
   },
   "related": [
     {

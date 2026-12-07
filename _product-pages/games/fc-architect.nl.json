@@ -11,7 +11,7 @@
   "minOS": "18.0",
   "languages": ["nl", "en", "de", "fr", "it", "es", "pt"],
   "footerNote": "Namen van clubs, competities en toernooien worden alleen ter identificatie gebruikt; FC Architect is niet gelieerd aan en wordt niet onderschreven of gelicentieerd door een competitie, club of bond.",
-  "_comment_facts": "CORRECTED 7 Dec 2026: no play-off claims. In 1.14 (722da98) the player's club moves on final position alone (CareerEngine.movement); play-off ties only place the other clubs. No 'lowest fully professional' claim and no 'every league scores like itself': only the top flights are tuned to their own country, lower divisions use England's ratios (LeagueScoring). Brought to app version 1.14 on 6 Dec 2026, with Dutch finance, stadium and kit shots from App Store/Website 1.14/nl/ (the English stadium shot noted below is gone). The 1.10 additions (bids for players at other clubs, scout levels, club squads) were translated 8 Oct 2026 from the English page and their facts checked against the live 1.10 (51) build: see fc-architect.json's _comment_facts. Native Dutch edit of those strings the same day: terms follow the app's nl strings (Transferwindow, Marktwaarde, Vraagprijs, Basisspeler, Halen, Spelersprofiel, Geen scout / Parttime scout / Fulltime scout / Scoutingnetwerk) and the live nl-NL 1.10 What's New; the bid alt names no player (generated names can match real people) and no league. Dutch (nl-NL, je/jij) translation of fc-architect.json, made 8 Oct 2026. Facts identical to the English page: see fc-architect.json's _comment_facts for every source. Terms follow the app's nl strings (Localizable.xcstrings: Live spelen, Directe uitslag, Beginsituatie, Doelen van het bestuur, Selectie, Tenue, Privévermogen, Skyboxen) and the live nl-NL 1.9 listing. Screenshots: App Store/iPhone 6.9-inch/nl/ and iPad 13-inch/nl/, a Dutch career: Eerste Divisie, 20 clubs, 38 matchdays (LeaguePyramid.swift:186), live match vs Almere City. Deviation: nl has no 04-stadium-photo.png, so 'stadium' uses the English shot (English UI, alt says so). NL FAQ rules from LeaguePyramid.swift:175-188 (top 2 promote directly, 1 more via play-off) and RealClubs.swift:127 (4 Jong sides, barred from promotion). 'Eredivisie' kept out of title, headings and copy. Search targets from Apple Ads NL seeds: voetbalmanager, voetbal manager spel, voetbal simulatie, club opbouwen. A native-speaker read is recommended.",
+  "_comment_facts": "Copy rewritten 7 Dec 2026 from Spike's approved English; states the local price (7,99 €): update when it changes. CORRECTED 7 Dec 2026: no play-off claims. In 1.14 (722da98) the player's club moves on final position alone (CareerEngine.movement); play-off ties only place the other clubs. No 'lowest fully professional' claim and no 'every league scores like itself': only the top flights are tuned to their own country, lower divisions use England's ratios (LeagueScoring). Brought to app version 1.14 on 6 Dec 2026, with Dutch finance, stadium and kit shots from App Store/Website 1.14/nl/ (the English stadium shot noted below is gone). The 1.10 additions (bids for players at other clubs, scout levels, club squads) were translated 8 Oct 2026 from the English page and their facts checked against the live 1.10 (51) build: see fc-architect.json's _comment_facts. Native Dutch edit of those strings the same day: terms follow the app's nl strings (Transferwindow, Marktwaarde, Vraagprijs, Basisspeler, Halen, Spelersprofiel, Geen scout / Parttime scout / Fulltime scout / Scoutingnetwerk) and the live nl-NL 1.10 What's New; the bid alt names no player (generated names can match real people) and no league. Dutch (nl-NL, je/jij) translation of fc-architect.json, made 8 Oct 2026. Facts identical to the English page: see fc-architect.json's _comment_facts for every source. Terms follow the app's nl strings (Localizable.xcstrings: Live spelen, Directe uitslag, Beginsituatie, Doelen van het bestuur, Selectie, Tenue, Privévermogen, Skyboxen) and the live nl-NL 1.9 listing. Screenshots: App Store/iPhone 6.9-inch/nl/ and iPad 13-inch/nl/, a Dutch career: Eerste Divisie, 20 clubs, 38 matchdays (LeaguePyramid.swift:186), live match vs Almere City. Deviation: nl has no 04-stadium-photo.png, so 'stadium' uses the English shot (English UI, alt says so). NL FAQ rules from LeaguePyramid.swift:175-188 (top 2 promote directly, 1 more via play-off) and RealClubs.swift:127 (4 Jong sides, barred from promotion). 'Eredivisie' kept out of title, headings and copy. Search targets from Apple Ads NL seeds: voetbalmanager, voetbal manager spel, voetbal simulatie, club opbouwen. A native-speaker read is recommended.",
   "theme": {
     "bg": "#0C2110",
     "bgAlt": "#0F3214",
@@ -26,7 +26,7 @@
   },
   "seo": {
     "title": "FC Architect: voetbalmanager voor iPhone & iPad",
-    "description": "Voetbalmanager voor iPhone en iPad: richt een club op in de laagste profdivisie en klim langs 400 echte clubs in 7 landen. Je eerste seizoen is gratis.",
+    "description": "Richt je eigen voetbalclub op, begin in de Eerste Divisie en klim naar het hoogste niveau. 400 echte clubs, 7 landen, wedstrijden in 3D. Eerste seizoen gratis.",
     "ogImage": "og.jpg",
     "ogImageAlt": "Een verlicht voetbalstadion 's nachts aan de rand van een stad, met één tribune nog in aanbouw naast een torenkraan en de lichten van de stad tot aan een gouden horizon",
     "genre": [
@@ -43,12 +43,12 @@
     "imagePosition": "60% 55%",
     "h1": "FC Architect",
     "h1Sub": "De voetbalmanager voor iPhone en iPad",
-    "lede": "Richt je eigen voetbalclub op onderaan een echte Europese competitiepiramide en breng hem helemaal naar het hoogste niveau. Geef hem een naam, ontwerp het logo en de tenues, haal spelers binnen in echte transferwindows, bepaal de tactiek en coach de wedstrijd live in een 3D-stadion, terwijl het geld je scherp houdt. 400 echte clubs staan je in de weg.",
+    "lede": "Je club bestaat nog niet. Jij bedenkt de naam, ontwerpt het logo en de tenues en begint in een lagere divisie in een van zeven Europese landen, tussen echte clubs. In totaal zitten er 400 in de game. Vanaf daar komt het aan op jouw aankopen, jouw tactiek en jouw geld, wedstrijd na wedstrijd, tot je op het hoogste niveau speelt. Het hele eerste seizoen is gratis.",
     "chips": [
       "Eerste seizoen gratis",
       "Eenmalige aankoop, geen abonnement",
       "Geen advertenties",
-      "iPhone & iPad"
+      "Offline te spelen"
     ]
   },
   "stats": [
@@ -62,89 +62,89 @@
     },
     {
       "value": "7",
-      "label": "nationale bekers, echte opzet"
+      "label": "nationale bekers met echte opzet"
     },
     {
-      "value": "34",
-      "label": "Game Center-prestaties"
+      "value": "22",
+      "label": "spelers live op een 3D-veld"
     }
   ],
   "intro": {
-    "h2": "Een voetbalmanager gebouwd op de echte competitiepiramides",
+    "h2": "Een voetbalmanager waarin de club van jou is",
     "paragraphs": [
-      "FC Architect is een voetbalmanagementsimulatie voor wie van details houdt. Kies een van de zeven landen en werk je van onderaf omhoog: je begint op het tweede niveau in Nederland, Spanje, Frankrijk en Portugal, op het derde in Duitsland en Italië en op het vierde in Engeland. Je speelt tegen de echte clubs die daar in 2026/27 uitkomen, en elk land heeft zijn eigen promotie- en degradatieplaatsen.",
-      "De wedstrijdengine is geijkt op echte uitslagen uit meerdere jaren. Daarom vallen er in de hoogste Duitse divisie meer doelpunten per wedstrijd dan in de hoogste Spaanse, net als in het echt. Ook het geld is echt. In de lagere divisies slokken de salarissen het grootste deel van de omzet op, en verliezen gaan van je eigen vermogen af tot dat op is. Elke promotie telt dus."
+      "In deze voetbalmanager verzin je zelf de club, maar de clubs waar je tegen speelt zijn echt. Elke plek die je stijgt in de stand, pak je af van een club die in 2026/27 ook echt in die divisie speelt.",
+      "De wedstrijdengine is afgesteld op jaren aan echte uitslagen. Daarom vallen er op het hoogste niveau in Duitsland meer doelpunten per wedstrijd dan in Spanje, net als in het echt. En dan is er het geld. Bij een kleine club gaan de meeste inkomsten op aan salarissen, en de verliezen betaal je uit eigen zak. Je moet dus promoveren voordat je geld op is."
     ]
   },
   "highlights": [
     {
       "shot": "league",
       "eyebrow": "De piramides",
-      "h2": "Begin onderaan, tegen echte clubs",
-      "body": "Kies Nederland, Engeland, Spanje, Duitsland, Italië, Frankrijk of Portugal en begin in de Eerste Divisie, League Two, de 3. Liga, de Serie C, de Ligue 2, de Segunda División of de Liga Portugal 2. Bij een gelijk aantal punten gelden in elk land de echte regels, en beloftenteams kunnen nooit promoveren. Een seizoen in de Eerste Divisie telt 38 speelrondes.",
+      "h2": "Begin waar kleine clubs echt beginnen",
+      "body": "Kies je Nederland, dan begin je in de Eerste Divisie en speel je 38 wedstrijden tegen de echte clubs uit die competitie. In Duitsland begin je in de 3. Liga en in Engeland in League Two. In Italië is het de Serie C, in Spanje de Segunda División, in Frankrijk de Ligue 2 en in Portugal de Liga Portugal 2. Eindig je hoog genoeg, dan promoveer je naar een divisie met sterkere clubs en meer tv-geld.",
       "alt": "Stand van de Eerste Divisie na 28 speelrondes, met Demo FC 17e van 20 clubs met 29 punten, drie punten boven de degradatieplaatsen"
     },
     {
       "shot": "match",
       "eyebrow": "Wedstrijddag",
       "h2": "Zie je team spelen in een 3D-stadion",
-      "body": "Alle 22 spelers rennen, draaien en juichen in de kleuren van hun ploeg, terwijl een camera zoals op tv het spel volgt, met close-ups bij hoekschoppen, vrije trappen en strafschoppen. Stadions zijn er in vier maten, met stoelen in de kleuren van de thuisploeg. Voer tot 5 wissels door en kies een snelheid van een kwart tot 10×. Liever het platte veld? Schakel tijdens de wedstrijd over naar Klassiek. Of kies een directe uitslag en simuleer verder, desnoods tot het einde van het seizoen.",
+      "body": "Je spelers rennen, draaien en juichen in jouw clubkleuren. De camera volgt het spel zoals op tv en zoomt in bij hoekschoppen, vrije trappen en strafschoppen. Er zijn stadions in vier formaten, met stoelen in de kleuren van de thuisploeg. Sta je achter, dan kun je ingrijpen met maximaal 5 wissels. Vertraag de wedstrijd tot een kwart van de snelheid of versnel hem tot 10×, en schakel over naar Klassiek als je liever een plat veld ziet. Heb je weinig tijd, kies dan de directe uitslag of simuleer het hele seizoen.",
       "alt": "Livewedstrijd tegen Almere City in het 3D-stadion, met een minimap van het veld, de balk voor momentum en balbezit, de snelheidsknoppen en de schakelaar tussen Stadion en Klassiek"
     },
     {
       "shot": "lineup",
       "eyebrow": "Tactiek",
-      "h2": "Kies je elftal, je formatie en je aanpak",
-      "body": "Kies uit 8 formaties, 5 mentaliteiten en 3 duelstijlen. Tik op een speler om hem te wisselen, en de formatie op het veld volgt je elftal. De verwachte uitslag past zich aan elke wijziging aan, nog voordat je bevestigt.",
+      "h2": "Probeer een formatie en zie de verwachte uitslag veranderen",
+      "body": "Stel een andere speler op, probeer een van de 8 formaties, speel hoger of zak in, en de verwachte uitslag verandert mee. Je kiest ook uit 5 mentaliteiten en 3 manieren om duels in te gaan. Zo test je een idee nog vóór de aftrap.",
       "alt": "Voorbereiding op de wedstrijd tegen Almere City met een 4-4-2 op het veld, spelersportretten met ratings en de knoppen Live spelen en Directe uitslag"
     },
     {
       "shot": "bid",
       "eyebrow": "Transfers",
-      "h2": "Bied op spelers van de concurrentie",
-      "body": "Tik tijdens een transferwindow op een club in de stand om de hele selectie te zien, en doe een bod op een speler: zijn marktwaarde, +25% of +50%. De club gaat akkoord, noemt zijn vraagprijs of weigert, en een weigering geldt voor de rest van de transferwindow. Een speler wil wel één divisie lager spelen om bij jou te komen, maar geen twee, en clubs op het hoogste niveau verkopen niet aan jou. Koop je een basisspeler weg, dan is zijn oude club zwakker tot er een vervanger is gevonden.",
+      "h2": "Haal de spits die tegen je scoorde",
+      "body": "Tik in de stand op een andere club en je ziet de hele selectie. Tijdens een transferwindow kun je een bod op een speler doen: zijn marktwaarde, +25% of +50%. Zijn club gaat akkoord, noemt een vraagprijs of verkoopt hem deze transferwindow niet. Een speler wil voor jou wel één divisie lager spelen, maar geen twee, en clubs op het hoogste niveau verkopen niet. Haal je een basisspeler weg, dan is zijn oude club zwakker tot er een vervanger is.",
       "alt": "Spelersprofiel van een 20-jarige Nederlandse aanvaller van FC Den Bosch, rating 51 en potentieel 54, met het label Basisspeler. De club vraagt € 77.000; daaronder staan zijn salaris, het budget na de betaling en de knop Halen"
     },
     {
       "shot": "start",
       "eyebrow": "Jouw club",
-      "h2": "Richt een club op en kies hoe hij begint",
-      "body": "Geef de club en het stadion een naam, ontwerp een logo en een thuis-, uit- en derde tenue, en kies dan een beginsituatie: een klassieke start, een gevallen reus met een vergrijzende selectie, een club diep in de schulden die eerst moet overleven, of een rijk project met geld om uit te geven.",
+      "h2": "Begin rijk of begin met schulden",
+      "body": "Geef de club en het stadion een naam, ontwerp het logo en drie tenues en kies dan een van de vier beginsituaties. Bij Klassiek krijg je een bescheiden selectie en wat geld om uit te geven. Een gevallen reus heeft een groot, oud stadion, een vergrijzende selectie en een bestuur dat meteen promotie verwacht. Een club diep in de schulden lost elke speelronde een deel af. Een rijk project heeft een vermogende eigenaar, een jonge selectie en een klein stadion.",
       "alt": "Scherm Nieuwe club met de vier beginsituaties Klassiek, Gevallen reus, Diep in de schulden en Rijk project, en daaronder de start in de Eerste Divisie, de stadioncapaciteit, het startbudget en je vermogen"
     },
     {
       "shot": "finance",
       "eyebrow": "Financiën",
-      "h2": "Echt geld, echte gevolgen",
-      "body": "Kaartverkoop, tv-gelden, commerciële inkomsten en prijzengeld komen binnen. Salarissen, reiskosten, wedstrijd- en administratiekosten gaan de deur uit. In één overzicht zie je hoe het seizoen er financieel voor staat en waar je op afstevent. Clubs in de lagere divisies verliezen structureel geld, en die verliezen gaan van je privévermogen af. Is dat op, dan biedt de bank één keer een reddingslening aan. Raakt het geld daarna opnieuw op, dan zit je carrière erop.",
+      "h2": "Geef te veel uit en je kunt je club kwijtraken",
+      "body": "Er komt geld binnen uit kaartverkoop, tv-rechten, commerciële inkomsten en prijzengeld. Dat gaat weer op aan salarissen, reizen, wedstrijdorganisatie en administratie. In één overzicht zie je waar je dit seizoen op uitkomt. Clubs in de lagere divisies draaien bijna altijd verlies, en dat vul je aan uit je privévermogen. Is dat op, dan biedt de bank je één keer een reddingslening aan. Raakt het daarna weer op, dan is je carrière voorbij.",
       "alt": "Financiënscherm met de kas, het privévermogen en de salarislast per week, en daaronder de inkomsten en kosten van dit seizoen in één overzicht, met het nettoresultaat en de prognose voor het hele seizoen"
     }
   ],
   "details": {
-    "h2": "Stuur de hele club aan",
+    "h2": "Ook tussen de wedstrijden heb jij de leiding",
     "items": [
       {
         "shot": "board",
-        "h3": "Haal de doelen van het bestuur",
-        "body": "Elk seizoen stelt het bestuur twee of drie doelen voor de competitie, de beker en de financiën, met een bonus voor elk doel dat je haalt.",
+        "h3": "Houd het bestuur tevreden",
+        "body": "Elk seizoen geeft het bestuur je twee of drie doelen voor de competitie, de beker en de financiën. Voor elk doel dat je haalt, krijg je een bonus.",
         "alt": "Clubscherm met de volgende wedstrijd, een thuiswedstrijd in de KNVB Beker tegen FC Emmen, de vorm van beide teams, een knop om live te spelen en twee doelen van het bestuur"
       },
       {
         "shot": "stadium",
-        "h3": "Bouw je stadion uit",
-        "body": "De capaciteit bepaalt je recette, en een promotie levert geen extra plaatsen op. Bouw nieuwe tribunes die na één tot drie seizoenen opengaan, voeg skyboxen toe, verkoop de naamrechten en verbeter het trainingscomplex voor minder blessures.",
+        "h3": "Krijg je stadion vol en bouw het dan uit",
+        "body": "Meer kaartjes dan stoelen kun je niet verkopen, en met een promotie komt er geen stoel bij. Bouw tribunes die na één tot drie seizoenen opengaan, voeg skyboxen toe en verkoop de naamrechten. Met een beter trainingscomplex raken je spelers minder vaak geblesseerd.",
         "alt": "Het tabblad Stadion met een foto van Demo Park onder een grijze lucht, naast een straat met bakstenen huizen, en de plattegrond met alle tribunes"
       },
       {
         "shot": "kits",
-        "h3": "Ontwerp je logo en tenues",
-        "body": "Kies een van 20 standaardlogo's of maak je eigen logo uit 4 vormen en 14 symbolen. Ontwerp daarna een thuis-, uit- en derde tenue in 5 patronen en je eigen kleuren.",
+        "h3": "Geef je club een eigen gezicht",
+        "body": "Kies een van de 20 standaardlogo's of maak er zelf een met 4 vormen en 14 symbolen. Ontwerp daarna een thuis-, uit- en derde tenue in 5 patronen en zie je team in die kleuren spelen.",
         "alt": "Scherm Ontwerp je tenue: een blauw-wit gestreept thuisshirt van voren en van achteren, met de keuze uit stijlen en kleuren"
       },
       {
         "shot": "squad",
-        "h3": "Een selectie die leeft",
-        "body": "Spelers worden ouder, groeien naar hun potentieel en gaan weer achteruit. Contracten lopen af, en blessures, vorm en moraal schommelen van week tot week. Grotere clubs bieden op je beste spelers, en jij beslist of je verkoopt.",
+        "h3": "Houd je selectie bij elkaar",
+        "body": "Jonge spelers groeien naar hun potentieel, oudere gaan achteruit. Contracten lopen af, spelers raken geblesseerd, en vorm en moraal wisselen per week. Biedt een grotere club op je beste speler, dan beslis jij of je het geld aanneemt.",
         "alt": "Selectiescherm met 16 spelers, gerangschikt op positie, met nationaliteitsvlaggen en ratings, en de salarislast per week"
       }
     ]
@@ -154,44 +154,44 @@
     "items": [
       {
         "h3": "Zeven nationale bekers",
-        "body": "Elke beker wordt gespeeld volgens de echte opzet, met echt prijzengeld per ronde. Speel je bekerwedstrijd live of simuleer hem, terwijl de rest van het toernooi om je heen wordt afgewerkt."
+        "body": "Elke beker heeft de echte opzet en echt prijzengeld per ronde. Speel je bekerwedstrijd live of simuleer hem, terwijl ook de andere clubs hun wedstrijden spelen."
       },
       {
-        "h3": "Transferwindows",
-        "body": "In elke transferwindow staan er 24 spelers op de markt, en transfervrije spelers kun je het hele jaar door vastleggen. De markt volgt de echte transferperiodes."
+        "h3": "Echte transferperiodes",
+        "body": "De transfermarkt gaat open en dicht op de echte data, met elke keer 24 spelers te koop. Transfervrije spelers kun je het hele jaar door vastleggen."
       },
       {
-        "h3": "Vier scoutniveaus",
-        "body": "Speel zonder scout of kies een parttime scout, een fulltime scout of een scoutingnetwerk. Hoe beter je scout, hoe preciezer je de ratings van spelers bij andere clubs ziet en hoe langer zijn lijst met spelers op het Clubscherm. Alleen het scoutingnetwerk toont de prijs van een speler voordat je biedt."
+        "h3": "Betaal voor betere scouting",
+        "body": "Zonder scout kun je spelers van andere clubs alleen grof inschatten. Met een parttime scout, een fulltime scout of een scoutingnetwerk zie je steeds meer en krijg je een langere lijst met mogelijke aanwinsten. Alleen het scoutingnetwerk laat de prijs zien voordat je biedt."
       },
       {
-        "h3": "Elke club een eigen selectie",
-        "body": "Bekijk de 20 spelers van elke club in de competities van je land, met ratings zo precies als je scout ze kan inschatten. De spits die tegen je scoort, vind je terug in de selectie van zijn club."
+        "h3": "Bekijk je volgende tegenstander",
+        "body": "Open een club uit de competities van je land en je ziet de 20 spelers, met ratings zo precies als je scout ze kan inschatten."
       },
       {
-        "h3": "Speelt offline",
-        "body": "Je carrière draait op je iPhone of iPad, zonder account of server, en een opgeslagen spel verloopt bij opnieuw spelen altijd hetzelfde."
+        "h3": "Offline te spelen",
+        "body": "Je carrière staat op je iPhone of iPad, zonder account en zonder server. Je kunt dus ook spelen tijdens een lange vlucht."
       },
       {
         "h3": "Game Center-prestaties",
-        "body": "34 prestaties, plus ranglijsten voor het kleinste aantal seizoenen tot het hoogste niveau en de meeste punten in een debuutseizoen."
+        "body": "34 prestaties, plus ranglijsten voor wie in de minste seizoenen het hoogste niveau haalt en wie in zijn debuutseizoen de meeste punten pakt."
       }
     ]
   },
   "devices": {
-    "h2": "Gemaakt voor iPhone en iPad",
-    "body": "FC Architect is native gebouwd voor iPhone, iPhone Duo en iPad. Je kas, je volgende wedstrijd en je meldingen staan bovenaan elk tabblad. Op de iPad zie je tijdens een livewedstrijd het hele stadion in één keer. Je club opent er in een indeling met zijbalk, met ruimte voor het hele plaatje, staand en liggend.",
+    "h2": "Zie het hele stadion op je iPad",
+    "body": "FC Architect is gemaakt voor iPhone, iPhone Duo en iPad. Op de iPad zie je tijdens een livewedstrijd het hele stadion in één keer. Je club beheer je er met een zijbalk, staand of liggend. Op elk apparaat staan je kas, je volgende wedstrijd en je meldingen bovenaan elk tabblad.",
     "shot": "ipad",
     "alt": "Livewedstrijd op de iPad tegen Almere City: het hele 3D-stadion met alle 22 spelers en de tribunes, met daaronder de snelheidsknoppen en het liveverslag",
     "bullets": [
-      "Speelt offline, zonder account",
+      "Offline te spelen, zonder account",
       "In het Nederlands, Engels, Duits, Frans, Italiaans, Spaans en Portugees",
       "Vereist iOS of iPadOS 18 of nieuwer"
     ]
   },
   "pricing": {
-    "h2": "Je eerste seizoen is gratis",
-    "body": "FC Architect is gratis te downloaden, en je hele eerste seizoen is gratis met alle functies: wedstrijden, bekers, transfers, het stadion en de financiën, tot en met de terugblik aan het eind van het seizoen. Met een eenmalige aankoop speel je daarna verder, seizoen na seizoen.",
+    "h2": "Speel een heel seizoen voordat je betaalt",
+    "body": "Je eerste seizoen is gratis en je kunt meteen alles gebruiken: de wedstrijden, de beker, de transfers, het stadion en de financiën, tot en met de terugblik aan het eind van het seizoen. In de Eerste Divisie heb je dus 38 speelrondes om te bepalen of het iets voor je is. Daarna speel je met één aankoop verder, seizoen na seizoen. Die kost € 7,99, en je betaalt maar één keer.",
     "bullets": [
       "Geen abonnement",
       "Geen advertenties",
@@ -201,23 +201,23 @@
   "faq": [
     {
       "q": "Is FC Architect gratis?",
-      "a": "Ja. FC Architect is gratis te downloaden, en je hele eerste seizoen is gratis met alle functies. Een eenmalige aankoop ontgrendelt alle seizoenen daarna, zolang je carrière duurt. Er is geen abonnement en er zijn geen advertenties."
+      "a": "Je hele eerste seizoen is gratis, met alle functies. Met een eenmalige aankoop van € 7,99 ontgrendel je alle seizoenen daarna, zolang je carrière duurt. Er is geen abonnement en er zijn geen advertenties."
     },
     {
       "q": "Heeft FC Architect echte clubs?",
-      "a": "Ja. Je speelt tegen 400 echte clubs uit de competitiepiramides van 2026/27 in zeven landen, in hun echte clubkleuren. Clublogo's en spelers zijn gegenereerd, en de game is niet verbonden aan of gelicentieerd door een competitie of club."
+      "a": "Ja. Je speelt tegen 400 echte clubs uit zeven landen, met de divisies van 2026/27 en hun echte clubkleuren. Clublogo's en spelers zijn gegenereerd, en de game is niet verbonden aan of gelicentieerd door een competitie of club."
     },
     {
       "q": "Kan ik in Nederland beginnen?",
-      "a": "Ja. Kies Nederland en begin in de Eerste Divisie, tegen de echte clubs van 2026/27. Beloftenteams zoals Jong Ajax en Jong PSV spelen mee, maar kunnen nooit promoveren. In totaal zijn er 18 divisies in zeven landen."
+      "a": "Ja. Kies Nederland en je begint in de Eerste Divisie, tegen de echte clubs van 2026/27. Beloftenteams zoals Jong Ajax en Jong PSV spelen mee, maar kunnen nooit promoveren. Je kunt ook beginnen in Engeland (op het vierde niveau), Duitsland of Italië (op het derde) en Spanje, Frankrijk of Portugal (op het tweede). In totaal zijn er 18 divisies in zeven landen."
     },
     {
       "q": "Kan ik wedstrijden live spelen?",
-      "a": "Ja. Livewedstrijden spelen zich af in een 3D-stadion, of op een plat veld als je overschakelt naar Klassiek, met een snelheid van een kwart tot 10× en tot 5 wissels. Je kunt ook een directe uitslag kiezen, of een speelronde of de rest van het seizoen simuleren."
+      "a": "Ja. Je ziet livewedstrijden in een 3D-stadion, of op een plat veld als je overschakelt naar Klassiek. Je kiest zelf de snelheid, van een kwart tot 10×, en je kunt tot 5 keer wisselen. Je kunt ook een directe uitslag kiezen, of een speelronde of de rest van het seizoen simuleren."
     },
     {
       "q": "Kan ik spelers van andere clubs kopen?",
-      "a": "Ja. Open tijdens een transferwindow via de stand een club uit de competitiepiramide van je eigen land, en doe een bod op een van de spelers: zijn marktwaarde, +25% of +50%. De club gaat akkoord, noemt zijn vraagprijs of weigert, en een weigering geldt voor de rest van die transferwindow. Een speler wil wel één divisie lager spelen om bij jou te komen, maar geen twee. Clubs op het hoogste niveau verkopen hun spelers niet aan jou. Daarnaast kun je spelers van de transfermarkt halen en het hele jaar door transfervrije spelers vastleggen."
+      "a": "Ja. Open tijdens een transferwindow via de stand een club uit de competities van je eigen land en bied op een van de spelers: zijn marktwaarde, +25% of +50%. De club gaat akkoord, noemt een vraagprijs of verkoopt hem die transferwindow niet. Een speler wil voor jou wel één divisie lager spelen, maar geen twee. Clubs op het hoogste niveau verkopen hun spelers niet aan jou. Je kunt ook spelers van de transfermarkt halen en het hele jaar door transfervrije spelers vastleggen."
     },
     {
       "q": "Is FC Architect ook beschikbaar voor Android of pc?",
@@ -237,7 +237,7 @@
     },
     {
       "q": "Wat maakt FC Architect anders dan andere voetbalmanagers?",
-      "a": "FC Architect is een singleplayergame waarin je met een gloednieuwe club onderaan een echte piramide begint. Er zijn geen energietimers, geen advertenties en geen pay-to-win. Hoe ver je klimt, hangt af van je aankopen, je tactiek en hoe je met het geld omgaat."
+      "a": "Je neemt geen bestaande club over, maar richt een nieuwe op, en die begint in een lagere divisie tussen echte clubs. Je speelt in je eentje en betaalt één keer. Er zijn geen energietimers, geen advertenties en geen pay-to-win."
     },
     {
       "q": "In welke talen is de game beschikbaar?",
@@ -245,8 +245,8 @@
     }
   ],
   "cta": {
-    "h2": "Je club begint onderaan",
-    "body": "Download FC Architect gratis in de App Store en begin aan de klim."
+    "h2": "Richt je club op en werk je omhoog",
+    "body": "Geef hem een naam, kies een land en speel het eerste seizoen gratis."
   },
   "related": [
     {

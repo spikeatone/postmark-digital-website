@@ -11,7 +11,7 @@
   "minOS": "18.0",
   "languages": ["de", "en", "fr", "it", "es", "pt", "nl"],
   "footerNote": "Vereins-, Liga- und Wettbewerbsnamen dienen nur der Identifizierung; FC Architect ist mit keiner Liga, keinem Verein und keinem Verband verbunden und wird von ihnen weder unterstützt noch lizenziert.",
-  "_comment_facts": "CORRECTED 7 Dec 2026: no play-off claims. In 1.14 (722da98) the player's club moves on final position alone (CareerEngine.movement); play-off ties only place the other clubs. No 'lowest fully professional' claim and no 'every league scores like itself': only the top flights are tuned to their own country, lower divisions use England's ratios (LeagueScoring). Brought to app version 1.14 on 6 Dec 2026, from the English page. The 1.10 additions (bids for rival clubs' players, scout levels, club squads) were translated 8 Oct 2026 from the English page, whose facts are checked against the live 1.10 (51) build: see fc-architect.json's _comment_facts. The bid screenshot's alt names no player (generated names can match real people) and leaves out the on-screen league name. German translation of fc-architect.json (same slug; published at /de/fc-architect/ with hreflang). Facts identical to the English page, checked 7-8 Oct 2026 against the live 1.9 build and the live de-DE listing: see fc-architect.json's _comment_facts for every source. The German screenshots (App Store/iPhone 6.9-inch/de/) show a German career: 3. Liga, 20 clubs, 38 matchdays (LeaguePyramid.swift:52), live match vs 1. FC Saarbrücken. Terms follow the app's German strings and the de-DE listing (Ausgangslage, Vorstandsziele, Live spielen, Sofort-Ergebnis, Heim/Auswärts/Ausweich). 'Bundesliga' stays out of the title, headings and copy, as in the de-DE listing (trademark caution). Search targets from Apple Ads DE: fußballmanager (best, $1.50 CPI), fussball manager, verein aufbauen / fußballverein gründen, fußball simulation. A native-speaker read is recommended before relying on this copy.",
+  "_comment_facts": "Copy rewritten 7 Dec 2026 from Spike's approved English; states the local price (7,99 €): update when it changes. CORRECTED 7 Dec 2026: no play-off claims. In 1.14 (722da98) the player's club moves on final position alone (CareerEngine.movement); play-off ties only place the other clubs. No 'lowest fully professional' claim and no 'every league scores like itself': only the top flights are tuned to their own country, lower divisions use England's ratios (LeagueScoring). Brought to app version 1.14 on 6 Dec 2026, from the English page. The 1.10 additions (bids for rival clubs' players, scout levels, club squads) were translated 8 Oct 2026 from the English page, whose facts are checked against the live 1.10 (51) build: see fc-architect.json's _comment_facts. The bid screenshot's alt names no player (generated names can match real people) and leaves out the on-screen league name. German translation of fc-architect.json (same slug; published at /de/fc-architect/ with hreflang). Facts identical to the English page, checked 7-8 Oct 2026 against the live 1.9 build and the live de-DE listing: see fc-architect.json's _comment_facts for every source. The German screenshots (App Store/iPhone 6.9-inch/de/) show a German career: 3. Liga, 20 clubs, 38 matchdays (LeaguePyramid.swift:52), live match vs 1. FC Saarbrücken. Terms follow the app's German strings and the de-DE listing (Ausgangslage, Vorstandsziele, Live spielen, Sofort-Ergebnis, Heim/Auswärts/Ausweich). 'Bundesliga' stays out of the title, headings and copy, as in the de-DE listing (trademark caution). Search targets from Apple Ads DE: fußballmanager (best, $1.50 CPI), fussball manager, verein aufbauen / fußballverein gründen, fußball simulation. A native-speaker read is recommended before relying on this copy.",
   "theme": {
     "bg": "#0C2110",
     "bgAlt": "#0F3214",
@@ -25,8 +25,8 @@
     "ctaHover": "#FFD23F"
   },
   "seo": {
-    "title": "FC Architect: Fußballmanager für iPhone & iPad",
-    "description": "Gründe einen Fußballverein in der untersten Profiliga und steig durch echte Ligapyramiden auf: 400 echte Vereine in 7 Ländern. Erste Saison kostenlos.",
+    "title": "FC Architect: Fußball-Manager für iPhone & iPad",
+    "description": "Gründe deinen Fußballverein, starte in der 3. Liga und steig bis nach ganz oben auf. 400 echte Vereine, 7 Länder, Live-Spiele in 3D. Erste Saison gratis.",
     "ogImage": "og.jpg",
     "ogImageAlt": "Ein Fußballstadion unter Flutlicht am Rand einer Stadt bei Nacht, neben einem Baukran entsteht eine neue Tribüne",
     "genre": [
@@ -43,12 +43,12 @@
     "imagePosition": "60% 55%",
     "h1": "FC Architect",
     "h1Sub": "Der Fußballmanager für iPhone und iPad",
-    "lede": "Gründe deinen eigenen Fußballverein ganz unten in einer echten europäischen Ligapyramide und führe ihn bis in die höchste Spielklasse. Gib ihm einen Namen, entwirf Wappen und Trikots, verpflichte Spieler in echten Transferfenstern, stell die Taktik ein und coache das Spiel live im 3D-Stadion, während dich das Geld auf dem Boden hält. 400 echte Vereine stehen dir im Weg.",
+    "lede": "Deinen Verein gibt es noch nicht. Du suchst den Namen aus, entwirfst Wappen und Trikots und fängst ganz unten in einer echten europäischen Ligapyramide an, in einem Spiel mit 400 echten Vereinen. Von da an kommt es auf deine Transfers, deine Taktik und dein Geld an, Spiel für Spiel, bis du in der höchsten Spielklasse ankommst. Die ganze erste Saison ist kostenlos.",
     "chips": [
       "Erste Saison kostenlos",
       "Einmalkauf, kein Abo",
       "Keine Werbung",
-      "iPhone & iPad"
+      "Läuft offline"
     ]
   },
   "stats": [
@@ -62,89 +62,89 @@
     },
     {
       "value": "7",
-      "label": "nationale Pokale, echte Formate"
+      "label": "nationale Pokale im echten Modus"
     },
     {
-      "value": "34",
-      "label": "Game-Center-Erfolge"
+      "value": "22",
+      "label": "Spieler live auf dem 3D-Spielfeld"
     }
   ],
   "intro": {
-    "h2": "Ein Fußballmanager auf den echten Ligapyramiden",
+    "h2": "Ein Fußballmanager, bei dem der Verein dir gehört",
     "paragraphs": [
-      "FC Architect ist eine Fußballmanager-Simulation für alle, die aufs Detail achten. Wähle eines von sieben Ländern und fang unten an: in Deutschland und Italien in der dritten Liga, in England in der vierten, in Spanien, Frankreich, Portugal und den Niederlanden in der zweiten. Du triffst auf die echten Vereine, die dort in der Saison 2026/27 spielen, und jedes Land hat seine eigenen Auf- und Abstiegsplätze.",
-      "Die Spiel-Engine ist an echten Ergebnissen aus mehreren Jahren geeicht. Deshalb fallen im deutschen Oberhaus mehr Tore pro Spiel als im spanischen, genau wie in Wirklichkeit. Auch das Geld ist echt. In den unteren Ligen fressen die Gehälter den Großteil des Umsatzes, und Verluste zehren an deinem eigenen Vermögen, bis es aufgebraucht ist. Jeder Aufstieg zählt."
+      "In diesem Fußballmanager erfindest du deinen Verein selbst, und die Gegner sind echt. Du startest in einer unteren Liga, und jeder Platz, den du in der Tabelle gutmachst, geht auf Kosten eines Vereins, der dort 2026/27 wirklich spielt.",
+      "Die Match-Engine ist auf echte Ergebnisse aus mehreren Jahren abgestimmt. Deshalb fallen im deutschen Oberhaus mehr Tore pro Spiel als im spanischen, genau wie in Wirklichkeit. Und dann ist da das Geld. Bei einem kleinen Verein gehen die meisten Einnahmen für Gehälter drauf, und die Verluste zahlst du aus deinem eigenen Vermögen. Du musst also aufsteigen, bevor es aufgebraucht ist."
     ]
   },
   "highlights": [
     {
       "shot": "league",
       "eyebrow": "Die Pyramiden",
-      "h2": "Ganz unten anfangen, gegen echte Vereine",
-      "body": "Wähle England, Spanien, Deutschland, Italien, Frankreich, Portugal oder die Niederlande und starte in der 3. Liga, der League Two, der Serie C, der Ligue 2, der Segunda División, der Liga Portugal 2 oder der Eerste Divisie. Bei Punktgleichheit gelten in jedem Land die echten Regeln, und Zweitmannschaften können nie aufsteigen. Eine Saison in der 3. Liga hat 38 Spieltage.",
+      "h2": "Fang unten an, gegen Vereine, die du kennst",
+      "body": "Wenn du Deutschland wählst, startest du in der 3. Liga und spielst an 38 Spieltagen gegen die echten Vereine dieser Liga. In England geht es in der League Two los, in Italien in der Serie C, in Spanien in der Segunda División, in Frankreich in der Ligue 2, in Portugal in der Liga Portugal 2 und in den Niederlanden in der Eerste Divisie. Landest du weit genug oben, steigst du auf. Eine Liga höher sind die Gegner stärker, und es gibt mehr TV-Geld.",
       "alt": "Tabelle der 3. Liga nach 28 Spieltagen, Demo FC mit 46 Punkten auf Platz 8 von 20 Vereinen, sechs Punkte hinter Platz 3"
     },
     {
       "shot": "match",
       "eyebrow": "Spieltag",
       "h2": "Schau deiner Elf im 3D-Stadion zu",
-      "body": "Alle 22 Spieler laufen, drehen sich und jubeln in den Farben ihrer Mannschaft. Eine Kamera wie im Fernsehen folgt dem Spiel, mit Nahaufnahmen bei Ecken, Freistößen und Elfmetern. Stadien gibt es in vier Größen, mit Sitzen in den Farben der Heimmannschaft. Wechsle bis zu fünfmal aus und stell das Tempo von einem Viertel bis 10× ein. Wenn dir das flache Spielfeld lieber ist, schalte während des Spiels auf Klassisch um. Oder hol dir das Sofort-Ergebnis und simuliere auf Wunsch gleich bis zum Saisonende.",
+      "body": "Deine Spieler laufen, drehen sich und jubeln in deinen Vereinsfarben. Die Kamera folgt dem Spiel wie im Fernsehen und geht bei Ecken, Freistößen und Elfmetern nah ran. Stadien gibt es in vier Größen, mit Sitzen in den Farben der Heimmannschaft. Läuft es nicht, kannst du bis zu fünfmal wechseln. Du kannst das Spiel auf ein Viertel des Tempos verlangsamen oder zehnmal so schnell laufen lassen, und wenn dir ein 2D-Spielfeld lieber ist, schaltest du auf Klassisch um. Hast du wenig Zeit, nimm das Sofort-Ergebnis oder simuliere gleich die ganze Saison.",
       "alt": "Live-Spiel gegen den 1. FC Saarbrücken im 3D-Stadion, mit kleiner Spielfeldkarte, Momentum- und Ballbesitz-Leiste, Tempo-Steuerung und dem Umschalter zwischen Stadion und Klassisch"
     },
     {
       "shot": "lineup",
       "eyebrow": "Taktik",
-      "h2": "Elf, Formation und Ausrichtung wählen",
-      "body": "Wähle aus 8 Formationen, 5 Mentalitäten und 3 Zweikampf-Einstellungen. Tippe einen Spieler an, um ihn zu tauschen, und die Formation folgt deiner Elf. Ein voraussichtliches Ergebnis reagiert auf jede Änderung, bevor du bestätigst.",
+      "h2": "Stell um, und das erwartete Ergebnis ändert sich",
+      "body": "Tausch einen Spieler, probier eine andere der 8 Formationen aus, lass offensiver spielen oder stell dich hinten rein: Du siehst sofort, was es bringt. Zur Wahl stehen 5 Mentalitäten und 3 Zweikampfstile, und du kannst jede Idee testen, bevor der Ball rollt.",
       "alt": "Spielvorbereitung gegen den 1. FC Saarbrücken mit einem 4-4-2 auf dem Spielfeld, Spielerporträts mit Stärkewerten und den Schaltflächen Live spielen und Sofort-Ergebnis"
     },
     {
       "shot": "bid",
       "eyebrow": "Transfers",
-      "h2": "Biete für Spieler der Konkurrenz",
-      "body": "Tippe während eines Transferfensters in der Tabelle auf einen Verein, um seinen ganzen Kader zu sehen, und biete dann für einen Spieler seinen Marktwert, +25 % oder +50 %. Der Verein nimmt an, nennt seinen Preis oder lehnt bis zum Ende des Fensters ab. Ein Spieler wechselt auch eine Liga tiefer zu dir, aber nicht zwei, und Vereine aus dem Oberhaus verkaufen nicht an dich. Ein Verein, der dir einen Stammspieler verkauft, ist geschwächt, bis er Ersatz gefunden hat.",
+      "h2": "Hol dir den Stürmer, der gegen dich getroffen hat",
+      "body": "Tippe in der Tabelle auf einen Verein, und du siehst seinen ganzen Kader. Ist das Transferfenster offen, kannst du für einen Spieler den Marktwert bieten, auf Wunsch mit 25 oder 50 % Aufschlag. Sein Verein nimmt an, nennt seinen Preis oder gibt ihn bis zum nächsten Fenster nicht her. Um zu dir zu wechseln, geht ein Spieler auch eine Liga tiefer, aber keine zwei, und Vereine aus dem Oberhaus verkaufen nicht an dich. Holst du einen Stammspieler, ist sein alter Verein geschwächt, bis er Ersatz gefunden hat.",
       "alt": "Spielerprofil eines 27-jährigen Stürmers des 1. FC Heidenheim mit Stärke 66, markiert als Stammspieler, der eine Liga tiefer wechseln würde: Der Verein fordert 324.000 € Ablöse, darunter stehen Gehalt pro Woche, Budget nach der Zahlung und die Schaltfläche Verpflichten"
     },
     {
       "shot": "start",
       "eyebrow": "Dein Verein",
-      "h2": "Gründe einen Verein und wähle die Ausgangslage",
-      "body": "Benenne den Verein und sein Stadion, entwirf ein Wappen sowie Heim-, Auswärts- und Ausweichtrikot und wähle dann eine Ausgangslage: einen klassischen Start, einen gefallenen Riesen mit alterndem Kader, einen hoch verschuldeten Verein, der erst überleben muss, oder ein Millionenprojekt mit Geld zum Ausgeben.",
+      "h2": "Starte mit viel Geld oder mit Schulden",
+      "body": "Gib dem Verein und seinem Stadion einen Namen, entwirf das Wappen und drei Trikots und wähle dann eine von vier Ausgangslagen. Klassisch heißt: ein bescheidener Kader und etwas Geld für Transfers. Der gefallene Riese hat ein großes altes Stadion, einen alternden Kader und einen Vorstand, der sofort den Aufstieg erwartet. Der hoch verschuldete Verein zahlt an jedem Spieltag Schulden ab. Das Millionenprojekt hat einen reichen Eigentümer, einen jungen Kader und ein kleines Stadion.",
       "alt": "Neuer Verein mit den vier Ausgangslagen Klassisch, Gefallener Riese, Hoch verschuldet und Millionenprojekt, darunter der Start in der 3. Liga mit Stadionkapazität, Startbudget und Vermögen"
     },
     {
       "shot": "finance",
       "eyebrow": "Finanzen",
-      "h2": "Echtes Geld, echte Konsequenzen",
-      "body": "Tickets, TV-Gelder, Vermarktung und Prämien bringen Geld. Gehälter, Spielbetrieb, Reisen und Verwaltung kosten Geld. Eine einzige Aufstellung zeigt den aktuellen Stand und die Hochrechnung für die ganze Saison. Vereine in den unteren Ligen verlieren strukturell Geld, und die Verluste zehren an deinem Privatvermögen. Ist es aufgebraucht, bietet dir die Bank einmalig einen Rettungskredit an. Geht dir das Geld noch einmal aus, ist deine Karriere vorbei.",
+      "h2": "Wer zu viel ausgibt, kann den Verein verlieren",
+      "body": "Geld kommt über Tickets, TV, Vermarktung und Prämien herein. Für Gehälter, Reisen, Spielbetrieb und Verwaltung geht es wieder raus, und eine einzige Aufstellung zeigt dir, worauf die Saison hinausläuft. In den unteren Ligen machen Vereine fast zwangsläufig Verlust, und den deckst du aus deinem Privatvermögen. Ist es aufgebraucht, bietet dir die Bank einmalig einen Rettungskredit an. Geht dir das Geld danach noch einmal aus, ist deine Karriere vorbei.",
       "alt": "Finanzen mit Kasse, Privatvermögen und wöchentlichen Gehaltskosten, darunter Einnahmen und Kosten der Saison in einer Aufstellung bis zum Nettoergebnis und zur Hochrechnung für die ganze Saison"
     }
   ],
   "details": {
-    "h2": "Führe jeden Bereich des Vereins",
+    "h2": "Auch zwischen den Spielen hast du genug zu tun",
     "items": [
       {
         "shot": "board",
-        "h3": "Erfülle die Vorstandsziele",
-        "body": "Jede Saison setzt der Vorstand zwei oder drei Ziele für Liga, Pokal und Finanzen, mit einem Bonus für jedes erreichte Ziel.",
+        "h3": "Halte den Vorstand bei Laune",
+        "body": "Jede Saison setzt dir der Vorstand zwei oder drei Ziele für Liga, Pokal und Finanzen. Für jedes erreichte Ziel gibt es einen Bonus.",
         "alt": "Vereinsübersicht mit dem nächsten Spiel, einem Heimspiel im Pokal, der aktuellen Form, der Schaltfläche Pokalspiel live spielen und drei Vorstandszielen"
       },
       {
         "shot": "stadium",
-        "h3": "Bau das Stadion aus",
-        "body": "Die Kapazität bestimmt deine Zuschauereinnahmen, und der Aufstieg bringt keine neuen Plätze. Baue neue Tribünen, die nach einer bis drei Saisons öffnen, ergänze Hospitality, verkaufe die Namensrechte und verbessere das Trainingszentrum, damit sich weniger Spieler verletzen.",
+        "h3": "Mach das Stadion voll, dann bau es aus",
+        "body": "Mehr Tickets, als du Plätze hast, kannst du nicht verkaufen, und durch einen Aufstieg kommt kein einziger Platz dazu. Neue Tribünen sind erst nach einer bis drei Saisons fertig. Du kannst außerdem Logen bauen, die Namensrechte verkaufen und das Trainingsgelände modernisieren, damit sich weniger Spieler verletzen.",
         "alt": "Stadion-Tab mit einem Foto des Demo Park unter Flutlicht in der Abenddämmerung und dem Stadionplan mit allen Tribünen"
       },
       {
         "shot": "kits",
-        "h3": "Gestalte Wappen und Trikots",
-        "body": "Wähle eines von 20 Start-Wappen oder baue dein eigenes aus 4 Formen und 14 Symbolen. Dann entwirfst du Heim-, Auswärts- und Ausweichtrikot in 5 Mustern und deinen eigenen Farben.",
+        "h3": "Dein Wappen, deine Trikots",
+        "body": "Nimm eines von 20 fertigen Wappen oder bau dir ein eigenes aus 4 Formen und 14 Symbolen. Dann entwirfst du Heim-, Auswärts- und Ausweichtrikot in 5 Mustern, und deine Mannschaft läuft in diesen Farben auf.",
         "alt": "Trikot-Designer mit gestreiftem Heimtrikot von vorne und hinten sowie Stil- und Farbauswahl"
       },
       {
         "shot": "squad",
-        "h3": "Ein Kader, der lebt",
-        "body": "Spieler altern, wachsen auf ihr Potenzial zu und lassen nach. Verträge laufen aus, und Verletzungen, Form und Moral schwanken von Woche zu Woche. Größere Vereine bieten auf deine besten Spieler, und du entscheidest, ob du verkaufst.",
+        "h3": "Halte den Kader zusammen",
+        "body": "Junge Spieler entwickeln sich in Richtung ihres Potenzials, ältere bauen ab. Verträge laufen aus, Spieler verletzen sich, und Form und Moral schwanken von Woche zu Woche. Wenn ein größerer Verein für deinen besten Mann bietet, entscheidest du, ob du das Geld nimmst.",
         "alt": "Kader mit 16 Spielern nach Position, mit Nationalflaggen und Stärkewerten sowie den wöchentlichen Gehaltskosten"
       }
     ]
@@ -154,33 +154,33 @@
     "items": [
       {
         "h3": "Sieben nationale Pokale",
-        "body": "Jeder Pokal wird in seinem echten Format gespielt, mit echten Prämien pro Runde. Spiel dein Pokalspiel live oder simuliere es, während der Rest des Wettbewerbs um dich herum weiterläuft."
+        "body": "Jeder Pokal wird im echten Modus gespielt, mit echten Prämien pro Runde. Spiel deine Partie live oder simuliere sie, während die anderen Vereine ihre Pokalspiele austragen."
       },
       {
-        "h3": "Transferfenster",
-        "body": "Verpflichte Spieler aus einem Transfermarkt mit 24 Spielern pro Fenster oder hol dir ablösefreie Spieler zu jeder Zeit des Jahres. Der Markt folgt den echten Registrierungsfenstern."
+        "h3": "Echte Transferfenster",
+        "body": "In jedem Fenster stehen 24 Spieler auf dem Transfermarkt, und die Termine richten sich nach den echten Wechselfristen. Vereinslose Spieler kannst du das ganze Jahr über verpflichten."
       },
       {
-        "h3": "Vier Scout-Stufen",
-        "body": "Komm ohne Scout aus, stell einen Teilzeit-Scout oder einen Vollzeit-Scout ein oder leiste dir ein Scouting-Netzwerk. Je besser dein Scout, desto genauer siehst du die Stärke der Spieler anderer Vereine und desto länger ist seine Liste möglicher Neuzugänge im Verein-Bildschirm. Nur das Scouting-Netzwerk zeigt dir den Preis eines Spielers, bevor du bietest."
+        "h3": "Leiste dir einen besseren Scout",
+        "body": "Ohne Scout kannst du die Spieler anderer Vereine nur grob einschätzen. Mit einem Teilzeit-Scout, einem Vollzeit-Scout oder einem Scouting-Netzwerk siehst du jeweils mehr und bekommst eine längere Liste möglicher Neuzugänge. Nur das Netzwerk zeigt dir den Preis, bevor du bietest."
       },
       {
-        "h3": "Ein Kader für jeden Verein",
-        "body": "Öffne einen beliebigen Verein in den Ligen deines Landes und sieh dir seine 20 Spieler an. Wie genau du ihre Stärke einschätzen kannst, hängt von deinem Scout ab. Den Stürmer, der gegen dich trifft, findest du im Profil seines Vereins."
+        "h3": "Schau dir den nächsten Gegner an",
+        "body": "Öffne einen beliebigen Verein in den Ligen deines Landes und sieh dir seine 20 Spieler an. Wie genau du ihre Stärke kennst, hängt von deinem Scout ab."
       },
       {
         "h3": "Läuft offline",
-        "body": "Deine Karriere läuft auf deinem iPhone oder iPad, ohne Konto und ohne Server, und ein Spielstand läuft immer gleich ab."
+        "body": "Deine Karriere liegt auf deinem iPhone oder iPad, ohne Konto und ohne Server. Du kannst also auch auf einem langen Flug spielen."
       },
       {
         "h3": "Game-Center-Erfolge",
-        "body": "34 Erfolge und Bestenlisten für die wenigsten Saisons bis in die höchste Spielklasse und die meisten Punkte in der Debütsaison."
+        "body": "34 Erfolge, dazu Bestenlisten für die wenigsten Saisons bis in die höchste Spielklasse und die meisten Punkte in der Debütsaison."
       }
     ]
   },
   "devices": {
-    "h2": "Gemacht für iPhone und iPad",
-    "body": "FC Architect ist nativ für iPhone, iPhone Duo und iPad gebaut. Deine Kasse, dein nächstes Spiel und deine Mitteilungen stehen in jedem Tab ganz oben. Auf dem iPad siehst du im Live-Spiel das ganze Stadion auf einmal. Außerdem öffnet sich dort der Verein in einer Ansicht mit Seitenleiste, die das ganze Bild zeigt, in jeder Ausrichtung.",
+    "h2": "Auf dem iPad siehst du das ganze Stadion",
+    "body": "FC Architect ist für iPhone, iPhone Duo und iPad gemacht. Auf dem iPad hast du im Live-Spiel das ganze Stadion im Blick, und die Vereinsansicht hat eine Seitenleiste, im Hoch- wie im Querformat. Auf jedem Gerät stehen Kasse, nächstes Spiel und Mitteilungen in allen Tabs ganz oben.",
     "shot": "ipad",
     "alt": "Live-Spiel auf dem iPad gegen den 1. FC Saarbrücken: das ganze 3D-Stadion mit allen 22 Spielern und den Tribünen, darunter die Tempo-Steuerung und der Liveticker",
     "bullets": [
@@ -190,34 +190,34 @@
     ]
   },
   "pricing": {
-    "h2": "Deine erste Saison ist kostenlos",
-    "body": "FC Architect ist kostenlos, und deine ganze erste Saison ist mit allen Funktionen frei: Spiele, Pokale, Transfers, Stadion und Finanzen bis zum Saisonrückblick. Ein einziger Einmalkauf lässt deine Karriere weiterlaufen, Saison für Saison.",
+    "h2": "Spiel eine ganze Saison, bevor du zahlst",
+    "body": "Deine erste Saison ist kostenlos, mit allen Funktionen: Spiele, Pokal, Transfers, Stadion und Finanzen, bis zum Saisonrückblick. In der 3. Liga hast du damit 38 Spieltage Zeit, um zu entscheiden, ob dir das Spiel gefällt. Danach geht deine Karriere mit einem einzigen Kauf weiter, Saison für Saison. Er kostet 7,99 €, und du zahlst nur einmal.",
     "bullets": [
       "Kein Abo",
       "Keine Werbung",
-      "Keine Energie-Timer und kein Warten"
+      "Keine Energie-Timer und keine Wartezeiten"
     ]
   },
   "faq": [
     {
       "q": "Ist FC Architect kostenlos?",
-      "a": "Ja. FC Architect ist kostenlos, und deine ganze erste Saison ist mit allen Funktionen frei. Ein Einmalkauf schaltet alle weiteren Saisons frei, so lange deine Karriere dauert. Es gibt kein Abo und keine Werbung."
+      "a": "Deine ganze erste Saison ist kostenlos, mit allen Funktionen. Ein Einmalkauf für 7,99 € schaltet alle weiteren Saisons frei, solange deine Karriere dauert. Es gibt kein Abo und keine Werbung."
     },
     {
       "q": "Gibt es in FC Architect echte Vereine?",
-      "a": "Ja. Du spielst gegen 400 echte Vereine aus den Ligapyramiden der Saison 2026/27 in sieben Ländern, in ihren echten Vereinsfarben. Wappen und Spieler sind generiert, und das Spiel ist mit keiner Liga und keinem Verein verbunden und wird von ihnen nicht lizenziert."
+      "a": "Ja. Du spielst gegen 400 echte Vereine aus den Ligapyramiden der Saison 2026/27 in sieben Ländern, in ihren echten Vereinsfarben. Wappen und Spieler sind generiert, und das Spiel ist weder mit einer Liga oder einem Verein verbunden noch von ihnen lizenziert."
     },
     {
       "q": "Kann ich in Deutschland starten?",
-      "a": "Ja. Wähle Deutschland und starte in der 3. Liga gegen die echten Vereine der Saison 2026/27. Bei Punktgleichheit gelten die deutschen Regeln, und Zweitmannschaften können nie aufsteigen. Insgesamt gibt es 18 Ligen in sieben Ländern."
+      "a": "Ja. Wähle Deutschland, und du startest in der 3. Liga gegen die echten Vereine der Saison 2026/27. Bei Punktgleichheit gelten die deutschen Regeln, und Zweitmannschaften können nie aufsteigen. Du kannst auch in England, Italien, Spanien, Frankreich, Portugal oder den Niederlanden anfangen. In England startest du in der vierten Liga, in Italien in der dritten und in den anderen Ländern in der zweiten. Insgesamt gibt es 18 Ligen."
     },
     {
       "q": "Kann ich Spiele live coachen?",
-      "a": "Ja. Live-Spiele laufen in einem 3D-Stadion oder, wenn du auf Klassisch umschaltest, auf einem flachen Spielfeld. Das Tempo reicht von einem Viertel bis 10×, und du kannst bis zu fünfmal auswechseln. Oder du holst dir das Sofort-Ergebnis. Du kannst auch einen Spieltag oder den Rest der Saison simulieren."
+      "a": "Ja. Live-Spiele laufen in einem 3D-Stadion oder, wenn du auf Klassisch umschaltest, auf einem 2D-Spielfeld. Du bestimmst das Tempo, von einem Viertel bis 10×, und kannst bis zu fünfmal auswechseln. Du kannst auch das Sofort-Ergebnis nehmen oder einen Spieltag oder den Rest der Saison simulieren."
     },
     {
       "q": "Kann ich Spieler von anderen Vereinen verpflichten?",
-      "a": "Ja. Öffne während eines Transferfensters über die Tabelle einen beliebigen Verein aus der Ligapyramide deines Landes und biete für einen seiner Spieler den Marktwert, +25 % oder +50 %. Der Verein nimmt an, nennt seinen Preis oder lehnt bis zum Ende des Fensters ab. Ein Spieler wechselt auch eine Liga tiefer zu dir, aber nicht zwei. Vereine aus dem Oberhaus verkaufen ihre Spieler nicht an dich. Außerdem kannst du Spieler vom Transfermarkt verpflichten und dir jederzeit ablösefreie Spieler holen."
+      "a": "Ja. Öffne während eines Transferfensters über die Tabelle einen beliebigen Verein aus der Ligapyramide deines Landes und biete für einen seiner Spieler den Marktwert, auf Wunsch mit 25 oder 50 % Aufschlag. Der Verein nimmt an, nennt seinen Preis oder gibt den Spieler bis zum nächsten Fenster nicht her. Um zu dir zu wechseln, geht ein Spieler auch eine Liga tiefer, aber keine zwei. Vereine aus dem Oberhaus verkaufen ihre Spieler nicht an dich. Außerdem kannst du dich auf dem Transfermarkt bedienen und jederzeit vereinslose Spieler verpflichten."
     },
     {
       "q": "Gibt es FC Architect für Android oder PC?",
@@ -229,15 +229,15 @@
     },
     {
       "q": "Kann ich dieselbe Karriere auf iPhone und iPad spielen?",
-      "a": "Spielstände bleiben auf dem Gerät, auf dem du spielst, in drei Speicherplätzen. Der Einmalkauf lässt sich auf jedem iPhone oder iPad wiederherstellen, das mit demselben Apple-Konto angemeldet ist."
+      "a": "Nein, Spielstände bleiben auf dem Gerät, auf dem du spielst. Dort hast du drei Speicherplätze. Den Einmalkauf kannst du auf jedem iPhone oder iPad wiederherstellen, auf dem du mit demselben Apple Account angemeldet bist."
     },
     {
       "q": "Was passiert, wenn meinem Verein das Geld ausgeht?",
-      "a": "Verluste zehren an deinem Privatvermögen. Ist es aufgebraucht, bietet dir die Bank einen Rettungskredit an, nur einmal in der Vereinsgeschichte. Du zahlst ihn mit 10 % Zinsen über drei Saisons zurück und kannst ein Transferfenster lang niemanden verpflichten. Lehnst du ihn ab oder geht dir das Geld noch einmal aus, ist die Karriere vorbei. In einem anderen Speicherplatz kannst du einen neuen Verein gründen."
+      "a": "Verluste gehen von deinem Privatvermögen ab. Ist es aufgebraucht, bietet dir die Bank einen Rettungskredit an, aber nur einmal in der Vereinsgeschichte. Du zahlst ihn mit 10 % Zinsen über drei Saisons zurück und kannst ein Transferfenster lang niemanden verpflichten. Lehnst du ihn ab oder geht dir das Geld noch einmal aus, ist die Karriere vorbei. In einem anderen Speicherplatz kannst du einen neuen Verein gründen."
     },
     {
       "q": "Was unterscheidet FC Architect von anderen Fußballmanagern?",
-      "a": "FC Architect ist ein Einzelspieler-Spiel und startet dich mit einem brandneuen Verein ganz unten in einer echten Pyramide. Es gibt keine Energie-Timer, keine Werbung und kein Pay-to-win. Der Aufstieg hängt allein von deinen Transfers, deiner Taktik und deinem Umgang mit dem Geld ab."
+      "a": "Du gründest einen neuen Verein, statt einen bestehenden zu übernehmen, und fängst ganz unten in einer echten Ligapyramide an. Du spielst allein, zahlst einmal, und es gibt keine Energie-Timer, keine Werbung und kein Pay-to-win."
     },
     {
       "q": "Welche Sprachen unterstützt das Spiel?",
@@ -246,7 +246,7 @@
   ],
   "cta": {
     "h2": "Dein Verein startet ganz unten",
-    "body": "Lade FC Architect kostenlos im App Store und beginne den Aufstieg."
+    "body": "Gib ihm einen Namen, such dir ein Land aus und spiel die erste Saison kostenlos."
   },
   "related": [
     {

@@ -12,7 +12,7 @@
   "minOS": "18.0",
   "languages": ["pt", "en", "de", "fr", "it", "es", "nl"],
   "footerNote": "Os nomes de clubes, ligas e competições são usados apenas para identificação; o FC Architect não tem qualquer ligação a ligas, clubes ou federações, nem é apoiado ou licenciado por nenhum deles.",
-  "_comment_facts": "CORRECTED 7 Dec 2026: no play-off claims. In 1.14 (722da98) the player's club moves on final position alone (CareerEngine.movement); play-off ties only place the other clubs. No 'lowest fully professional' claim and no 'every league scores like itself': only the top flights are tuned to their own country, lower divisions use England's ratios (LeagueScoring). Brought to app version 1.14 on 6 Dec 2026 from the English page, with the alt texts rewritten from the pt screenshots. The 1.10 additions (bids for players at other clubs, scout levels, club squads) were translated 8 Oct 2026 from the English page, and their facts are checked against the live 1.10 (51) build; see fc-architect.json's _comment_facts. DEVIATION: the bid alt describes the player by age, position and club, never by his generated name (the pt shot's name matches a real Portugal international's nickname). European Portuguese (pt-PT, tu-form) translation of fc-architect.json, made 8 Oct 2026; facts identical, see the English file's _comment_facts for every source. Terms from the live pt-PT listing (subtitle 'Treinador: constrói o clube') and the app's pt-PT strings (Situação inicial, Objetivos da direção, Jogar ao vivo, Resultado imediato, Plantel, Jornada, Época, Entradas, Camarotes). Screenshots from iPhone 6.9-inch/pt/ show a Portuguese career: Liga Portugal 2, 18 clubs, 34 matchdays, live match vs Sporting CP B; Portugal FAQ rules from LeaguePyramid.swift:159-173. 'Liga Portugal' stays out of the title and all headings. Search targets (Apple Ads PT): treinador de futebol, futebol manager, jogo de futebol. A native pt-PT read is recommended.",
+  "_comment_facts": "Copy rewritten 7 Dec 2026 from Spike's approved English; states the local price (7,99 €): update when it changes. CORRECTED 7 Dec 2026: no play-off claims. In 1.14 (722da98) the player's club moves on final position alone (CareerEngine.movement); play-off ties only place the other clubs. No 'lowest fully professional' claim and no 'every league scores like itself': only the top flights are tuned to their own country, lower divisions use England's ratios (LeagueScoring). Brought to app version 1.14 on 6 Dec 2026 from the English page, with the alt texts rewritten from the pt screenshots. The 1.10 additions (bids for players at other clubs, scout levels, club squads) were translated 8 Oct 2026 from the English page, and their facts are checked against the live 1.10 (51) build; see fc-architect.json's _comment_facts. DEVIATION: the bid alt describes the player by age, position and club, never by his generated name (the pt shot's name matches a real Portugal international's nickname). European Portuguese (pt-PT, tu-form) translation of fc-architect.json, made 8 Oct 2026; facts identical, see the English file's _comment_facts for every source. Terms from the live pt-PT listing (subtitle 'Treinador: constrói o clube') and the app's pt-PT strings (Situação inicial, Objetivos da direção, Jogar ao vivo, Resultado imediato, Plantel, Jornada, Época, Entradas, Camarotes). Screenshots from iPhone 6.9-inch/pt/ show a Portuguese career: Liga Portugal 2, 18 clubs, 34 matchdays, live match vs Sporting CP B; Portugal FAQ rules from LeaguePyramid.swift:159-173. 'Liga Portugal' stays out of the title and all headings. Search targets (Apple Ads PT): treinador de futebol, futebol manager, jogo de futebol. A native pt-PT read is recommended.",
   "theme": {
     "bg": "#0C2110",
     "bgAlt": "#0F3214",
@@ -26,8 +26,8 @@
     "ctaHover": "#FFD23F"
   },
   "seo": {
-    "title": "FC Architect: jogo de treinador de futebol no iPhone e iPad",
-    "description": "Jogo de treinador de futebol: funda um clube na base e sobe pelas pirâmides reais de 7 países, contra 400 clubes reais. Primeira época grátis no iPhone e iPad.",
+    "title": "FC Architect: manager de futebol para iPhone e iPad",
+    "description": "Funda o teu clube de futebol, começa por baixo e leva-o ao primeiro escalão. 400 clubes reais, 7 países e jogos ao vivo em 3D. Primeira época grátis.",
     "ogImage": "og.jpg",
     "ogImageAlt": "Um estádio de futebol iluminado à noite, à beira de uma cidade, com uma bancada ainda em construção ao lado de uma grua e as luzes da cidade a estenderem-se até um horizonte dourado",
     "genre": [
@@ -44,12 +44,12 @@
     "imagePosition": "60% 55%",
     "h1": "FC Architect",
     "h1Sub": "O jogo de treinador de futebol para iPhone e iPad",
-    "lede": "Funda o teu próprio clube de futebol na base de uma pirâmide europeia real e leva-o até ao primeiro escalão. Dá-lhe um nome, desenha o emblema e os equipamentos, contrata jogadores em janelas de transferências reais, define a tática e gere o jogo ao vivo num estádio em 3D, enquanto as contas te mantêm com os pés assentes na terra. Há 400 clubes reais pelo caminho.",
+    "lede": "O teu clube ainda não existe. És tu que lhe dás o nome, desenhas o emblema e os equipamentos e o inscreves na base de uma das pirâmides do futebol europeu, num jogo com 400 clubes reais. A partir daí, tudo depende das tuas contratações, da tua tática e do teu dinheiro, jogo a jogo, até chegares ao primeiro escalão. A primeira época é grátis do princípio ao fim.",
     "chips": [
       "Primeira época grátis",
       "Compra única, sem subscrição",
       "Sem anúncios",
-      "iPhone e iPad"
+      "Joga-se offline"
     ]
   },
   "stats": [
@@ -66,122 +66,122 @@
       "label": "taças nacionais, formatos reais"
     },
     {
-      "value": "34",
-      "label": "conquistas do Game Center"
+      "value": "22",
+      "label": "jogadores em campo, ao vivo em 3D"
     }
   ],
   "intro": {
-    "h2": "Um jogo de gestão de futebol assente nas pirâmides reais",
+    "h2": "Um jogo de gestão de futebol em que o clube é teu",
     "paragraphs": [
-      "O FC Architect é um jogo de gestão de futebol para quem gosta de pormenor. Escolhe um dos sete países e começa de baixo: no segundo escalão em Portugal, em Espanha, em França e nos Países Baixos, no terceiro na Alemanha e em Itália, e no quarto em Inglaterra. Defrontas os clubes reais que lá jogam na época 2026-27, e cada país tem os seus próprios lugares de subida e de descida.",
-      "O motor de jogo está calibrado com anos de resultados reais: no primeiro escalão alemão marcam-se mais golos por jogo do que no espanhol, como na realidade. O dinheiro também é real. Nas divisões inferiores, os salários absorvem a maior parte das receitas, e os prejuízos saem do teu património pessoal até ele se esgotar, por isso cada subida conta."
+      "Neste jogo de treinador de futebol, ou manager, como muita gente lhe chama, o clube é inventado por ti e os adversários são reais. Começas abaixo do primeiro escalão, e cada lugar que sobes na tabela é tirado a um clube que joga mesmo nessa divisão em 2026-27.",
+      "O motor de jogo está afinado com anos de resultados reais, por isso há mais golos por jogo no primeiro escalão alemão do que no espanhol, tal como na realidade. Depois há o dinheiro. Num clube pequeno, os salários levam a maior parte das receitas e os prejuízos saem do teu património pessoal, por isso tens de subir antes que ele se esgote."
     ]
   },
   "highlights": [
     {
       "shot": "league",
-      "eyebrow": "As pirâmides",
-      "h2": "Começa na base, contra clubes reais",
-      "body": "Escolhe Portugal, Inglaterra, Espanha, Alemanha, Itália, França ou os Países Baixos e começa na Liga Portugal 2, na League Two, na Segunda División, na 3. Liga, na Serie C, na Ligue 2 ou na Eerste Divisie. Em cada país aplicam-se os critérios de desempate reais, e as equipas B nunca podem subir. Uma época na Liga Portugal 2 tem 34 jornadas.",
+      "eyebrow": "As divisões",
+      "h2": "Começa por baixo, contra clubes reais",
+      "body": "Se escolheres Portugal, começas na Liga Portugal 2, com 34 jogos contra os clubes reais que lá jogam. Em Inglaterra começas na League Two, na Alemanha na 3. Liga, em Itália na Serie C, em Espanha na Segunda División, em França na Ligue 2 e nos Países Baixos na Eerste Divisie. Se acabares a época bem classificado, sobes de divisão. Lá em cima, os clubes são mais fortes e a televisão paga mais.",
       "alt": "Classificação da Liga Portugal 2 após 28 de 34 jornadas: a Académica lidera com 52 pontos e o Demo FC é 18.º e último, com 18, em zona de descida"
     },
     {
       "shot": "match",
       "eyebrow": "Dia de jogo",
       "h2": "Vê a tua equipa jogar num estádio em 3D",
-      "body": "Os 22 jogadores, com as cores das duas equipas, correm, viram-se e festejam, enquanto uma câmara ao estilo da televisão segue o jogo, com planos aproximados nos cantos, livres e penáltis. Os estádios têm quatro tamanhos, com os lugares nas cores da equipa da casa. Faz até 5 substituições e muda a velocidade de ¼× a 10×. Se preferires o relvado plano, muda para Clássico durante o jogo. Também podes optar pelo resultado imediato ou simular até ao fim da época.",
+      "body": "Os teus jogadores correm, rodam e festejam com as cores do clube, enquanto uma câmara ao estilo da televisão segue o jogo e mostra de perto os cantos, os livres e os penáltis. Há estádios de quatro tamanhos, com as cadeiras nas cores da equipa da casa. Se estiveres a perder, mexe na equipa: tens até 5 substituições. Abranda o jogo para um quarto da velocidade ou acelera-o até 10×, e muda para Clássico se preferires ver o campo em 2D. Quando tiveres pouco tempo, escolhe o resultado imediato ou simula a época inteira.",
       "alt": "Jogo ao vivo contra o Sporting CP B no estádio em 3D, com 0-0 aos 15 minutos, um pequeno mapa do relvado, a barra de momento e posse de bola, os controlos de velocidade e o seletor entre Estádio e Clássico"
     },
     {
       "shot": "lineup",
       "eyebrow": "Tática",
-      "h2": "Escolhe o onze, o sistema e a abordagem",
-      "body": "Escolhe entre 8 formações, 5 mentalidades e 3 tipos de entradas. Toca num jogador para o trocar, e o relvado acompanha o teu onze. Um resultado previsto reage a cada mudança antes de confirmares.",
+      "h2": "Experimenta uma formação e vê o resultado previsto mudar",
+      "body": "Troca um jogador, experimenta outra das 8 formações, sobe as linhas ou baixa o bloco, e o resultado previsto muda logo. Com 5 mentalidades e 3 estilos de entrada à escolha, podes testar uma ideia antes do apito inicial.",
       "alt": "Preparação do jogo contra o Sporting CP B, com um 4-4-2 no relvado, as fotos e avaliações dos jogadores e os botões Jogar ao vivo e Resultado imediato"
     },
     {
       "shot": "bid",
       "eyebrow": "Transferências",
-      "h2": "Faz propostas por jogadores de clubes rivais",
-      "body": "Durante uma janela de transferências, toca num clube na classificação do ecrã Liga, vê o plantel completo e faz uma proposta por um jogador: o valor de mercado dele, ou 25% ou 50% acima desse valor. O clube aceita, diz-te quanto pede ou recusa vendê-lo até ao fim da janela. Um jogador aceita descer uma divisão para assinar pelo teu clube, mas não duas, e os clubes do primeiro escalão não te vendem jogadores. Um clube que te venda um titular fica mais fraco até encontrar um substituto.",
+      "h2": "Contrata o avançado que te marcou um golo",
+      "body": "Abre um clube rival a partir da classificação e vês o plantel inteiro. Durante uma janela de transferências, podes oferecer o valor de mercado de um jogador, ou 25% ou 50% acima disso. O clube aceita, diz quanto quer ou recusa vendê-lo até ao fim da janela. Um jogador aceita descer uma divisão para assinar pelo teu clube, mas não duas, e os clubes do primeiro escalão não vendem. Se levares um titular, o antigo clube dele fica mais fraco até encontrar um substituto.",
       "alt": "Perfil de um avançado de 20 anos do Tondela, da Liga Portugal 2, com avaliação 72, potencial 75 e a etiqueta Titular: o clube pede 402 000 €, e o ecrã mostra ainda o salário semanal, o orçamento depois do pagamento e o botão Contratar"
     },
     {
       "shot": "start",
       "eyebrow": "O teu clube",
-      "h2": "Funda um clube e escolhe como começa",
-      "body": "Dá um nome ao clube e ao estádio, desenha o emblema e os equipamentos principal, alternativo e terceiro, e depois escolhe uma situação inicial: um começo clássico, um gigante caído com um plantel envelhecido, um clube endividado que primeiro tem de sobreviver ou um projeto milionário com dinheiro para gastar.",
+      "h2": "Começa com dinheiro ou com dívidas",
+      "body": "Dá um nome ao clube e ao estádio, desenha o emblema e três equipamentos e escolhe uma de quatro situações iniciais. No Clássico, tens um plantel modesto e algum dinheiro para gastar. Um gigante caído tem um estádio grande e antigo, um plantel envelhecido e uma direção que quer subir já. Um clube endividado paga parte da dívida a cada jornada. Um projeto milionário tem um dono rico, um plantel jovem e um estádio pequeno.",
       "alt": "Ecrã Novo clube com as quatro situações iniciais (Clássico, Gigante caído, Endividado e Projeto milionário), o início na Liga Portugal 2, a lotação do estádio, o orçamento inicial e o património"
     },
     {
       "shot": "finance",
       "eyebrow": "Finanças",
-      "h2": "Dinheiro real, consequências reais",
-      "body": "Entram bilheteira, direitos televisivos, receitas comerciais e prémios. Saem salários, deslocações, organização dos jogos e administração. Um único extrato mostra como vai a época e como deverá acabar. Os clubes das divisões inferiores perdem dinheiro por natureza, e os prejuízos saem do teu património pessoal. Se ele acabar, o banco oferece-te um único empréstimo de resgate. Se voltares a ficar sem dinheiro, a tua carreira termina.",
+      "h2": "Se gastares demasiado, podes perder o clube",
+      "body": "O dinheiro entra pela bilheteira, pelos direitos televisivos, pelas receitas comerciais e pelos prémios. Sai em salários, deslocações, organização dos jogos e administração, e um único extrato mostra com que saldo deverás fechar a época. Nas divisões inferiores, o normal é um clube perder dinheiro, e és tu que cobres os prejuízos com o teu património pessoal. Se ele se esgotar, o banco oferece-te um único empréstimo de resgate. Se voltares a ficar sem dinheiro, a tua carreira termina.",
       "alt": "Ecrã Finanças com o dinheiro em caixa, o património pessoal e a folha salarial semanal, seguidos das receitas e despesas da época num único extrato, com o saldo e a projeção para a época inteira"
     }
   ],
   "details": {
-    "h2": "Gere todas as áreas do clube",
+    "h2": "Entre um jogo e outro, não te falta trabalho",
     "items": [
       {
         "shot": "board",
-        "h3": "Cumpre os objetivos da direção",
-        "body": "Em cada época, a direção define dois ou três objetivos para a liga, a taça e as finanças, com um prémio por cada objetivo cumprido.",
+        "h3": "Mantém a direção satisfeita",
+        "body": "Em cada época, a direção define dois ou três objetivos para o campeonato, a taça e as finanças. Cada objetivo cumprido vale um prémio.",
         "alt": "Ecrã Clube com o próximo jogo, fora, contra o Tondela, a forma recente das duas equipas, o botão para jogar a jornada 11 ao vivo e dois objetivos da direção: terminar em 17.º ou melhor e ter um lucro de pelo menos 510 000 €"
       },
       {
         "shot": "stadium",
-        "h3": "Constrói o estádio",
-        "body": "A lotação determina a receita de bilheteira, e subir de divisão não acrescenta lugares. Constrói bancadas novas que demoram entre uma e três épocas a abrir, acrescenta camarotes, vende os direitos de nome e melhora o centro de treinos para reduzir as lesões.",
+        "h3": "Enche o estádio e depois aumenta-o",
+        "body": "A lotação limita a receita de bilheteira, e subir de divisão não acrescenta um único lugar às bancadas. Constrói bancadas novas, que demoram entre uma e três épocas a abrir, acrescenta camarotes, vende os direitos de nome e melhora o centro de treinos para teres menos lesões.",
         "alt": "Separador Estádio com uma foto do Demo Park sob um céu carregado, junto a uma rua de casas de tijolo, e a planta do estádio, bancada a bancada"
       },
       {
         "shot": "kits",
-        "h3": "Desenha o emblema e os equipamentos",
-        "body": "Escolhe um de 20 emblemas iniciais ou cria o teu com 4 formas e 14 ícones. Depois desenha os equipamentos principal, alternativo e terceiro em 5 padrões e com as tuas cores.",
+        "h3": "Dá ao clube as tuas cores",
+        "body": "Escolhe um de 20 emblemas como ponto de partida ou cria o teu com 4 formas e 14 ícones. Depois desenha o equipamento principal, o alternativo e o terceiro, com 5 padrões à escolha, e vê a tua equipa jogar com eles.",
         "alt": "Editor de equipamentos com o equipamento principal, de camisola às riscas azuis e brancas e calções azul-escuros, visto de frente e de costas, e a escolha de estilo e de cores"
       },
       {
         "shot": "squad",
-        "h3": "Um plantel com vida própria",
-        "body": "Os jogadores envelhecem, evoluem até ao seu potencial e depois entram em declínio. Os contratos chegam ao fim, e as lesões, a forma e a moral oscilam de semana para semana. Os clubes maiores fazem propostas pelos teus melhores jogadores, e és tu que decides se vendes.",
+        "h3": "Segura o plantel",
+        "body": "Os jovens evoluem até ao seu potencial, enquanto os mais velhos vão perdendo qualidades. Os contratos chegam ao fim, há lesões, e a forma e a moral oscilam de semana para semana. Quando um clube maior faz uma proposta pelo teu melhor jogador, és tu que decides se o vendes.",
         "alt": "Ecrã Plantel com 16 jogadores por posição, as bandeiras das nacionalidades e as avaliações, e no topo a avaliação média e a folha salarial semanal"
       }
     ]
   },
   "world": {
-    "h2": "Um mundo do futebol que continua sem ti",
+    "h2": "O futebol não espera por ti",
     "items": [
       {
         "h3": "Sete taças nacionais",
-        "body": "Cada taça joga-se no seu formato real, com prémios reais por eliminatória. Joga a tua eliminatória ao vivo ou simula-a enquanto o resto da prova decorre à tua volta."
+        "body": "Cada taça joga-se no seu formato real, com prémios reais em cada eliminatória. Joga o teu jogo da taça ao vivo ou simula-o, enquanto os outros clubes disputam os deles."
       },
       {
-        "h3": "Janelas de transferências",
-        "body": "Contrata num mercado de 24 jogadores em cada janela, ou vai buscar jogadores livres em qualquer altura do ano. O mercado segue as janelas de inscrição reais."
+        "h3": "Janelas de transferências reais",
+        "body": "Em cada janela há 24 jogadores no mercado, e as datas seguem os períodos de inscrição reais. Os jogadores livres podem assinar em qualquer altura do ano."
       },
       {
-        "h3": "Quatro níveis de olheiro",
-        "body": "Joga sem olheiro ou contrata um olheiro a tempo parcial, um olheiro a tempo inteiro ou uma rede de olheiros. Quanto melhor for o olheiro, mais precisas são as avaliações dos jogadores de outros clubes e mais longa é a lista que ele te sugere no ecrã Clube. Só a rede de olheiros te mostra o preço de um jogador antes de fazeres uma proposta."
+        "h3": "Paga por melhores olheiros",
+        "body": "Sem olheiro, só tens uma ideia aproximada dos jogadores dos outros clubes. Um olheiro a tempo parcial, um olheiro a tempo inteiro e uma rede de olheiros mostram-te cada vez mais e dão-te uma lista de reforços cada vez mais longa. Só a rede te mostra o preço antes de fazeres uma proposta."
       },
       {
-        "h3": "Um plantel em cada clube",
-        "body": "Abre o perfil de qualquer clube das ligas do teu país para veres os 20 jogadores do plantel, com avaliações tão precisas quanto o teu olheiro permitir. O ponta de lança que te marca um golo aparece no perfil do clube dele."
+        "h3": "Estuda o próximo adversário",
+        "body": "Abre qualquer clube das ligas do país onde jogas e vê os 20 jogadores do plantel, com avaliações tão precisas quanto o teu olheiro permitir."
       },
       {
         "h3": "Joga-se offline",
-        "body": "A tua carreira corre no teu iPhone ou iPad, sem conta nem servidor, e uma gravação repete-se sempre da mesma forma."
+        "body": "A tua carreira fica no teu iPhone ou iPad, sem conta nem servidor, por isso podes jogar num voo longo."
       },
       {
         "h3": "Conquistas do Game Center",
-        "body": "34 conquistas, além de tabelas de classificação para o menor número de épocas até ao primeiro escalão e para o maior número de pontos numa época de estreia."
+        "body": "34 conquistas, além de tabelas de classificação para quem chega ao primeiro escalão em menos épocas e para quem faz mais pontos na época de estreia."
       }
     ]
   },
   "devices": {
-    "h2": "Feito para iPhone e iPad",
-    "body": "O FC Architect foi criado de raiz para iPhone, iPhone Duo e iPad. Fora dos jogos ao vivo, tens sempre no topo do ecrã o dinheiro em caixa, o próximo jogo e as notificações. No iPad, vês o estádio inteiro de uma só vez durante um jogo ao vivo, e o clube abre numa vista com barra lateral, com espaço para ver tudo, em qualquer orientação.",
+    "h2": "Vê o estádio inteiro no iPad",
+    "body": "O FC Architect foi feito para iPhone, iPhone Duo e iPad. No iPad, vês o estádio inteiro de uma só vez durante um jogo ao vivo, e o clube abre com uma barra lateral, em qualquer orientação. Em todos os dispositivos, o dinheiro em caixa, o próximo jogo e as notificações ficam no topo de cada separador.",
     "shot": "ipad",
     "alt": "Jogo ao vivo no iPad contra o Sporting CP B: o estádio inteiro em 3D com os 22 jogadores e as bancadas e, por baixo, os controlos de velocidade e o relato",
     "bullets": [
@@ -191,34 +191,34 @@
     ]
   },
   "pricing": {
-    "h2": "A tua primeira época é grátis",
-    "body": "Podes descarregar o FC Architect gratuitamente, e toda a tua primeira época é grátis, com todas as funcionalidades: jogos, taças, transferências, o estádio e as finanças, até ao resumo do fim da época. Uma única compra mantém a tua carreira em andamento, época após época.",
+    "h2": "Joga uma época inteira antes de pagares",
+    "body": "A tua primeira época é grátis e inclui todas as funcionalidades: os jogos, a taça, as transferências, o estádio e as finanças, até ao resumo do fim da época. Na Liga Portugal 2, são 34 jornadas para decidires se o jogo é para ti. Depois, com uma única compra, a tua carreira continua, época após época. Custa 7,99 € e só pagas uma vez.",
     "bullets": [
       "Sem subscrição",
       "Sem anúncios",
-      "Sem temporizadores de energia nem esperas"
+      "Sem limites de energia nem esperas para receber recompensas"
     ]
   },
   "faq": [
     {
       "q": "O FC Architect é grátis?",
-      "a": "Sim. Podes descarregar o FC Architect gratuitamente, e toda a tua primeira época é grátis, com todas as funcionalidades. Uma compra única desbloqueia todas as épocas seguintes, enquanto a tua carreira durar. Não há subscrição nem anúncios."
+      "a": "A tua primeira época é toda grátis, com todas as funcionalidades. Uma compra única de 7,99 € desbloqueia todas as épocas seguintes, enquanto a tua carreira durar. Não há subscrição nem anúncios."
     },
     {
       "q": "O FC Architect tem clubes reais?",
-      "a": "Sim. Jogas contra 400 clubes reais das pirâmides de sete países na época 2026-27, com as suas cores reais. Os emblemas e os jogadores são gerados pelo jogo, que não tem qualquer ligação a ligas ou clubes nem é licenciado por eles."
+      "a": "Sim. Jogas contra 400 clubes reais das ligas de sete países, na época 2026-27, com as suas cores reais. Os emblemas e os jogadores são gerados pelo jogo, que não tem qualquer ligação a ligas ou clubes nem é licenciado por eles."
     },
     {
       "q": "Posso começar em Portugal?",
-      "a": "Sim. Escolhe Portugal e começa na Liga Portugal 2, contra os clubes reais da época 2026-27. Aplicam-se os critérios de desempate portugueses, e as equipas B nunca podem subir. No total, há 18 divisões em sete países: Portugal, Inglaterra, Espanha, Alemanha, Itália, França e Países Baixos."
+      "a": "Sim. Se escolheres Portugal, começas na Liga Portugal 2, contra os clubes reais da época 2026-27. Aplicam-se os critérios de desempate portugueses, e as equipas B nunca podem subir. Também podes começar no quarto escalão em Inglaterra, no terceiro na Alemanha e em Itália, ou no segundo em Espanha, em França e nos Países Baixos. No total, há 18 divisões em sete países."
     },
     {
       "q": "Posso jogar os jogos ao vivo?",
-      "a": "Sim. Os jogos ao vivo decorrem num estádio em 3D, ou num relvado plano se mudares para Clássico, a uma velocidade de ¼× a 10× e com até 5 substituições. Se preferires, opta pelo resultado imediato. Também podes simular uma jornada ou o resto da época."
+      "a": "Sim. Os jogos ao vivo decorrem num estádio em 3D, ou num campo em 2D se mudares para Clássico. Escolhes a velocidade, de um quarto até 10×, e podes fazer até 5 substituições. Também podes optar pelo resultado imediato, ou simular uma jornada ou o resto da época."
     },
     {
       "q": "Posso contratar jogadores de outros clubes?",
-      "a": "Sim. Durante uma janela de transferências, abre o perfil de qualquer clube da pirâmide do teu país a partir da classificação do ecrã Liga e faz uma proposta por um jogador do plantel: o valor de mercado dele, ou 25% ou 50% acima desse valor. O clube aceita, diz-te quanto pede ou recusa vendê-lo até ao fim dessa janela. Um jogador aceita descer uma divisão para assinar pelo teu clube, mas não duas. Os clubes do primeiro escalão não te vendem jogadores. Também podes contratar no mercado de transferências e, em qualquer altura do ano, ir buscar jogadores livres."
+      "a": "Sim. Durante uma janela de transferências, abre, a partir da classificação, qualquer clube das ligas do país onde jogas e faz uma proposta por um jogador: o valor de mercado dele, ou 25% ou 50% acima disso. O clube aceita, diz quanto quer ou recusa vendê-lo até ao fim dessa janela. Um jogador aceita descer uma divisão para assinar pelo teu clube, mas não duas. Os clubes do primeiro escalão não te vendem jogadores. Também podes contratar no mercado de transferências e, em qualquer altura do ano, ir buscar jogadores livres."
     },
     {
       "q": "O FC Architect está disponível para Android ou PC?",
@@ -238,7 +238,7 @@
     },
     {
       "q": "O que distingue o FC Architect de outros jogos de treinador de futebol?",
-      "a": "O FC Architect é para um só jogador e põe-te à frente de um clube acabado de fundar, na base de uma pirâmide real. Não há temporizadores de energia, anúncios nem pay-to-win. A subida depende das tuas contratações, da tua tática e da forma como geres o dinheiro."
+      "a": "No FC Architect, fundas um clube novo em vez de pegares num que já existe, e começas por baixo, contra os clubes reais do país que escolheres. O jogo é para um só jogador, compra-se uma vez e não tem limites de energia, anúncios nem vantagens pagas."
     },
     {
       "q": "Em que línguas está disponível?",
@@ -246,8 +246,8 @@
     }
   ],
   "cta": {
-    "h2": "O teu clube começa na base",
-    "body": "Descarrega o FC Architect grátis na App Store e começa a subida."
+    "h2": "O teu clube começa por baixo",
+    "body": "Dá-lhe um nome, escolhe um país e joga a primeira época de graça."
   },
   "related": [
     {
