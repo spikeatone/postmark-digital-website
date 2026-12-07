@@ -11,7 +11,7 @@
   "minOS": "18.0",
   "languages": ["fr", "en", "de", "it", "es", "pt", "nl"],
   "footerNote": "Les noms de clubs, de championnats et de compétitions servent uniquement à les identifier ; FC Architect n'est affilié à aucune ligue, aucun club ni aucune fédération, et ne bénéficie ni de leur soutien ni de leur licence.",
-  "_comment_facts": "CORRECTED 7 Dec 2026: no play-off claims. In 1.14 (722da98) the player's club moves on final position alone (CareerEngine.movement); play-off ties only place the other clubs. No 'lowest fully professional' claim and no 'every league scores like itself': only the top flights are tuned to their own country, lower divisions use England's ratios (LeagueScoring). Brought to app version 1.14 on 6 Dec 2026 from the English page, with alt texts rewritten from the current fr screenshots (the bid shot is now a 20-year-old French forward at Red Star). Earlier note: The 1.10 additions (bids for other clubs' players, scout levels, club squads: the 'bid' highlight, two world items and one FAQ) were translated 8 Oct 2026 from the English page, and their facts are checked against the live 1.10 (51) build (see fc-architect.json's _comment_facts), with terms from the app's fr strings and the live 1.10 fr-FR What's New (Championnat, Fiche du club, Titulaire, Aucun recruteur / Recruteur à temps partiel / Recruteur à plein temps / Réseau de recruteurs, liste de joueurs à cibler), and the fr bid shot (fr/17-rival-bid.png: a 21-year-old German forward at Angers) shows 'Ligue 1' only as in-app text, so the alt leaves it out, along with the player's generated name (it could match a real person). French (fr-FR) translation of fc-architect.json, made 8 Oct 2026. Facts identical to the English page: see fc-architect.json's _comment_facts for every source. Voice is tutoiement, as in the fr-FR subtitle 'Manager de foot : ton club' (the fr-FR description and the app's fr strings use vous). Terms follow the live 1.9 fr-FR listing and the app's fr strings (Situation de départ, Objectifs de la direction, Jouer en direct, Résultat instantané, dispositif, effectif, mercato, naming). Screenshots: App Store/iPhone 6.9-inch/fr/ and iPad 13-inch/fr/, all present, no fallback: a French career in Ligue 2, 18 clubs, 34 matchdays (LeaguePyramid.swift:140), live match vs Red Star. France FAQ barrage detail from PlayoffBrackets.swift FrenchBarrage + LeaguePyramid (2 up automatically, 3rd-5th play-off, winner v the top flight's 16th over two legs). 'Ligue 1' is kept out of all copy (written as l'élite / la division supérieure); it only appears as in-app text on the starting-situation screenshot, no logos. Search targets: 'manager de foot' / 'jeu de manager de foot' (fr-FR subtitle, FR Apple Ads term 'jeu de foot manager') and 'football manager' (best FR Apple Ads term, $1.47 CPI) in keywords. French typography uses a no-break space before : ; ?. A native French read is recommended.",
+  "_comment_facts": "Copy rewritten 7 Dec 2026 from Spike's approved English; states the local price (7,99 €): update when it changes. CORRECTED 7 Dec 2026: no play-off claims. In 1.14 (722da98) the player's club moves on final position alone (CareerEngine.movement); play-off ties only place the other clubs. No 'lowest fully professional' claim and no 'every league scores like itself': only the top flights are tuned to their own country, lower divisions use England's ratios (LeagueScoring). Brought to app version 1.14 on 6 Dec 2026 from the English page, with alt texts rewritten from the current fr screenshots (the bid shot is now a 20-year-old French forward at Red Star). Earlier note: The 1.10 additions (bids for other clubs' players, scout levels, club squads: the 'bid' highlight, two world items and one FAQ) were translated 8 Oct 2026 from the English page, and their facts are checked against the live 1.10 (51) build (see fc-architect.json's _comment_facts), with terms from the app's fr strings and the live 1.10 fr-FR What's New (Championnat, Fiche du club, Titulaire, Aucun recruteur / Recruteur à temps partiel / Recruteur à plein temps / Réseau de recruteurs, liste de joueurs à cibler), and the fr bid shot (fr/17-rival-bid.png: a 21-year-old German forward at Angers) shows 'Ligue 1' only as in-app text, so the alt leaves it out, along with the player's generated name (it could match a real person). French (fr-FR) translation of fc-architect.json, made 8 Oct 2026. Facts identical to the English page: see fc-architect.json's _comment_facts for every source. Voice is vouvoiement since 7 Dec 2026 (Spike's decision), matching the app's fr strings and the fr-FR listing. Terms follow the live 1.9 fr-FR listing and the app's fr strings (Situation de départ, Objectifs de la direction, Jouer en direct, Résultat instantané, dispositif, effectif, mercato, naming). Screenshots: App Store/iPhone 6.9-inch/fr/ and iPad 13-inch/fr/, all present, no fallback: a French career in Ligue 2, 18 clubs, 34 matchdays (LeaguePyramid.swift:140), live match vs Red Star. 'Ligue 1' is kept out of all copy (written as l'élite / la division supérieure); it only appears as in-app text on the starting-situation screenshot, no logos. Search targets: 'manager de foot' / 'jeu de manager de foot' (fr-FR subtitle, FR Apple Ads term 'jeu de foot manager') in keywords ('football manager' removed 7 Dec 2026: trademark). French typography uses a no-break space before : ; ?. A native French read is recommended.",
   "theme": {
     "bg": "#0C2110",
     "bgAlt": "#0F3214",
@@ -26,7 +26,7 @@
   },
   "seo": {
     "title": "FC Architect : jeu de manager de foot sur iPhone et iPad",
-    "description": "Jeu de manager de foot : fonde ton club tout en bas et gravis les vraies pyramides de 7 pays face à 400 clubs réels. Première saison gratuite, iPhone et iPad.",
+    "description": "Créez votre club de foot dans une vraie division inférieure et menez-le jusqu'à l'élite. 400 vrais clubs, 7 pays, matchs en 3D. Première saison gratuite.",
     "ogImage": "og.jpg",
     "ogImageAlt": "Un stade de football illuminé la nuit en bordure de ville, avec une tribune encore en construction à côté d'une grue",
     "genre": [
@@ -35,7 +35,7 @@
       "Stratégie",
       "Gestion sportive"
     ],
-    "keywords": "manager de foot, jeu de manager de foot, jeu de foot manager, football manager, jeu de gestion de foot"
+    "keywords": "manager de foot, jeu de manager de foot, jeu de foot manager, simulation de gestion de football, jeu de gestion de foot"
   },
   "hero": {
     "image": "hero",
@@ -43,12 +43,12 @@
     "imagePosition": "60% 55%",
     "h1": "FC Architect",
     "h1Sub": "Le jeu de manager de foot pour iPhone et iPad",
-    "lede": "Fonde ton propre club de foot tout en bas d'une vraie pyramide européenne et emmène-le jusqu'à l'élite. Donne-lui un nom, dessine son blason et ses maillots, recrute pendant les vrais mercatos, règle la tactique et dirige le match en direct dans un stade en 3D, pendant que l'argent te garde les pieds sur terre. 400 vrais clubs te barrent la route.",
+    "lede": "Votre club n'existe pas encore. Vous lui donnez un nom, vous dessinez son blason et ses maillots, puis vous l'engagez dans une vraie division inférieure, en France ou dans six autres pays d'Europe. Le jeu compte 400 vrais clubs. Ensuite, tout dépend de vos recrues, de votre tactique et de votre argent, match après match, jusqu'à l'élite. Toute la première saison est gratuite.",
     "chips": [
       "Première saison gratuite",
       "Achat unique, sans abonnement",
       "Sans pub",
-      "iPhone et iPad"
+      "Jouable hors ligne"
     ]
   },
   "stats": [
@@ -65,112 +65,112 @@
       "label": "coupes nationales au vrai format"
     },
     {
-      "value": "34",
-      "label": "succès Game Center"
+      "value": "22",
+      "label": "joueurs en direct sur un terrain en 3D"
     }
   ],
   "intro": {
-    "h2": "Un jeu de gestion de foot bâti sur les vraies pyramides",
+    "h2": "Un jeu de gestion de foot où le club est à vous",
     "paragraphs": [
-      "FC Architect est une simulation de gestion de football pour celles et ceux qui aiment le détail. Choisis l'un des sept pays et pars du bas : en deuxième division en France, en Espagne, au Portugal et aux Pays-Bas, en troisième en Allemagne et en Italie, en quatrième en Angleterre. Tu y affrontes les vrais clubs de la saison 2026-2027, et chaque pays a ses propres places de montée et de relégation.",
-      "Le moteur de match est calibré sur des années de résultats réels : il y a plus de buts par match dans l'élite allemande que dans l'élite espagnole, comme dans la vraie vie. L'argent aussi est réel. Dans les divisions inférieures, les salaires engloutissent l'essentiel du chiffre d'affaires, et les pertes puisent dans ta propre fortune jusqu'à l'épuiser, si bien que chaque montée compte."
+      "Dans ce jeu de manager de foot, vous inventez votre club et vous affrontez de vrais clubs. Vous débutez dans une division inférieure, et chaque place gagnée au classement, vous la prenez à un club qui joue vraiment dans cette division en 2026-2027.",
+      "Le moteur de match est réglé sur des années de vrais résultats. On marque donc plus dans l'élite allemande que dans l'élite espagnole, comme dans la réalité. Et puis il y a l'argent. Les salaires absorbent l'essentiel des revenus d'un petit club et les pertes sont payées avec votre propre fortune : il faut monter avant qu'elle ne soit épuisée."
     ]
   },
   "highlights": [
     {
       "shot": "league",
-      "eyebrow": "Les pyramides",
-      "h2": "Pars de tout en bas, face à de vrais clubs",
-      "body": "Choisis la France, l'Angleterre, l'Espagne, l'Allemagne, l'Italie, le Portugal ou les Pays-Bas, et démarre en Ligue 2, en League Two, en Segunda División, en 3. Liga, en Serie C, en Liga Portugal 2 ou en Eerste Divisie. En cas d'égalité de points, chaque pays applique ses vrais critères de départage, et les équipes réserves ne peuvent jamais monter. Une saison de Ligue 2 compte 34 journées.",
+      "eyebrow": "Championnats",
+      "h2": "Débutez face à des clubs que vous connaissez",
+      "body": "Si vous choisissez la France, vous débutez en Ligue 2, avec 34 matchs contre les vrais clubs du championnat. Vous pouvez aussi commencer en League Two en Angleterre, en 3. Liga en Allemagne, en Serie C en Italie, en Segunda División en Espagne, en Liga Portugal 2 au Portugal ou en Eerste Divisie aux Pays-Bas. Terminez assez haut et vous montez dans une division où les clubs sont plus forts et les droits TV plus élevés.",
       "alt": "Classement de la Ligue 2 après 28 journées, avec Demo FC 15e sur 18 et 25 points, un point devant Guingamp, 16e"
     },
     {
       "shot": "match",
       "eyebrow": "Jour de match",
-      "h2": "Regarde ton équipe jouer dans un stade en 3D",
-      "body": "Les 22 joueurs courent, se retournent et célèbrent sous leurs couleurs, et une caméra façon télé suit le jeu, avec des gros plans sur les corners, les coups francs et les penalties. Les stades existent en quatre tailles, avec des sièges aux couleurs de l'équipe qui reçoit. Fais jusqu'à 5 remplacements et règle la vitesse de ¼× à 10×. Si tu préfères le terrain en 2D, passe à Classique pendant le match. Tu peux aussi opter pour le résultat instantané, ou simuler jusqu'à la fin de la saison.",
+      "h2": "Regardez votre équipe jouer dans un stade en 3D",
+      "body": "Vos joueurs courent, pivotent et fêtent leurs buts sous vos couleurs. Une caméra façon télé suit le jeu et passe en gros plan sur les corners, les coups francs et les penalties. Les stades existent en quatre tailles, avec des sièges aux couleurs de l'équipe qui reçoit. Si votre équipe est menée, vous avez 5 remplacements pour réagir. Ralentissez le match jusqu'au quart de sa vitesse ou accélérez-le jusqu'à 10×, et passez en vue Classique si vous préférez un terrain en 2D. Quand le temps manque, prenez le résultat instantané ou simulez toute la saison.",
       "alt": "Match en direct contre le Red Star dans le stade en 3D, à 0-0 après 15 minutes, avec une mini-carte du terrain, la barre de dynamique et de possession, les commandes de vitesse et le choix entre Stade et Classique"
     },
     {
       "shot": "lineup",
       "eyebrow": "Tactique",
-      "h2": "Choisis le onze, le dispositif et l'approche",
-      "body": "Choisis parmi 8 dispositifs, 5 mentalités et 3 styles de tacle. Touche un joueur pour le remplacer, et le terrain suit ton onze. Un score projeté réagit à chaque changement avant que tu valides.",
+      "h2": "Changez de dispositif et voyez le score projeté bouger",
+      "body": "Remplacez un joueur, essayez l'un des 8 dispositifs, jouez plus haut ou plus bas : le score projeté change à chaque fois. Avec 5 mentalités et 3 styles de tacle au choix, vous pouvez tester une idée avant le coup d'envoi.",
       "alt": "Préparation du match contre le Red Star avec un 4-4-2 sur le terrain, les portraits et les notes des joueurs, et les boutons Jouer en direct et Résultat instantané"
     },
     {
       "shot": "bid",
       "eyebrow": "Transferts",
-      "h2": "Fais des offres pour les joueurs des clubs rivaux",
-      "body": "Pendant le mercato, touche un club dans le classement pour voir tout son effectif, puis choisis un joueur et fais une offre à sa valeur, à +25 % ou à +50 %. Le club accepte, t'indique son prix ou refuse de le vendre jusqu'à la fin du mercato. Un joueur accepte de descendre d'une division pour te rejoindre, mais pas de deux, et les clubs de l'élite ne vendent pas. Un club qui te vend un titulaire reste affaibli jusqu'à ce qu'il le remplace.",
+      "h2": "Recrutez le buteur qui a marqué contre vous",
+      "body": "Touchez un club rival dans le classement pour voir tout son effectif. Pendant le mercato, faites une offre pour un joueur : sa valeur, 25 % de plus ou 50 % de plus. Son club accepte, fixe son prix ou refuse de le vendre jusqu'à la fin du mercato. Le joueur accepte de descendre d'une division pour vous rejoindre, mais pas de deux, et les clubs de l'élite ne vendent pas. Si vous recrutez un titulaire, son ancien club reste affaibli tant qu'il ne l'a pas remplacé.",
       "alt": "Fiche d'un attaquant français de 20 ans, titulaire au Red Star, noté 72 pour un potentiel de 75, avec les 402 000 € demandés par le club, son salaire, le budget après l'indemnité et le bouton Signer"
     },
     {
       "shot": "start",
-      "eyebrow": "Ton club",
-      "h2": "Fonde un club et choisis son point de départ",
-      "body": "Donne un nom au club et à son stade, dessine un blason et les maillots domicile, extérieur et troisième, puis choisis une situation de départ : un départ classique, un géant déchu à l'effectif vieillissant, un club criblé de dettes qui doit d'abord survivre, ou un projet fortuné avec de l'argent à dépenser.",
+      "eyebrow": "Votre club",
+      "h2": "Débutez avec de l'argent ou avec des dettes",
+      "body": "Donnez un nom au club et à son stade, dessinez le blason et les trois maillots, puis choisissez l'une des quatre situations de départ. Le départ Classique vous donne un effectif modeste et un peu d'argent à dépenser. Le géant déchu a un grand et vieux stade, un effectif vieillissant et une direction qui veut la montée tout de suite. À chaque journée de championnat, le club criblé de dettes rembourse une partie de ce qu'il doit. Le projet fortuné a un riche propriétaire, un effectif jeune et un petit stade.",
       "alt": "Écran Nouveau club avec les quatre situations de départ (Classique, Géant déchu, Criblé de dettes et Projet fortuné), puis le départ en France en Ligue 2, la capacité du stade, le budget de départ et la fortune personnelle"
     },
     {
       "shot": "finance",
       "eyebrow": "Finances",
-      "h2": "Du vrai argent, de vraies conséquences",
-      "body": "La billetterie, les droits TV, les revenus commerciaux et les primes font rentrer l'argent. Les salaires, les déplacements, l'organisation des matchs et l'administration le font sortir. Un seul relevé fait le point sur la saison en cours et projette le résultat final. Les clubs des divisions inférieures perdent structurellement de l'argent, et les pertes puisent dans ta fortune personnelle. Si elle s'épuise, la banque te propose un prêt de sauvetage, un seul. Si l'argent vient de nouveau à manquer, ta carrière s'arrête.",
+      "h2": "Dépensez trop et vous pouvez perdre le club",
+      "body": "La billetterie, les droits TV, les revenus commerciaux et les primes font rentrer de l'argent. Les salaires, les déplacements, l'organisation des matchs et l'administration en font sortir, et un seul relevé réunit le tout, avec une projection sur la saison complète. Dans les divisions inférieures, un club dépense plus qu'il ne gagne, et c'est votre fortune personnelle qui comble le trou. Si elle s'épuise, la banque vous propose un prêt de sauvetage, un seul. Si l'argent vient de nouveau à manquer, votre carrière est terminée.",
       "alt": "Écran Finances avec la trésorerie, la fortune personnelle et la masse salariale hebdomadaire, puis les recettes et les dépenses de la saison en un seul relevé, jusqu'au résultat net et à la projection sur la saison complète"
     }
   ],
   "details": {
-    "h2": "Gère le club de A à Z",
+    "h2": "Entre les matchs, c'est aussi à vous de jouer",
     "items": [
       {
         "shot": "board",
-        "h3": "Atteins les objectifs de la direction",
-        "body": "Chaque saison, la direction te fixe deux ou trois objectifs portant sur le championnat, la coupe et les finances, avec une prime pour chaque objectif atteint.",
+        "h3": "Gardez la confiance de la direction",
+        "body": "Chaque saison, la direction vous fixe deux ou trois objectifs pour le championnat, la coupe et les finances. Chaque objectif atteint rapporte une prime.",
         "alt": "Écran Club avec le prochain match, à l'extérieur contre Reims, la forme récente des deux équipes, le bouton pour jouer la 11e journée en direct et deux objectifs de la direction"
       },
       {
         "shot": "stadium",
-        "h3": "Construis ton stade",
-        "body": "La capacité détermine tes recettes aux guichets, et une montée n'ajoute aucune place. Construis de nouvelles tribunes qui ouvrent au bout d'une à trois saisons, ajoute des loges, vends le naming et améliore le centre d'entraînement pour réduire les blessures.",
+        "h3": "Remplissez le stade, puis agrandissez-le",
+        "body": "La capacité du stade limite vos recettes de billetterie, et une montée n'ajoute pas une seule place. Construisez des tribunes, qui ouvrent au bout d'une à trois saisons, ajoutez des loges, vendez les droits de dénomination et améliorez le centre d'entraînement pour avoir moins de blessés.",
         "alt": "Onglet Stade avec une photo du Demo Park illuminé sous un ciel nuageux à la tombée de la nuit et le plan du stade, tribune par tribune"
       },
       {
         "shot": "kits",
-        "h3": "Dessine le blason et les maillots",
-        "body": "Choisis l'un des 20 blasons de départ ou crée le tien à partir de 4 formes et 14 symboles. Dessine ensuite tes maillots domicile, extérieur et troisième, avec 5 motifs et tes propres couleurs.",
+        "h3": "Donnez au club ses couleurs",
+        "body": "Partez de l'un des 20 blasons proposés ou créez le vôtre avec 4 formes et 14 symboles. Dessinez ensuite le maillot domicile, le maillot extérieur et le troisième maillot à partir de 5 motifs. Votre équipe les portera en match.",
         "alt": "Éditeur de maillot avec un maillot domicile à rayures bleues et blanches vu de face et de dos, et le choix du style et des couleurs"
       },
       {
         "shot": "squad",
-        "h3": "Un effectif qui vit",
-        "body": "Les joueurs vieillissent, progressent vers leur potentiel, puis déclinent. Les contrats arrivent à échéance, et blessures, forme et moral varient d'une semaine à l'autre. De plus grands clubs font des offres pour tes meilleurs joueurs, et c'est toi qui décides de vendre ou non.",
+        "h3": "Maintenez votre effectif à niveau",
+        "body": "Les jeunes progressent vers leur potentiel pendant que les plus âgés déclinent. Les contrats arrivent à échéance, des joueurs se blessent, et la forme et le moral changent d'une semaine à l'autre. Quand un plus grand club fait une offre pour votre meilleur joueur, c'est vous qui décidez de le vendre ou non.",
         "alt": "Écran Effectif avec 16 joueurs classés par poste, leurs drapeaux et leurs notes, et la masse salariale hebdomadaire"
       }
     ]
   },
   "world": {
-    "h2": "Un monde du foot qui continue de tourner sans toi",
+    "h2": "Un monde du foot qui continue de tourner sans vous",
     "items": [
       {
         "h3": "Sept coupes nationales",
-        "body": "Chaque coupe se joue dans son vrai format, avec de vraies primes à chaque tour. Joue ton match en direct ou simule-le pendant que le reste de la compétition se dispute autour de toi."
+        "body": "Chaque coupe se joue dans son vrai format, avec les vraies primes de chaque tour. Jouez votre match en direct, ou simulez-le pendant que les autres clubs disputent les leurs."
       },
       {
-        "h3": "Le mercato",
-        "body": "Recrute parmi 24 joueurs proposés à chaque mercato, ou engage des agents libres à tout moment de l'année. Le marché suit les vraies périodes de transferts."
+        "h3": "Le mercato aux vraies dates",
+        "body": "À chaque mercato, 24 joueurs sont sur le marché, et les dates suivent les vraies périodes de transferts. Les agents libres, eux, peuvent signer toute l'année."
       },
       {
-        "h3": "Quatre niveaux de recruteur",
-        "body": "Joue sans recruteur, ou engage un recruteur à temps partiel, un recruteur à plein temps ou un réseau de recruteurs. Plus ton recruteur est compétent, plus les notes des joueurs des autres clubs sont précises, et plus sa liste de joueurs à cibler est longue dans l'écran Club. Seul le réseau te montre le prix d'un joueur avant ton offre."
+        "h3": "Payez-vous un meilleur recruteur",
+        "body": "Sans recruteur, vous n'avez qu'une idée approximative du niveau des joueurs des autres clubs. Engagez un recruteur à temps partiel, puis à plein temps, puis un réseau de recruteurs. À chaque niveau, vous en savez plus et votre liste de joueurs à cibler s'allonge. Seul le réseau vous montre le prix d'un joueur avant votre offre."
       },
       {
-        "h3": "Chaque club a son effectif",
-        "body": "Ouvre la fiche de n'importe quel club des championnats de ton pays pour voir ses 20 joueurs, notés aussi précisément que ton recruteur le permet. L'attaquant qui marque contre toi figure sur la fiche de son club."
+        "h3": "Étudiez votre prochain adversaire",
+        "body": "Ouvrez la fiche de n'importe quel club des championnats de votre pays pour voir ses 20 joueurs, avec des notes aussi précises que votre recruteur le permet."
       },
       {
         "h3": "Jouable hors ligne",
-        "body": "Ta carrière tourne sur ton iPhone ou ton iPad, sans compte ni serveur, et une même partie se rejoue toujours à l'identique."
+        "body": "Votre carrière reste sur votre iPhone ou votre iPad, sans compte ni serveur. Vous pouvez donc jouer pendant un long vol."
       },
       {
         "h3": "Succès Game Center",
@@ -179,8 +179,8 @@
     ]
   },
   "devices": {
-    "h2": "Conçu pour iPhone et iPad",
-    "body": "FC Architect est conçu nativement pour iPhone, iPhone Duo et iPad. Ta trésorerie, ton prochain match et tes notifications restent en haut de chaque onglet. Sur iPad, tu vois tout le stade d'un coup pendant un match en direct, et le club s'affiche avec une barre latérale et assez de place pour tout voir d'un coup d'œil, quelle que soit l'orientation.",
+    "h2": "Sur iPad, voyez tout le stade",
+    "body": "FC Architect est conçu pour iPhone, iPhone Duo et iPad. Sur iPad, un match en direct vous montre tout le stade d'un coup, et le club s'affiche avec une barre latérale, quelle que soit l'orientation. Sur tous les appareils, votre trésorerie, votre prochain match et vos notifications restent en haut de chaque onglet.",
     "shot": "ipad",
     "alt": "Match en direct sur iPad contre le Red Star : tout le stade en 3D avec les 22 joueurs et les tribunes, et en dessous les commandes de vitesse et le fil du match",
     "bullets": [
@@ -190,34 +190,34 @@
     ]
   },
   "pricing": {
-    "h2": "Ta première saison est gratuite",
-    "body": "FC Architect se télécharge gratuitement, et toute ta première saison est offerte, avec toutes les fonctionnalités : matchs, coupes, transferts, stade et finances, jusqu'au bilan de fin de saison. Un achat unique permet ensuite à ta carrière de continuer, saison après saison.",
+    "h2": "Jouez une saison entière avant de payer",
+    "body": "Votre première saison est gratuite, avec toutes les fonctionnalités : les matchs, la coupe, les transferts, le stade et les finances, jusqu'au bilan de fin de saison. En Ligue 2, cela fait 34 journées de championnat pour savoir si le jeu vous plaît. Ensuite, un seul achat permet de continuer votre carrière, saison après saison. Il coûte 7,99 € et vous ne payez qu'une fois.",
     "bullets": [
       "Sans abonnement",
       "Sans pub",
-      "Ni jauge d'énergie, ni attente pour récolter"
+      "Ni jauge d'énergie, ni temps d'attente"
     ]
   },
   "faq": [
     {
       "q": "FC Architect est-il gratuit ?",
-      "a": "Oui. FC Architect se télécharge gratuitement, et toute ta première saison est offerte, avec toutes les fonctionnalités. Un achat unique débloque ensuite toutes les saisons suivantes, aussi longtemps que dure ta carrière. Il n'y a ni abonnement ni publicité."
+      "a": "Toute votre première saison est gratuite, avec toutes les fonctionnalités. Un achat unique de 7,99 € débloque ensuite toutes les saisons suivantes, aussi longtemps que dure votre carrière. Il n'y a ni abonnement ni publicité."
     },
     {
       "q": "Y a-t-il de vrais clubs dans FC Architect ?",
-      "a": "Oui. Tu affrontes 400 vrais clubs issus des pyramides 2026-2027 de sept pays, dans leurs vraies couleurs. Les blasons et les joueurs sont générés, et le jeu n'est affilié à aucune ligue ni à aucun club et ne dispose d'aucune licence de leur part."
+      "a": "Oui. Vous affrontez 400 vrais clubs issus des championnats 2026-2027 de sept pays, dans leurs vraies couleurs. Les blasons et les joueurs sont générés, et le jeu n'est affilié à aucune ligue ni à aucun club et ne dispose d'aucune licence de leur part."
     },
     {
       "q": "Puis-je commencer en France ?",
-      "a": "Oui. Choisis la France et démarre en Ligue 2, face aux vrais clubs de la saison 2026-2027. En cas d'égalité de points, les critères de départage français s'appliquent, et les équipes réserves ne peuvent jamais monter. Tu peux aussi commencer en Angleterre, en Espagne, en Allemagne, en Italie, au Portugal ou aux Pays-Bas, soit 18 divisions en tout."
+      "a": "Oui. Choisissez la France et vous débutez en Ligue 2, avec 34 journées face aux vrais clubs de la saison 2026-2027. Vous pouvez aussi commencer en quatrième division en Angleterre, en troisième en Allemagne et en Italie, ou en deuxième en Espagne, au Portugal et aux Pays-Bas. Le jeu compte 18 divisions en tout."
     },
     {
       "q": "Puis-je jouer les matchs en direct ?",
-      "a": "Oui. Les matchs en direct se jouent dans un stade en 3D, ou sur un terrain en 2D si tu passes à Classique, à une vitesse réglable de ¼× à 10× et avec jusqu'à 5 remplacements. Tu peux aussi opter pour le résultat instantané, ou simuler une journée ou le reste de la saison."
+      "a": "Oui. Les matchs en direct se jouent dans un stade en 3D, ou sur un terrain en 2D si vous passez en vue Classique. Vous réglez la vitesse, de ¼× à 10×, et vous pouvez faire jusqu'à 5 remplacements. Vous pouvez aussi prendre le résultat instantané, ou simuler une journée ou le reste de la saison."
     },
     {
       "q": "Puis-je recruter des joueurs d'autres clubs ?",
-      "a": "Oui. Pendant le mercato, ouvre la fiche de n'importe quel club de la pyramide de ton pays depuis le classement de l'écran Championnat, choisis un joueur et fais une offre à sa valeur, à +25 % ou à +50 %. Le club accepte, t'indique son prix ou refuse de le vendre jusqu'à la fin du mercato. Un joueur accepte de descendre d'une division pour te rejoindre, mais pas de deux. Les clubs de l'élite, eux, ne te vendent pas leurs joueurs. Tu peux aussi recruter sur le marché des transferts, et engager des agents libres à tout moment de l'année."
+      "a": "Oui. Pendant le mercato, ouvrez la fiche de n'importe quel club des championnats de votre pays depuis le classement, choisissez un joueur et proposez sa valeur, 25 % de plus ou 50 % de plus. Le club accepte, fixe son prix ou refuse de le vendre jusqu'à la fin du mercato. Un joueur accepte de descendre d'une division pour vous rejoindre, mais pas de deux. Les clubs de l'élite ne vous vendent pas leurs joueurs. Vous pouvez aussi recruter sur le marché des transferts, et engager des agents libres à tout moment de l'année."
     },
     {
       "q": "FC Architect est-il disponible sur Android ou PC ?",
@@ -225,19 +225,19 @@
     },
     {
       "q": "Faut-il une connexion Internet pour jouer ?",
-      "a": "Non. Ta carrière tourne entièrement sur ton iPhone ou ton iPad, sans compte ni serveur. Une connexion sert à Game Center et à l'achat unique, mais tu n'en as pas besoin pour jouer."
+      "a": "Non. Le jeu tourne entièrement sur votre iPhone ou votre iPad, sans compte ni serveur. Une connexion sert à Game Center et à l'achat unique, mais vous n'en avez pas besoin pour jouer."
     },
     {
       "q": "Puis-je jouer la même carrière sur iPhone et iPad ?",
-      "a": "Les sauvegardes restent sur l'appareil où tu joues, avec trois emplacements de sauvegarde. L'achat unique se restaure sur tout iPhone ou iPad connecté au même compte Apple."
+      "a": "Non. Chaque carrière reste sur l'appareil où vous l'avez commencée, qui dispose de trois emplacements de sauvegarde. L'achat unique se restaure sur tout iPhone ou iPad connecté au même compte Apple."
     },
     {
       "q": "Que se passe-t-il si mon club n'a plus d'argent ?",
-      "a": "Les pertes puisent dans ta fortune personnelle. Quand elle est épuisée, la banque te propose un prêt de sauvetage, une seule fois dans l'histoire du club. Tu le rembourses sur trois saisons avec 10 % d'intérêts, et tu ne peux recruter personne pendant un mercato. Si tu refuses ce prêt, ou si l'argent vient de nouveau à manquer, la carrière s'arrête. Tu peux fonder un nouveau club dans un autre emplacement de sauvegarde."
+      "a": "Les pertes sont payées avec votre fortune personnelle. Quand elle est épuisée, la banque vous propose un prêt de sauvetage, une seule fois dans l'histoire du club. Vous le remboursez sur trois saisons avec 10 % d'intérêts, et vous ne pouvez recruter personne pendant tout un mercato. Si vous refusez ce prêt, ou si l'argent vient de nouveau à manquer, la carrière s'arrête. Vous pouvez alors fonder un nouveau club dans un autre emplacement de sauvegarde."
     },
     {
-      "q": "Qu'est-ce qui le distingue des autres jeux de manager de foot ?",
-      "a": "FC Architect se joue en solo et te confie un club tout neuf au bas d'une vraie pyramide. Pas de jauge d'énergie, pas de pub, pas de pay-to-win. L'ascension dépend de tes recrues, de ta tactique et de ta gestion de l'argent."
+      "q": "Qu'est-ce qui distingue FC Architect des autres jeux de manager de foot ?",
+      "a": "Vous créez un nouveau club au lieu d'en reprendre un, et il débute dans une vraie division inférieure. Le jeu se joue en solo et s'achète une seule fois, sans jauge d'énergie, sans pub et sans pay-to-win."
     },
     {
       "q": "Dans quelles langues le jeu est-il disponible ?",
@@ -245,20 +245,20 @@
     }
   ],
   "cta": {
-    "h2": "Ton club part de tout en bas",
-    "body": "Télécharge FC Architect gratuitement sur l'App Store et commence l'ascension."
+    "h2": "Votre club part d'en bas",
+    "body": "Donnez-lui un nom, choisissez un pays et jouez la première saison gratuitement."
   },
   "related": [
     {
       "name": "Airline Architect",
       "icon": "/assets/games/airline.png",
-      "blurb": "Bâtis une compagnie aérienne mondiale à partir d'un seul avion, sur 472 vrais aéroports.",
+      "blurb": "Bâtissez une compagnie aérienne mondiale à partir d'un seul avion, sur 472 vrais aéroports.",
       "url": "/airline-architect/"
     },
     {
       "name": "Vineyard Architect",
       "icon": "/assets/games/vineyard.png",
-      "blurb": "Plante une vigne sur un vrai terroir, puis bâtis un empire viticole.",
+      "blurb": "Plantez une vigne sur un vrai terroir, puis bâtissez un empire viticole.",
       "url": "/vineyard-architect/"
     }
   ],
