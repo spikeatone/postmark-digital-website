@@ -13,7 +13,7 @@
     "de"
   ],
   "footerNote": "Aircraft, airport and airline names are used for identification only; no affiliation or endorsement is implied.",
-  "_comment_facts": "Refreshed 6 Dec 2026 for the live 2.0.5 (build 85; code on v2.0 @ f779eb8, worktree SkyOps/.claude/worktrees/v2-shell, read-only) and the live listing: 472 airports (grep -c '.init(code:' Sim/Airport.swift), 39 aircraft (AircraftType.all), 5,818 US fare pairs (Sim/MarketFares.swift), $20M start (Simulation.startingCapital), speeds 0.25x-100x (Simulation.speedOptions), free caps 6 aircraft / 5 routes (Store.freeFleetCap / freeRouteCap), iOS 18, 29 Game Center achievements (HANDOFF Phase 6), Director of Maintenance = 100 routes for 30 days (live release notes), tabs Map / Routes / Fleet / Crews / Finance plus the Inbox, English + German. Screenshots: App Store Screenshots/2.0 raw (iPhone + iPad, en/de); the Inbox shot is the superseded-21nov one, cut from the store set but the same 2.0 screen; the iPad shot is trimmed at the bottom for the resize grabber. The blurb '472 real airports' is also in every page's related card. Re-check on each release.",
+  "_comment_facts": "ENGLISH COPY REWRITTEN 7 Dec 2026 with the Operator Stack copy skill and approved by Spike. States the US price ($6.99, founding unlock): update the pricing body and the first FAQ when it changes. Refreshed 6 Dec 2026 for the live 2.0.5 (build 85; code on v2.0 @ f779eb8, worktree SkyOps/.claude/worktrees/v2-shell, read-only) and the live listing: 472 airports (grep -c '.init(code:' Sim/Airport.swift), 39 aircraft (AircraftType.all), 5,818 US fare pairs (Sim/MarketFares.swift), $20M start (Simulation.startingCapital), speeds 0.25x-100x (Simulation.speedOptions), free caps 6 aircraft / 5 routes (Store.freeFleetCap / freeRouteCap), iOS 18, 29 Game Center achievements (HANDOFF Phase 6), Director of Maintenance = 100 routes for 30 days (live release notes), tabs Map / Routes / Fleet / Crews / Finance plus the Inbox, English + German. Screenshots: App Store Screenshots/2.0 raw (iPhone + iPad, en/de); the Inbox shot is the superseded-21nov one, cut from the store set but the same 2.0 screen; the iPad shot is trimmed at the bottom for the resize grabber. The blurb '472 real airports' is also in every page's related card. Re-check on each release.",
   "theme": {
     "bg": "#0B1230",
     "bgAlt": "#101937",
@@ -28,7 +28,7 @@
   },
   "seo": {
     "title": "Airline Architect: Airline Tycoon Game for iPhone & iPad",
-    "description": "Build a global airline from one jet and $20M. 472 real airports, 39 real aircraft and real US airfares. Free to play on iPhone and iPad, one-time unlock.",
+    "description": "Start with $20M and an empty hangar and build a global airline. 472 real airports, 39 real aircraft, real US airfares. Free to play on iPhone and iPad.",
     "ogImage": "og.jpg",
     "ogImageAlt": "An airliner over the night-lit coast of North America, with route lines glowing between cities",
     "genre": [
@@ -45,12 +45,12 @@
     "imagePosition": "31% 50%",
     "h1": "Airline Architect",
     "h1Sub": "The airline tycoon game for iPhone and iPad",
-    "lede": "You start with $20 million and an empty hangar. Buy or lease your first jet, open routes across 472 real airports, hire the crews to fly them, and grow a one-plane startup into a global carrier. The simulation never pauses, so every decision happens while the rest of your airline keeps flying.",
+    "lede": "You have $20 million and an empty hangar. Buy or lease one jet, pick its first route from 472 real airports, and find out if it pays. Get it right and you can add a second plane, then a hub, then the rest of the world. The clock never stops, so the rest of your airline keeps flying while you decide.",
     "chips": [
       "Free to play",
       "One-time unlock, no subscription",
       "No ads",
-      "iPhone & iPad"
+      "Plays offline"
     ]
   },
   "stats": [
@@ -72,88 +72,88 @@
     }
   ],
   "intro": {
-    "h2": "A realistic airline management sim, not a clicker",
+    "h2": "In this airline management sim, the wrong plane costs you",
     "paragraphs": [
-      "Airline Architect is a deep airline-management simulation for players who like their tycoon games with real numbers behind them. A genuine passenger-demand model makes route choice the heart of the game: put a widebody on a thin route and it flies half-empty, put a small regional jet on a busy trunk route and you leave money on the table.",
-      "Everything you touch is modeled on the real industry: real airports and island airstrips, real aircraft with their real range, seats and operating costs, crews with real duty and rest limits, and scheduled maintenance checks. You make the strategic calls. Your aircraft fly their routes, board passengers and earn revenue on their own."
+      "Put a big jet on a route few people fly and it goes out half-empty. Put a small one on a busy route and you leave paying passengers at the gate. A real passenger-demand model sits under every route, so matching the aircraft to the market is how you win.",
+      "The rest follows the real industry too: aircraft with their true range, seats and operating costs, crews who have to rest, and maintenance checks you have to plan around. You make the strategic calls. Your planes fly their routes, board passengers and earn on their own."
     ]
   },
   "highlights": [
     {
       "shot": "map",
       "eyebrow": "The map",
-      "h2": "A full-screen map of 472 real airports",
-      "body": "Tap cities to build a route, add stops to chain a rotation, and tap any city for its airport page. Color the map by route profit, by your fleet or by your rivals. A day/night line sweeps across the globe, and real airport night curfews close cities to late departures.",
+      "h2": "Run your whole network from one map",
+      "body": "Tap one airport, then another, and you have a route. Add stops to link several cities in one trip. Color the map by route profit, by your fleet or by your rivals to see where you're winning. Night sweeps across the globe as you play, and real airport curfews close cities to late departures.",
       "alt": "The route map over North America with 179 routes colored by profit, 173 earning and 6 losing, and the Open Route button"
     },
     {
       "shot": "plan",
       "eyebrow": "Route planning",
       "h2": "See what a route earns before you open it",
-      "body": "The Plan card shows profit a day, expected load, demand and your hub bonus, and picks the best aircraft for the job. US routes are priced from the US Department of Transportation's airfare data for 2025 and 2026, about 5,800 airport pairs. A thin route that only one airline flies can pay double the going rate, while a busy coast-to-coast trunk pays less than you'd think.",
+      "body": "The Plan card shows profit a day, expected load, demand and your hub bonus, and picks the best aircraft for the job. US fares come from the Department of Transportation's data for 2025 and 2026, about 5,800 airport pairs. A quiet route that only one airline flies can pay double the going rate, while a busy coast-to-coast route pays less than you'd think.",
       "alt": "Plan card for Denver to Amsterdam: $401k a day, a 92% load, an 80% hub bonus and a button to buy an Airbus A380 and open the route"
     },
     {
       "shot": "store",
       "eyebrow": "Aircraft",
       "h2": "39 real aircraft, from turboprops to the A380",
-      "body": "The Store shows what every plane would earn on your route, next to its price to buy, lease or pick up used. Fly the Dash 8 and ATR 42, Embraer and CRJ regional jets, the A320 and 737 families, and widebodies up to the 787, A350, 747-8 and A380. Every airframe ages, and old metal costs more to keep flying.",
+      "body": "Before you spend, the Store shows what every plane would earn on your route, next to its price to buy, lease or pick up used. Fly the Dash 8, ATR 42, Embraer and CRJ, the A320 and 737 families, and widebodies up to the 787, A350, 747-8 and A380. Every airframe ages, and an old one costs more to keep flying.",
       "alt": "The aircraft Store for Denver to Amsterdam, recommending the Airbus A380 with profit a day and buy, lease and used prices"
     },
     {
       "shot": "inbox",
       "eyebrow": "The Inbox",
-      "h2": "Every decision in one place, and the clock keeps running",
-      "body": "Grounded aircraft, crew shortages, airport offers and checks coming due land in one ranked list: act now, on a clock, or plan ahead. The rest of your airline keeps flying while you decide. Slow time to a quarter speed to think, or run it at 100×. The game slows itself down when something needs you.",
+      "h2": "Trouble arrives while everything else keeps flying",
+      "body": "The Inbox ranks every grounded jet, crew shortage, airport offer and check coming due by what needs you now, what's on a clock and what you can plan ahead for. Slow time to a quarter speed to think it through, or run it at 100×. When something needs you, the game slows itself down.",
       "alt": "The Inbox with two grounded aircraft to repair under Act now and an airport's route offer that expires in 11 days"
     },
     {
       "shot": "finance",
       "eyebrow": "Finance",
-      "h2": "Grow from startup to public company",
-      "body": "One statement shows where your cash comes from and where it goes, and each group opens to its details. Fund expansion with loans, or take your airline public with a live share price, activist investors and a board that can vote you out. Then scout rival carriers, acquire them, and survive the integration.",
+      "h2": "Go public, then answer to the board",
+      "body": "One statement shows where your cash comes from and where it goes. Borrow to grow faster, or list the airline and live with a share price, activist investors and a board that can vote you out. Then scout a rival, buy it, and survive the integration.",
       "alt": "Finance overview with a $6.0 billion net worth, its trend since launch and a cash flow statement from starting capital to cash on hand"
     }
   ],
   "details": {
-    "h2": "Run every part of the operation",
+    "h2": "The work that keeps planes in the air",
     "items": [
       {
         "shot": "maintenance",
-        "h3": "Stay ahead of maintenance",
-        "body": "Every C and D check comes with a choice: cover the route with a spare, buy a cover, or suspend it. Fly 100 routes for 30 days and you can hire a Director of Maintenance to run it all for you.",
+        "h3": "Plan around maintenance",
+        "body": "When a plane goes in for a major check, you choose what happens to its route: put a spare on it, buy another plane to cover it, or suspend it. Fly 100 routes for 30 days and you can hire a Director of Maintenance to run it all for you.",
         "alt": "A C check due now, with its downtime and cost, and the choice to buy a cover or suspend the route"
       },
       {
         "shot": "crews",
-        "h3": "Hire and train crews",
+        "h3": "Hire before you run short",
         "body": "Crews follow real duty and rest limits, so one crew can't fly forever. See which aircraft families are short, hire as many crews as you need at once, and train them at your own training center.",
         "alt": "Crew insights showing crews ready against crews needed for each aircraft family, with the A320, 737 and E170/175 families each 7 crews short"
       },
       {
         "shot": "livery",
-        "h3": "Fly your own colors",
+        "h3": "Paint the fleet your way",
         "body": "Choose the fuselage text, font, colors and tail emblem, then see your livery on every aircraft you own.",
         "alt": "The livery editor painting an airline's name, teal tail and emblem onto a jet"
       },
       {
         "shot": "rivals",
-        "h3": "Watch your rivals",
-        "body": "See which of your routes are contested and where rival airlines have their hubs. Rivals fly fleets true to the real world.",
+        "h3": "Know who's on your routes",
+        "body": "See which of your routes are contested and where rival airlines have their hubs. Their fleets are true to the real world.",
         "alt": "The map over Europe in its rivals view, with 107 contested routes and 29 rival hubs marked in purple"
       }
     ]
   },
   "world": {
-    "h2": "A world that feels alive",
+    "h2": "The world pushes back",
     "items": [
       {
-        "h3": "Hubs and airport clubs",
-        "body": "Fortify a city with a hub and an airport club to build loyalty and hold off competitors, with a live payback view that tells you if it's working."
+        "h3": "Hold a city with a hub",
+        "body": "Add a hub and an airport club to build loyalty and hold off competitors. A live payback view tells you if it's working."
       },
       {
         "h3": "Design every cabin",
-        "body": "Pick a layout from high density to long-haul flagship, or set first, business, premium economy and economy seats yourself."
+        "body": "Pick a layout from high density to long-haul flagship, or set the first, business, premium economy and economy seats yourself."
       },
       {
         "h3": "Real seasons and weather",
@@ -161,13 +161,13 @@
       },
       {
         "h3": "29 Game Center achievements",
-        "body": "Milestones from your first route to your first acquisition, with your records kept in the game."
+        "body": "From your first route to your first acquisition, with your records kept in the game."
       }
     ]
   },
   "devices": {
-    "h2": "Made for iPhone and iPad",
-    "body": "Airline Architect is built natively for iPhone and iPad. On iPad the tabs sit in a rail on the left and the map gets the rest of the screen. Your airlines sync through iCloud, so you can start a route on your phone and finish the expansion on your iPad.",
+    "h2": "Keep the same airline on iPhone and iPad",
+    "body": "Your airlines sync through iCloud, so you can pick up on one device where you left off on the other. Airline Architect is built for both. On iPad the tabs sit in a rail on the left and the map gets the rest of the screen.",
     "shot": "ipad",
     "alt": "Airline Architect on iPad: the route map over North America filling the screen beside the tab rail",
     "bullets": [
@@ -177,8 +177,8 @@
     ]
   },
   "pricing": {
-    "h2": "Free to play. Pay once to go big.",
-    "body": "Airline Architect is free to download. The free version lets you build an airline of up to 6 aircraft and 5 routes, enough to establish your first hub and see whether the game is for you. A single one-time purchase unlocks the full game with no limits.",
+    "h2": "Build your first hub free. Pay once to go big.",
+    "body": "The free version runs an airline of up to 6 aircraft and 5 routes, enough to establish your first hub and see whether the game is for you. After that, a single $6.99 purchase (the US price) removes the limits for good.",
     "bullets": [
       "No subscription",
       "No ads",
@@ -188,7 +188,7 @@
   "faq": [
     {
       "q": "Is Airline Architect free?",
-      "a": "Yes. Airline Architect is free to download and play. The free version caps your airline at 6 aircraft and 5 routes, which is enough to build your first hub. A one-time purchase removes the caps for good. There is no subscription and there are no ads."
+      "a": "Yes, it's free to download and play with up to 6 aircraft and 5 routes, which is enough to build your first hub. A one-time purchase ($6.99 in the US) removes the caps for good. There is no subscription and there are no ads."
     },
     {
       "q": "Is Airline Architect on Android or PC?",
@@ -208,11 +208,11 @@
     },
     {
       "q": "Can I pause the game?",
-      "a": "There's no pause button, by design: disruptions arrive as decisions while the rest of your airline keeps flying. You control the pace with time speeds from a quarter speed up to 100×, and the game slows itself down when an event needs your attention."
+      "a": "There's no pause button, by design. Disruptions arrive as decisions while the rest of your airline keeps flying. You set the pace, from a quarter speed up to 100×, and the game slows itself down when an event needs your attention."
     },
     {
       "q": "How is it different from other airline tycoon games?",
-      "a": "Airline Architect is a single-player simulation first. There are no energy timers, no waiting to collect, and no ads. Demand, fares, crews and maintenance are modeled on the real industry, so the strategy comes from matching the right aircraft to the right market, not from tapping faster."
+      "a": "Demand, fares, crews and maintenance are modeled on the real industry, so you win by matching the right aircraft to the right market. It's a single-player game with no energy timers, no waiting to collect and no ads."
     },
     {
       "q": "What languages does it support?",
@@ -220,8 +220,8 @@
     }
   ],
   "cta": {
-    "h2": "Your first route is waiting",
-    "body": "Download Airline Architect free on the App Store and build the sky."
+    "h2": "Where will you fly first?",
+    "body": "Download Airline Architect free on the App Store and open your first route."
   },
   "related": [
     {
