@@ -217,6 +217,26 @@ def e(text):
     return html.escape(str(text), quote=True)
 
 
+def no_widows(page):
+    """Join the last words of every heading, paragraph and list item with no-break spaces, so no line ends up
+    holding one short word. Takes 2 words, or 3 when 2 are under 12 characters, and never more than 28
+    characters (a longer run could overflow a 320 px phone). product.css adds text-wrap on top."""
+    def tie(m):
+        text, close = m.group(1), m.group(2)
+        words = text.rstrip().split(" ")
+        if len(words) < 3:
+            return m.group(0)
+        size = lambda n: len(html.unescape(" ".join(words[-n:])))
+        n = 3 if size(2) < 12 and len(words) > 5 else 2
+        while n > 1 and size(n) > 28:
+            n -= 1
+        if "-" in words[-1] and len(words[-1]) <= 16 and "@" not in words[-1]:   # "pay-to-win" breaks at its hyphens
+            words[-1] = '<span class="nb">%s</span>' % words[-1]
+        return " ".join(words[:-n] + ["&nbsp;".join(words[-n:])]) + close
+    head, body = page.split("<body>", 1)
+    return head + "<body>" + re.sub(r"(?<=>)([^<>]+)(</(?:p|h1|h2|h3|li|summary|blockquote)>|</span></h1>|</span></li>)", tie, body)
+
+
 def render(template, ctx):
     def sub(m):
         key = m.group(1)
@@ -773,7 +793,7 @@ def build_page(game, template, siblings=()):
     out = out_dir(game)
     os.makedirs(out, exist_ok=True)
     with open(os.path.join(out, "index.html"), "w") as f:
-        f.write(render(template, ctx))
+        f.write(no_widows(render(template, ctx)))
     print("  page   → %s/index.html%s" % (os.path.relpath(out, ROOT), "  (DRAFT: not published, not in the sitemap)"
                                           if game.get("draft") else ""))
     return page_path(game)

@@ -25,18 +25,19 @@ so web-driven downloads show in App Store Connect ▸ Analytics ▸ Acquisition 
 | | |
 |---|---|
 | Repo | `spikeatone/postmark-digital-website` (GitHub Pages from `main`, custom domain via `CNAME`; deploys ~40-80 s after a push) |
-| Working copy | `~/Architect Universe/Postmark Digital/website-airline-architect`: a **git worktree** of the main checkout (shared `.git`), branch **`product-pages-va-fc`** tracking `origin/main`. Other sessions push to `main` too (the Sandals and Jamaica pages), so it is often behind: fast-forward before editing. `git status -sb` showing "ahead N" means the designer still has to push |
+| Working copy | `~/Architect Universe/Postmark Digital/website-airline-architect`: a **git worktree** of the main checkout (shared `.git`), branch **`product-pages-va-fc`** tracking `origin/main`. Other sessions push to `main` too (the Sandals and Jamaica pages), so it is often behind: fast-forward before editing. `git status -sb` showing "ahead N" means a commit still has to be pushed |
 | Main checkout | `~/Architect Universe/Postmark Digital/website` is BEHIND and has an untracked `assets/logo-on-dark.png` that is **not ours**: don't commit, stash, clean or delete it |
-| Push rule | Claude's push to the website repo's `main` was blocked as a production deploy. **Commit locally, then hand the designer:** `git -C ~/"Architect Universe/Postmark Digital/website-airline-architect" push origin product-pages-va-fc:main`. Don't try the push yourself |
+| Push rule | **Claude pushes** (Spike, 8 Dec 2026: "push the changes when done. I do not want to do manual pushes"). Once a change Spike asked for or approved is committed and checked: `git fetch`, then `git push origin product-pages-va-fc:main` (never force), then confirm live with `curl`. This covers the product pages on this site only; copy drafts still need Spike's approval first |
 | Support/privacy sites | `spikeatone/airline-architect`, `fc-architect`, `vineyard-architect` (github.io). Pushes there went through when the designer asked. Airline's has a hand-kept local copy at `~/Architect Universe/Airline Architect/Website/` that must stay identical; Vineyard's is a clone at `~/Architect Universe/Vineyard Architect/Website/` |
 | Preview | `.claude/launch.json` in `~App Marketing` → `product-pages` (python http.server on **8790**, serving the worktree). Port 8765 is the Apple Ads server: don't use it |
 | Hand-edited files | The homepage `/index.html`, and in `/fruition/` the files `privacy.html` and `support/`. **Only `/fruition/index.html` and `/fruition/img/` are generated.** Never regenerate or delete the others |
 
+**No widows** (Spike, 8 Dec): `no_widows()` in build.py ties the last 2 or 3 words of every heading, paragraph and list item with `&nbsp;`, and product.css sets `text-wrap`. Write JSON copy normally.
+
 **The change loop:** `git fetch && git rebase origin/main` (a session elsewhere may have pushed) → edit JSON,
 template or CSS → build → `git status --short` shows only the pages you meant (build.py rewrites every page +
 `sitemap.xml`; English-only pages should be byte-identical after template changes, so diff them) → preview on 8790 →
-run the checks in §7 → commit, with this HANDOFF updated → give the designer the push command → after the push,
-confirm the live pages with `curl`.
+run the checks in §7 → commit, with this HANDOFF updated → push → confirm the live pages with `curl`.
 
 ## 3. Live pages (8 Oct 2026)
 

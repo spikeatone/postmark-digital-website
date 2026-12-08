@@ -31,6 +31,11 @@ h1, h2, h3 { margin: 0; line-height: 1.15; letter-spacing: -0.02em; }
 h2 { font-size: clamp(1.65rem, 3.6vw, 2.4rem); font-weight: 800; }
 h3 { font-size: 1.15rem; font-weight: 700; }
 p { margin: 0; }
+/* No widows: build.py also ties the last words of each block together (no_widows). */
+h1, h2, h3, .hero__title span, .stats li > span { text-wrap: balance; }
+.nb { white-space: nowrap; }
+p, li { text-wrap: pretty; }
+.intro p, .final p { text-wrap: balance; }  /* centered text: even lines */
 a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
 
 .wrap { max-width: var(--maxw); margin-inline: auto; padding-inline: var(--pad); }
@@ -259,7 +264,7 @@ p, li, h1, h2, h3 { overflow-wrap: break-word; }
 }
 .stats li { text-align: center; }
 .stats strong { display: block; font-size: clamp(1.9rem, 3.4vw, 2.6rem); font-weight: 800; letter-spacing: -0.03em; line-height: 1; }
-.stats span { display: block; margin-top: 6px; color: var(--ink-soft); font-size: .92rem; line-height: 1.35; }
+.stats li > span { display: block; margin-top: 6px; color: var(--ink-soft); font-size: .92rem; line-height: 1.35; }
 
 /* ------------------------------ Sections ------------------------------- */
 .intro { max-width: 820px; text-align: center; padding-block: clamp(64px, 10vw, 120px) clamp(24px, 4vw, 48px); }
@@ -410,6 +415,7 @@ p, li, h1, h2, h3 { overflow-wrap: break-word; }
   .hero__inner { min-height: 0; margin-top: -72px; padding-top: 0; }
   .grid--4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .devices { grid-template-columns: 1fr; }
+  .details .grid--2 { grid-template-columns: 1fr; }  /* two across leaves the text beside each shot a 110px column */
 }
 @media (max-width: 760px) {
   .row { grid-template-columns: 1fr; }
@@ -426,6 +432,13 @@ p, li, h1, h2, h3 { overflow-wrap: break-word; }
   .intro { text-align: left; }
   .hero__actions .btn { flex: 1 1 auto; }
   .badges .badge-link img { height: 44px; }  /* two store badges fit side by side on a phone (Apple's minimum is 40px) */
+}
+@media (max-width: 400px) {
+  .card--shot { grid-template-columns: 92px minmax(0, 1fr); gap: 16px; }
+}
+@media (max-width: 359px) {
+  .card--shot { grid-template-columns: 1fr; }
+  .card--shot .phone { width: 150px; justify-self: center; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
