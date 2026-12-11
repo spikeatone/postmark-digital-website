@@ -8,7 +8,9 @@
   "privacyUrl": "https://spikeatone.github.io/vineyard-architect/privacy.html",
   "icon": "/assets/games/vineyard.png",
   "minOS": "18.0",
-  "languages": ["en"],
+  "languages": [
+    "en"
+  ],
   "footerNote": "Wine region, grape and publication names are used for identification only; no affiliation or endorsement is implied.",
   "_comment_facts": "Re-checked 6 Dec 2026 against the LIVE build 1.5 (29), commit 5bf61d1, and the live listing. New since 1.1.2: share a bottle, a label or the vintage report (1.2, ShareCards.swift); a photo sheet the first time each of 5 season beats reaches each vineyard, clock held, plus a season photo on Grow (1.3, Sim/SeasonMoments.swift); iPhone Duo (1.4); one top bar with cash, clock and bell, decision cards answered from the bell on any tab, a confirm step before big money moves, labels wrapped on the bottle, vines that turn crimson or gold in autumn on the Design map (1.5, CalmHUD, Inbox, ConfirmSheet, BottlePanelGeometry, DesignCanvasView). Regions, grapes, buildings, catastrophes, critics, channels, going public and achievements did not change in code between 1.1.2 and 1.5. main has unshipped 2.0 work (contour rows, new sell sheet, 3D estate view): leave it out until it's live. The map, season, design and label shots are our own captures of 1.5 in Screenshots/website-1.5/. Earlier check, 7 Oct 2026, against the code and the live ASC listing (1.1.2, build 23). 52 real wine regions in 19 countries (Sim/Parcel.swift, 52 entries), land $300k-$2.4M (same), 46 grape varieties (Sim/VarietalCatalog.swift), 9 buildings and site upgrades (Sim/SiteImprovement.swift), first crop year 3, full quality year 10 (Sim/Block.swift:169-171), speeds 1/4x-25x, 1x = 1 day per second so ~6 min a year (Sim/SimClock.swift, GameEngine.swift), time runs only on Grow + Ops (ContentView.swift:346), 6 decision-card kinds, 4 catastrophes ~once a decade (Sim/Catastrophe.swift), 4 sales channels + library auctions (Sim/Channels.swift, Sim/LibraryAuction.swift), 7 critics with 100-point scores (Sim/Critic.swift), go public at $30M (Sim/GoPublic.swift), label kit 12 templates / 12 engravings / 6 typefaces / 6 palettes / 5 bottles (LabelDesignKit.swift, Sim/BottleStyle.swift), 30 achievements + 2 leaderboards (Sim/GameCenterCatalog.swift + ASC), Suggest a block shipped in 1.1.2, English only (pbxproj knownRegions + ASC en-US only), iOS 18 (IPHONEOS_DEPLOYMENT_TARGET), NO iCloud sync (3 local save slots, GameStore.slotCount), free = every system on up to 2 sites (Store.swift:173-200); Pro = unlimited sites, acquisitions, $2M/$6M loans, go public, Frost Country scenario. One-time unlock, no subscription (0 subscription groups). The app DOES ship anonymous TelemetryDeck analytics: never claim 'no analytics' or 'no tracking'. Wineries in the game are fictional; critic screenshots name real critics, so they're left off this page.",
   "theme": {
@@ -25,7 +27,7 @@
   },
   "seo": {
     "title": "Vineyard Architect: Wine Tycoon Game for iPhone & iPad",
-    "description": "Build a winery on real terroir: 52 wine regions, 46 grape varieties and decades of vintages. Free to play on iPhone and iPad, one-time unlock, no subscription.",
+    "description": "Plant a vineyard in one of 52 real wine regions, then make, age and sell the wine for decades. 46 grapes. Free to play on iPhone and iPad.",
     "ogImage": "og.jpg",
     "ogImageAlt": "A stone winery estate with lit windows on a hilltop at dusk, above vineyard slopes and a misty valley",
     "genre": [
@@ -42,12 +44,12 @@
     "imagePosition": "80% 45%",
     "h1": "Vineyard Architect",
     "h1Sub": "The wine tycoon game for iPhone and iPad",
-    "lede": "Buy land in one of 52 real wine regions, design a vineyard on the real slope of the hill, and match the grape to the ground. Then live through the vintages: frost nights, harvest storms and years in the cellar, until a single estate becomes a wine empire.",
+    "lede": "Buy a hillside in the Mosel, in Napa or in one of 50 other real wine regions. Draw your vines onto its slope and choose the grape that suits the ground. In year three you pick your first crop. By year ten you know how good the place can be. In between come frost nights, harvest storms and years in the cellar.",
     "chips": [
       "Free to play",
       "One-time unlock, no subscription",
       "No ads",
-      "iPhone & iPad"
+      "Plays offline"
     ]
   },
   "stats": [
@@ -64,15 +66,15 @@
       "label": "wine countries to explore"
     },
     {
-      "value": "25×",
-      "label": "top time speed"
+      "value": "Year 3",
+      "label": "brings your first crop"
     }
   ],
   "intro": {
-    "h2": "A winery tycoon game with real winegrowing behind it",
+    "h2": "A wine tycoon game for patient people",
     "paragraphs": [
-      "Vineyard Architect is a deep design-and-operate tycoon sim for people who like their strategy games patient and real. You are the vintner and the estate owner: where to buy, what to plant, when to pick, when to sell, and when to hold a great vintage back for years. Every call is yours.",
-      "Vines give their first crop in year three and reach full quality around year ten, and wine ages for years in the cellar, so several vintages are always in flight at once. Weather is the great risk. The same block makes a different wine every year."
+      "A game year passes in about six minutes, or fifteen seconds at top speed, and a vineyard needs a lot of them. While one vintage sells, another is aging in the cellar and the next is still on the vine. Every one of them started with a decision you made.",
+      "You own the estate. You choose where to buy, what to plant, when to pick, when to sell, and which great vintage to hold back for years. The weather gets a say in all of it, and the same block makes a different wine every year."
     ]
   },
   "highlights": [
@@ -80,35 +82,35 @@
       "shot": "parcels",
       "eyebrow": "Terroir",
       "h2": "Buy land in 52 real wine regions",
-      "body": "Browse a world map of 52 real wine regions in 19 countries, from the slate slopes of the Mosel to Napa, Barossa, Rioja and the Douro. Every site shows its climate, soil, slope, frost risk and the grapes that suit it best. Land runs from $300,000 to $2.4 million, and southern-hemisphere seasons run six months apart.",
+      "body": "Every site tells you its climate, soil, slope, frost risk and the grapes that suit it best, from the slate of the Mosel to Napa, Barossa, Rioja and the Douro. Land runs from $300,000 to $2.4 million across 19 countries. Own sites in both hemispheres and your harvests fall six months apart.",
       "alt": "Land for Sale screen: a river valley photo for a steep slate slope in the Mosel, Germany, with its climate, slope and recommended grapes"
     },
     {
       "shot": "design",
       "eyebrow": "Design",
       "h2": "Design the vineyard on the real slope of the hill",
-      "body": "Draw your blocks on a contour map, and each one takes its own slope, aspect and elevation from exactly where you place it. Choose the trellis, row direction and vine spacing, then build a tasting room, crush pad and barrel hall, plus frost fans, irrigation, drainage, fencing and roads. In autumn the red grapes' vines turn crimson on the map and the whites turn gold. Not sure where to start? Tap Suggest and a ready-made block appears.",
+      "body": "Move a block up the hill and you change the wine, because each one takes its slope, aspect and elevation from where you draw it. Choose the trellis, row direction and vine spacing, then build a tasting room, crush pad and barrel hall, plus frost fans, irrigation, drainage, fencing and roads. Tap Suggest for a ready-made first block. In autumn the red grapes' vines turn crimson on the map and the whites turn gold.",
       "alt": "Contour map of a 9 hectare site in the Barossa Valley in autumn: crimson blocks of Syrah, Grenache and Mourvèdre, a gold block of Riesling, a tasting room, crush pad and barrel hall"
     },
     {
       "shot": "plant",
       "eyebrow": "Grapes",
-      "h2": "Match 46 grape varieties to the ground",
-      "body": "Every variety is scored against your site's heat, cold, soil and disease pressure, best fit first. The sun-facing shoulder suits a different grape than the frost hollow below it. Plant Riesling on the slate, Malbec at altitude, or take a gamble on a grape the site doesn't love.",
+      "h2": "Find the grape that suits the hill",
+      "body": "All 46 grape varieties are scored against your site's heat, cold, soil and disease pressure, best fit first. The sun-facing shoulder suits a different grape than the frost hollow below it. Plant Riesling on the slate, Malbec at altitude, or gamble on a grape the site doesn't love.",
       "alt": "Plant screen ranking grape varieties for your sites: Assyrtiko, Malbec, Cabernet Sauvignon, Nebbiolo and Syrah with match scores"
     },
     {
       "shot": "season",
       "eyebrow": "Seasons",
       "h2": "Watch the vineyard year unfold",
-      "body": "Bud break, flowering, veraison, harvest, leaf fall. The first time each one reaches a vineyard, the game stops to show you a photo and explain what is happening in the rows and what it means for your wine. After that, the Grow screen carries the season's photo all year round.",
+      "body": "A vineyard year runs from bud break in spring through flowering and harvest to leaf fall. The first time a vineyard reaches each stage, the game stops, shows you a photo and explains what's happening in the rows and what it means for your wine. After that, the Grow screen carries the season's photo all year round.",
       "alt": "Leaf fall at a Barossa Valley vineyard: a photo of rows turned gold and crimson at sunset, a note on winter pruning, and a timeline from bud break to leaf fall"
     },
     {
       "shot": "grow",
       "eyebrow": "Decisions",
       "h2": "Make the call before the weather does",
-      "body": "A frost night, disease pressure, a storm in harvest week, a stuck fermentation: the clock stops until you decide. Tap the bell on any screen to answer. About once a decade a real disaster strikes. Between decisions, run time from a quarter speed up to 25×.",
+      "body": "When a frost night, disease or a harvest-week storm threatens the crop, the clock stops and you choose: pay to protect it, or take the hit. Tap the bell on any screen to answer. About once a decade a real disaster strikes. Between decisions, run time from a quarter speed up to 25×.",
       "alt": "Grow screen in June 2064 with $48.1 million in cash, a winter photo of a Barossa Valley vineyard and a list of blocks with the age of their vines"
     }
   ],
@@ -117,25 +119,25 @@
     "items": [
       {
         "shot": "ops",
-        "h3": "Sell it your way",
-        "body": "Sell at the cellar door, grow a wine club from a mailing list, sign distributors, or sell in bulk. Hold the great years back as library wine and send them to auction.",
+        "h3": "Choose who gets to drink it",
+        "body": "Pour it at the cellar door, grow a wine club from a mailing list, sign distributors, or sell in bulk. Hold the great years back as library wine and send them to auction.",
         "alt": "Ops screen with six wines ready to sell for $3.6 million, each with its cases, quality, vintage rating and price, and a Sell All button"
       },
       {
         "shot": "label",
-        "h3": "Design your labels",
-        "body": "Name each wine and design its label from 12 templates, 12 engravings, 6 typefaces and 6 palettes, then see it wrapped around one of 5 bottle shapes. Every vintage of that wine wears the label, and you can share it as an image.",
+        "h3": "Put your label on the bottle",
+        "body": "Name each wine and design its label from 12 templates, 12 engravings, 6 typefaces and 6 palettes. It wraps around one of 5 bottle shapes, every vintage of that wine wears it, and you can share it as an image.",
         "alt": "A finished label on its bottle: a cream label with a mountain engraving for a 2021 Cabernet Sauvignon from Glass Ridge, with a Share your label button"
       },
       {
         "shot": "finance",
-        "h3": "Build an estate group",
+        "h3": "Turn one estate into a group",
         "body": "Borrow to expand, buy established wineries with stocked cellars, run several estate brands, and take the company public once it's worth $30 million.",
         "alt": "Finance screen with a $59 million net worth, a chart from 2027 to 2064, two estates and a winery to acquire"
       },
       {
         "shot": "map",
-        "h3": "Explore the wine world",
+        "h3": "Go looking for land",
         "body": "Pins mark every site for sale across six continents. Tap one to see its terroir, or pinch to zoom in on a region.",
         "alt": "World map of vineyard sites for sale, with pins across Europe, the Americas, South Africa, Asia and Australia"
       }
@@ -150,11 +152,11 @@
       },
       {
         "h3": "Rival houses",
-        "body": "Named rival houses compete in every region, and a yearly ranking crowns the first house in each."
+        "body": "Named houses compete with you in every region, and a ranking each year puts one house first in each."
       },
       {
         "h3": "The blending bench",
-        "body": "Blend lots that are still ageing into a new wine. It starts with no critic scores, so it gets its own shot at the lists."
+        "body": "Blend lots that are still aging into a new wine. It starts with no critic scores, so it gets its own shot at the lists."
       },
       {
         "h3": "A vintage report every year",
@@ -171,8 +173,8 @@
     ]
   },
   "devices": {
-    "h2": "Made for iPhone and iPad",
-    "body": "Vineyard Architect is built natively for iPhone, iPhone Duo and iPad. Your cash, the date and the bell stay in one bar at the top of every tab. On iPad, side navigation and a bigger map give the wine world and your vineyard room to breathe.",
+    "h2": "A bigger map on iPad",
+    "body": "Vineyard Architect is built for iPhone, iPhone Duo and iPad. iPad adds side navigation and more room for the wine world and your own vines. Your cash, the date and the bell stay in one bar at the top of every tab.",
     "shot": "ipad",
     "alt": "Vineyard Architect on iPad: the world map of sites for sale above a photo of the Mosel valley and the site's terroir",
     "bullets": [
@@ -182,8 +184,8 @@
     ]
   },
   "pricing": {
-    "h2": "Free to play. Pay once to grow.",
-    "body": "Vineyard Architect is free to download, and the free version plays the whole game with every system switched on, on up to two vineyard sites. A single one-time purchase removes the limit and opens the rest of the economy: unlimited sites, winery acquisitions, larger loans and taking your estate group public.",
+    "h2": "Play free until you want a third vineyard",
+    "body": "The free version has the growing, the cellar, the critics and the selling, on up to two vineyard sites. One purchase, $5.99 in the US, removes the limit and opens winery acquisitions, larger loans and taking your estate group public.",
     "bullets": [
       "No subscription",
       "No ads",
@@ -193,7 +195,7 @@
   "faq": [
     {
       "q": "Is Vineyard Architect free?",
-      "a": "Yes. Vineyard Architect is free to download and play, with every system switched on, on up to two vineyard sites. A one-time purchase unlocks unlimited sites, buying wineries, larger loans and going public. There is no subscription and there are no ads."
+      "a": "Yes, it's free to download and play on up to two vineyard sites, with the growing, the cellar, the critics and the selling all included. A one-time purchase ($5.99 in the US) unlocks unlimited sites, buying wineries, larger loans and going public. There is no subscription and there are no ads."
     },
     {
       "q": "Do I need to know about wine to play?",
@@ -205,7 +207,7 @@
     },
     {
       "q": "How realistic is Vineyard Architect?",
-      "a": "It uses 52 real wine regions in 19 countries and 46 real grape varieties. Every block takes its slope, aspect, elevation and soil from where you draw it, seasons follow the hemisphere, and vines, vintages and cellar ageing follow real timescales. Region and grape names are real; the wineries in the game are fictional."
+      "a": "It uses 52 real wine regions in 19 countries and 46 real grape varieties. Every block takes its slope, aspect, elevation and soil from where you draw it, seasons follow the hemisphere, and vines, vintages and cellar aging follow real timescales. Region and grape names are real; the wineries in the game are fictional."
     },
     {
       "q": "Is Vineyard Architect on Android or PC?",
@@ -225,8 +227,8 @@
     }
   ],
   "cta": {
-    "h2": "Your first vintage is waiting",
-    "body": "Download Vineyard Architect free on the App Store and plant your first block."
+    "h2": "Pick your hillside",
+    "body": "Download Vineyard Architect free, buy your first site and see what year three brings."
   },
   "related": [
     {
