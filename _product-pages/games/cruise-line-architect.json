@@ -134,6 +134,12 @@
         "h3": "Weather is a decision",
         "body": "Hurricanes, mechanical failures and port closures arrive as choices, and the clock waits while you decide.",
         "alt": "A hurricane warning in the Caribbean with two choices: reroute around it at a cost, or hold course and risk the line's reputation"
+      },
+      {
+        "shot": "money",
+        "h3": "Where the money goes",
+        "body": "Open any sailing to see what she took in, what she kept, and what each cost took: fuel, crew, upkeep, commissions, food and port taxes.",
+        "alt": "The money sheet for a 21-night Antarctic sailing: she keeps $624k of the $1.9M she takes in, with fuel, crew and six other costs listed below"
       }
     ]
   },
@@ -261,7 +267,8 @@
       "routes": "~/Architect Universe/Cruise Line Architect/App Store/iPhone 6.9/06-routes.png",
       "fleet": "~/Architect Universe/Cruise Line Architect/App Store/iPhone 6.9/07-fleet.png",
       "hurricane": "~/Architect Universe/Cruise Line Architect/App Store/iPhone 6.9/08-hurricane.png",
-      "ipad": "~/Architect Universe/Cruise Line Architect/App Store/iPad 13/01-map.png"
+      "ipad": "~/Architect Universe/Cruise Line Architect/App Store/iPad 13/01-map.png",
+      "money": "~/Architect Universe/Cruise Line Architect/docs/data-viz/screens/7-money-sheet-profit.png"
     },
     "shotWidth": 640,
     "ipadWidth": 1200
